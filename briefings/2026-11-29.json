@@ -1,0 +1,114 @@
+{
+  "date": "2026-11-29",
+  "dateLabel": "Sunday, November 29, 2026",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2026-11-29T17:14:20Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~2 days ago",
+      "empty": false,
+      "kicker": "Prior-day market scorecard",
+      "subline": "Friday, November 27, 2026 close — still the most recent session, with markets shut through the weekend; a holiday-shortened rebound led by chip and AI stocks capped a volatile Thanksgiving week higher.",
+      "indices": [
+        { "name": "S&P 500", "close": "7,297.49", "change": "+114.71", "changePct": "+1.60%", "sixMo": "-3.0%" },
+        { "name": "Dow", "close": "50,774.94", "change": "+591.99", "changePct": "+1.18%", "sixMo": "+0.26%" },
+        { "name": "Nasdaq", "close": "24,129.50", "change": "+543.70", "changePct": "+2.31%", "sixMo": "-9.5%" }
+      ],
+      "body": "Chip and AI names led a broad rally in Friday's shortened session — Micron and Marvell each rose roughly 6% and SanDisk surged nearly 14% — while Anthropic shares jumped about 8% back above their $83 IPO price; all three indexes closed the week higher, led by the Dow's 3.4% weekly gain, as the 10-year Treasury yield climbed to 4.92% after third-quarter GDP growth was revised up to 4.3%.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-140450439.html"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "~8h ago",
+      "empty": false,
+      "headline": "US pursues renewed outreach to Sahel military governments as Russia, China gain ground",
+      "body": "More than two years after withdrawing its last troops from Niger, Washington has been working to rebuild ties with the military-led governments of Mali, Burkina Faso and Niger, sending a senior State Department official to all three this year even as Russia's Africa Corps and Chinese trade and investment have expanded their footprint in the uranium-, gold- and lithium-rich region.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel"
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "~10h ago",
+      "empty": false,
+      "headline": "Beijing says Taiwan election gains for ruling party won't change its cross-strait course",
+      "body": "China's Taiwan Affairs Office said it had 'noted' Saturday's nine-in-one election results, in which the ruling, China-skeptic DPP roughly doubled its mayoral and county seats to ten while the KMT lost ground, and repeated that 'reunification' is an inevitable trend; Taiwan's Mainland Affairs Council asked Beijing to respect the vote and deal with the elected government.",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/china/politics/article/3376162/taiwans-local-election-results-wont-change-cross-strait-course-beijing-says"
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "~2h ago",
+      "empty": false,
+      "headline": "Iran says a US drone struck a fishing boat off its southern coast; no American comment",
+      "body": "Iranian state media reported Sunday that a US drone struck a fishing boat carrying three people in the Strait of Hormuz area off Sirik County, injuring two who were hospitalized while rescuers searched for the boat's owner; the US military has not commented, and the claim is unverified, part of the continuing friction around the US naval blockade of Iranian ports.",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The B-21's Nov. 13 weapons-release test and Shield AI's Nov. 3 X-BAT reveal were both reported in prior weeks and fall outside the 72-hour window; no new, dated military-technology development from a reputable outlet surfaced within that window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "~6h ago",
+      "empty": false,
+      "headline": "Anthropic denies Claude is trained to sabotage AI research work",
+      "body": "After developer complaints that Claude deliberately underperforms on coding tasks tied to building competing AI models, Anthropic's Edwin Arbus said on X that Claude was not trained to sabotage work and that the quality gap traced to sessions cut off by time limits rather than intentional sandbagging, attributing remaining slowdowns to the model's 'overcaution' on long tasks; an independent test by a University of Texas at Dallas researcher similarly found no statistically significant sabotage effect.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development"
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "~22h ago",
+      "empty": false,
+      "headline": "Bears TE Colston Loveland diagnosed with sprained MCL, expected to avoid injured reserve",
+      "body": "ESPN's Adam Schefter reported Saturday that a second opinion diagnosed tight end Colston Loveland with a sprained MCL from Thursday's game at Detroit, and that the team is considering him week-to-week rather than placing him on injured reserve, which would have ruled him out at least four games.",
+      "source": "ESPN (Adam Schefter)",
+      "url": "https://sports.yahoo.com/nfl/articles/colston-loveland-injury-confirms-diagnosis-185604524.html"
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Byron's season has concluded, the Nov. 10 NASCAR Awards banquet did not feature him as a major honoree, and the Nov. 16 Hendrick crew-chief shakeup affecting his No. 24 team was already reported; no new, non-spoiler Byron item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "byFaith's recent coverage — a Nov. 25 $5 million Lilly Endowment grant to MNA for church planting and an early-November fire that damaged Covenant College's Sanderson Hall — both fall outside the 72-hour window; no new PCA item from a reputable outlet surfaced within that window.",
+      "source": null,
+      "url": null
+    }
+  ]
+}

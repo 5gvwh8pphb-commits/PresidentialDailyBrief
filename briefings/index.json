@@ -1,6 +1,7 @@
 {
-  "latest": "2026-11-28",
+  "latest": "2026-11-29",
   "archive": [
+    { "date": "2026-11-29", "label": "Sun, Nov 29, 2026" },
     { "date": "2026-11-28", "label": "Sat, Nov 28, 2026" },
     { "date": "2026-11-27", "label": "Fri, Nov 27, 2026" },
     { "date": "2026-11-26", "label": "Thu, Nov 26, 2026" },
@@ -57,9 +58,6 @@
     { "date": "2026-10-05", "label": "Mon, Oct 5, 2026" },
     { "date": "2026-10-04", "label": "Sun, Oct 4, 2026" },
     { "date": "2026-10-03", "label": "Sat, Oct 3, 2026" },
-    { "date": "2026-10-02", "label": "Fri, Oct 2, 2026" },
-    { "date": "2026-10-01", "label": "Thu, Oct 1, 2026" },
-    { "date": "2026-09-30", "label": "Wed, Sep 30, 2026" },
-    { "date": "2026-09-29", "label": "Tue, Sep 29, 2026" }
+    { "date": "2026-10-02", "label": "Fri, Oct 2, 2026" }
   ]
 }
