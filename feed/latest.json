@@ -1,79 +1,107 @@
 {
- "generated": "2026-11-29T01:44:42+00:00",
+ "generated": "2026-11-29T09:37:08+00:00",
  "count": 40,
- "withImage": 40,
- "bearsDay": true,
+ "withImage": 39,
+ "bearsDay": false,
  "nascarDay": false,
  "sources": [
   "Ars Technica",
   "Breaking Defense",
-  "CBS Sports NFL",
-  "CHGO Bears",
   "CNBC",
-  "ChicagoBears.com",
   "Defense News",
   "Fox News",
-  "NWI Times",
   "TechCrunch",
   "The War Zone",
-  "USNI News",
-  "Windy City Gridiron"
+  "USNI News"
  ],
  "items": [
   {
-   "title": "US forces reportedly repel suspected Iranian drone incursion at British air base",
-   "url": "https://www.foxnews.com/world/us-forces-repel-suspected-iranian-drone-incursion-british-air-base",
+   "title": "Voting begins in Spain’s election that could pull Madrid closer to Trump’s Washington",
+   "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "Spanish voters head to the polls on Sunday for a snap election that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108559838-1795691246382-gettyimages-2306177236-AFP_D8HA863.jpeg?v=1795691270&amp;w=1920&amp;h=1080",
+   "age": "58m ago",
+   "published": "2026-11-29T08:38:09+00:00"
+  },
+  {
+   "title": "Netanyahu offers to temporarily relinquish power in proposed unity government deal",
+   "url": "https://www.foxnews.com/world/netanyahu-offers-power-sharing-unity-government-eisenkot",
    "source": "Fox News",
    "group": "Fox News",
    "topic": "world",
-   "summary": "Six drones were spotted over RAF Lakenheath and repelled by U.S. counter-drone technology, with Iran suspected of involvement, per Financial Times report.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/raf-lakenheath-jets-september-2026.jpg?ve=1&tl=1",
-   "age": "9m ago",
-   "published": "2026-11-29T01:35:09+00:00"
+   "summary": "Benjamin Netanyahu offers to let rival Gadi Eisenkot lead first in a rotating unity government as the Likud leader fights for power amid coalition talks.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/01/931/523/israeli-prime-minister-benjamin-netanyahu.jpg?ve=1&tl=1",
+   "age": "2h ago",
+   "published": "2026-11-29T07:19:21+00:00"
   },
   {
-   "title": "Wyoming linebacker levels on-field official in what should become a blooper reel mainstay",
-   "url": "https://www.foxnews.com/outkick-sports/wyoming-linebacker-levels-on-field-official-blooper-reel-mainstay",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Wyoming linebacker Gary Rutherford delivered one of rivalry week s biggest hits in the UConn game, and the unlucky recipient was an on-field official.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/wyoming-helmets.png?ve=1&tl=1",
-   "age": "20m ago",
-   "published": "2026-11-29T01:24:13+00:00"
-  },
-  {
-   "title": "Macy’s Thanksgiving Day Parade sparks backlash over ‘Rocky Horror’ performance in lingerie-style costumes",
-   "url": "https://www.foxnews.com/media/macys-thanksgiving-day-parade-sparks-backlash-rocky-horror-performance-lingerie-style-costumes",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Macy s Thanksgiving Day Parade viewers criticized NBC over a risqué Rocky Horror Show number led by Margaret Cho, but defenders pushed back.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/rocky-horror-show-3.jpg?ve=1&tl=1",
-   "age": "50m ago",
-   "published": "2026-11-29T00:54:38+00:00"
-  },
-  {
-   "title": "Wake Forest all but secures College Football Playoff berth with win over Duke, sets up ACC clash with Miami",
-   "url": "https://www.foxnews.com/outkick-sports/wake-forest-secures-college-football-playoff-berth-win-duke-sets-acc-clash-miami",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Wake Forest s 31-7 rout of Duke, sparked by Eli Potts 50-yard onside kick return, all but locks in the Demon Deacons College Football Playoff bid.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/gio-lopez-wake-forest-quarterback-celebrates.jpg?ve=1&tl=1",
-   "age": "1h ago",
-   "published": "2026-11-29T00:43:55+00:00"
-  },
-  {
-   "title": "Texans' Blake Fisher accused of assaulting a woman in viral video",
-   "url": "https://www.cbssports.com/nfl/news/texans-blake-fisher-accused-of-assaulting-a-woman-in-viral-video/",
-   "source": "CBS Sports NFL",
-   "group": "CBS Sports NFL",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/28/f33b2f47-9f1e-4668-89fd-8f3b47880597/blake.jpg",
+   "title": "K-beauty’s global boom draws investors — but can the growth last?",
+   "url": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "From snail mucin to salmon DNA, K-beauty has become a global superstar, and U.S. investors are testing whether the viral boom is worth cashing in on.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108559074-1795595845979-gettyimages-2206946937-ms0381_edp5lclc.jpeg?v=1795595852&amp;w=1920&amp;h=1080",
    "age": "3h ago",
-   "published": "2026-11-28T22:42:40+00:00"
+   "published": "2026-11-29T06:00:02+00:00"
+  },
+  {
+   "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
+   "url": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "Health-tech companies and hospitals are using AI to build staff schedules and cut the time clinicians spend on paperwork.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108560115-1795787470816-gettyimages-1178748290-f0268869.jpeg?v=1795787490&amp;w=1920&amp;h=1080",
+   "age": "3h ago",
+   "published": "2026-11-29T06:00:02+00:00"
+  },
+  {
+   "title": "Auburn ends Alabama’s 91-game streak and leaves the Crimson Tide begging for a CFP bid, as Big Ten goes crazy",
+   "url": "https://www.foxnews.com/outkick-sports/auburn-ends-alabama-91-game-streak-leaves-crimson-tide-begging-cfp-bid-big-ten-goes-crazy",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "Washington stunned Oregon in double-overtime, sending the Big Ten into chaos, while Auburn s Iron Bowl upset put Alabama s playoff hopes in doubt.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/alex-golesh-auburn-tigers-touchdown-fox-news__001.jpg?ve=1&tl=1",
+   "age": "4h ago",
+   "published": "2026-11-29T05:33:54+00:00"
+  },
+  {
+   "title": "Washington stuns Oregon in double-overtime instant classic, knocks rival out of Big Ten title game and CFP",
+   "url": "https://www.foxnews.com/outkick-sports/washington-stuns-oregon-double-overtime-instant-classic-knocks-rival-out-big-ten-title-game-cfp",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "Demond Williams Jr. threw for 270 yards and three touchdowns as Washington stunned Oregon in double overtime, knocking the Ducks from playoff contention.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/dan-lanning.png?ve=1&tl=1",
+   "age": "4h ago",
+   "published": "2026-11-29T04:54:11+00:00"
+  },
+  {
+   "title": "Beach Boys co-founder and legendary singer Mike Love dead at 85",
+   "url": "https://www.foxnews.com/entertainment/beach-boys-co-founder-mike-love-dead-85",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "Mike Love, a founding member of the Beach Boys who inspired generations of musicians, died Saturday at age 85, his representative told Variety.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/mike-love.jpg?ve=1&tl=1",
+   "age": "4h ago",
+   "published": "2026-11-29T04:49:16+00:00"
+  },
+  {
+   "title": "Michigan's day went from bad to worse when their post-game Chick-fil-A caught on fire",
+   "url": "https://www.foxnews.com/outkick-sports/michigans-day-went-bad-worse-post-game-chick-fil-a-caught-fire",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "After the Michigan Wolverines fell 45-0 to the Ohio State Buckeyes, their postgame Chick-fil-A order reportedly caught fire, per a photo circulating on X.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/11/931/523/ohio-state-michigan-112925.jpg?ve=1&tl=1",
+   "age": "6h ago",
+   "published": "2026-11-29T03:25:40+00:00"
   },
   {
    "title": "Iran reportedly used Starlink in military operations against U.S.",
@@ -83,30 +111,8 @@
    "topic": "ai",
    "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
    "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217852528.jpg?resize=1200,800",
-   "age": "3h ago",
+   "age": "11h ago",
    "published": "2026-11-28T22:28:01+00:00"
-  },
-  {
-   "title": "Week 12 NFL odds, picks, predictions: Computer model backs Vikings and Dolphins",
-   "url": "https://www.cbssports.com/betting/news/nfl-odds-lines-spreads-game-picks-predictions-today-for-week-12-2026/",
-   "source": "CBS Sports NFL",
-   "group": "CBS Sports NFL",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/09/0fcfe6b3-a52f-4c36-8ab9-95fec74a3f9f/justin-jefferson-minnesota-vikings-imagn-images-1.jpg",
-   "age": "4h ago",
-   "published": "2026-11-28T21:27:23+00:00"
-  },
-  {
-   "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
-   "url": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "A cryptocurrency tied to the Trump family-backed World Liberty Financial has lost more than half of its value over the past day.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108350002-1786739811963-gettyimages-2284745660-TSCHNEIDER_68654_World_Liberty_Financial_P8676440.jpeg?v=1786739852&amp;w=1920&amp;h=1080",
-   "age": "4h ago",
-   "published": "2026-11-28T21:25:53+00:00"
   },
   {
    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -116,41 +122,8 @@
    "topic": "ai",
    "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798",
-   "age": "4h ago",
+   "age": "12h ago",
    "published": "2026-11-28T20:45:00+00:00"
-  },
-  {
-   "title": "Tua Tagovailoa landing spots: Patriots among possible destinations after Falcons release QB",
-   "url": "https://www.cbssports.com/nfl/news/falcons-release-tua-tagovailoa-landing-spots/",
-   "source": "CBS Sports NFL",
-   "group": "CBS Sports NFL",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/28/00a8be03-2d50-4d17-8eaf-e22b664ce2b8/tua.jpg",
-   "age": "6h ago",
-   "published": "2026-11-28T19:32:01+00:00"
-  },
-  {
-   "title": "Bears Injury Report: Colston Loveland s second opinion is positive",
-   "url": "https://www.windycitygridiron.com/chicago-bears-injuries/128587/bears-injury-report-colston-lovelands-second-opinion-is-positive",
-   "source": "Windy City Gridiron",
-   "group": "Windy City Gridiron",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://platform.windycitygridiron.com/wp-content/uploads/sites/180/2026/11/gettyimages-2306523822.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "age": "6h ago",
-   "published": "2026-11-28T19:19:57+00:00"
-  },
-  {
-   "title": "DA BRAGGS BLOG: The road only gets tougher from here, but the Bears are built for it",
-   "url": "https://allchgo.com/bears/road-only-gets-tougher-bears-are-built-for-it/",
-   "source": "CHGO Bears",
-   "group": "CHGO Bears",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://cdn.allcitynetwork.com/wp-content/uploads/sites/7/2026/11/27102453/Bears_BraggsBlog-1-1024x576.jpg",
-   "age": "6h ago",
-   "published": "2026-11-28T18:58:25+00:00"
   },
   {
    "title": "Ukrainian Mothership That Launched Benghazi Sea Drone Attacks Hunted By Russia: Report",
@@ -160,7 +133,7 @@
    "topic": "defense",
    "summary": "The deployment of an IL-38 maritime patrol aircraft to search for the mothership is part of a larger Russian effort to protect its growing interests in Libya. The post U…",
    "image": "https://www.twz.com/wp-content/uploads/2026/11/IL38RussiaMothershipHunt-copy.jpg?quality=85",
-   "age": "7h ago",
+   "age": "14h ago",
    "published": "2026-11-28T18:38:59+00:00"
   },
   {
@@ -171,8 +144,19 @@
    "topic": "ai",
    "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024",
-   "age": "7h ago",
+   "age": "15h ago",
    "published": "2026-11-28T17:46:47+00:00"
+  },
+  {
+   "title": "This new sports app is designed specifically for women’s sports",
+   "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+   "source": "TechCrunch",
+   "group": "TechCrunch",
+   "topic": "ai",
+   "summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/Womens-sports-rival-app.png?resize=1200,562",
+   "age": "16h ago",
+   "published": "2026-11-28T16:43:39+00:00"
   },
   {
    "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
@@ -182,19 +166,30 @@
    "topic": "markets",
    "summary": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
    "image": "https://image.cnbcfm.com/api/v1/image/108481442-1793289930383-gettyimages-2301997925-koutsokostas-notitle261029_nplpg.jpeg?v=1793290000&amp;w=1920&amp;h=1080",
-   "age": "11h ago",
+   "age": "19h ago",
    "published": "2026-11-28T14:34:51+00:00"
   },
   {
-   "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
-   "url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
+   "title": "AI data center boom strains construction labor across the U.S.",
+   "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
    "source": "CNBC",
    "group": "CNBC",
    "topic": "markets",
-   "summary": "Centcom denied a claim by the head of Iran's navy that his country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108560359-1795872235990-gettyimages-2306503388-IRAN-HORMOZGAN_PROVINCE-THE_STRAIT_OF_HORMUZ-MERCHANT_VESSELS.jpeg?v=1795872246&amp;w=1920&amp;h=1080",
-   "age": "11h ago",
-   "published": "2026-11-28T14:06:43+00:00"
+   "summary": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108558526-1795538783249-gene.jpg?v=1795538827&amp;w=1920&amp;h=1080",
+   "age": "19h ago",
+   "published": "2026-11-28T14:00:01+00:00"
+  },
+  {
+   "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+   "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+   "source": "TechCrunch",
+   "group": "TechCrunch",
+   "topic": "ai",
+   "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/david-ha-Sakana-AI-.jpg?resize=1200,1200",
+   "age": "19h ago",
+   "published": "2026-11-28T14:00:00+00:00"
   },
   {
    "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
@@ -204,7 +199,7 @@
    "topic": "ai",
    "summary": "Kindles are getting costlier faster than they're getting better.",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/IMG_9931-1152x648-1795408102.jpeg",
-   "age": "13h ago",
+   "age": "21h ago",
    "published": "2026-11-28T12:00:20+00:00"
   },
   {
@@ -241,37 +236,26 @@
    "published": "2026-11-27T19:57:02+00:00"
   },
   {
-   "title": "Colston Loveland week-to-week with knee injury",
-   "url": "https://www.chicagobears.com/news/colston-loveland-week-to-week-with-knee-injury",
-   "source": "ChicagoBears.com",
-   "group": "ChicagoBears.com",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/vre2krvikwixgvts5yox.jpg",
+   "title": "Europe Bets Big On CV90 Armored Fighting Vehicle",
+   "url": "https://www.twz.com/land/europe-bets-big-on-cv90-armored-fighting-vehicle",
+   "source": "The War Zone",
+   "group": "The War Zone",
+   "topic": "defense",
+   "summary": "Five European NATO allies are ordering more than 400 CV90 infantry fighting vehicles together in a $6-billion deal. The post Europe Bets Big On CV90 Armored Fighting Veh…",
+   "image": "https://www.twz.com/wp-content/uploads/2026/11/BAE-Systems-CV90-IFV_340960.jpg?quality=85",
    "age": "1d ago",
-   "published": "2026-11-27T19:05:00+00:00"
+   "published": "2026-11-27T18:57:35+00:00"
   },
   {
-   "title": "Bears Exorcised Thanksgiving Day Demons from Detroit",
-   "url": "https://www.windycitygridiron.com/chicago-bears-analysis/128450/bears-exorcised-thanksgiving-day-demons-from-detroit-ben-johnson-caleb-williams",
-   "source": "Windy City Gridiron",
-   "group": "Windy City Gridiron",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://platform.windycitygridiron.com/wp-content/uploads/sites/180/2026/11/Screenshot-2026-11-27-at-12.48.27-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "title": "Sneak Down The Chimney Undetected In This Newly Upgraded Very Stealthy Christmas Tree T-Shirt",
+   "url": "https://www.twz.com/uncategorized/sneak-down-the-chimney-undetected-in-this-newly-upgraded-very-stealthy-christmas-tree-t-shirt",
+   "source": "The War Zone",
+   "group": "The War Zone",
+   "topic": "defense",
+   "summary": "We are releasing a new variant of our hugely popular Silent Night T-shirt, along with three other reissued shirts in new colors for the holidays! The post Sneak Down The…",
+   "image": "https://www.twz.com/wp-content/uploads/2026/11/Silent-Night-black12.jpg?quality=85&w=2048",
    "age": "1d ago",
-   "published": "2026-11-27T19:00:00+00:00"
-  },
-  {
-   "title": "Chicago Bears Injury Updates on Colston Loveland and Dayo Odeyingbo",
-   "url": "https://www.windycitygridiron.com/chicago-bears-injuries/128541/chicago-bears-injury-updates-on-colston-loveland-and-dayo-odeyingbo",
-   "source": "Windy City Gridiron",
-   "group": "Windy City Gridiron",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://platform.windycitygridiron.com/wp-content/uploads/sites/180/2026/11/gettyimages-2306446573.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "age": "1d ago",
-   "published": "2026-11-27T18:37:17+00:00"
+   "published": "2026-11-27T18:54:01+00:00"
   },
   {
    "title": "The best Black Friday deals Ars could find",
@@ -329,17 +313,6 @@
    "published": "2026-11-27T14:00:00+00:00"
   },
   {
-   "title": "Da Region lost one of its own. But Aggie Hladek’s recipe for love lives on | Davich",
-   "url": "https://nwitimes.com/opinion/columnists/jerry-davich/article_ece36a50-6ec6-4d65-bc52-aec8f96fd2fd.html",
-   "source": "NWI Times",
-   "group": "NWI Times",
-   "topic": "local",
-   "summary": "Agnes “Aggie” Hladek spent decades feeding people, bringing family together and personifying the heart of Da Region. Her greatest recipe was a lifetime of making sure no…",
-   "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/a/b2/ab25ef7d-7e12-4839-a014-a46196482e0d/6b075ff63867e.image.jpg?resize=300%2C225",
-   "age": "1d ago",
-   "published": "2026-11-27T13:15:00+00:00"
-  },
-  {
    "title": "Intel faced a choice: Give Trump 10% or face the consequences",
    "url": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
    "source": "Ars Technica",
@@ -362,37 +335,37 @@
    "published": "2026-11-27T11:32:10+00:00"
   },
   {
-   "title": "‘Winning football’: Caleb Williams, Rome Odunze come through in clutch for Bears in Thanksgiving thriller",
-   "url": "https://allchgo.com/bears/caleb-williams-rome-odunze-clutch-bears-thanksgiving/",
-   "source": "CHGO Bears",
-   "group": "CHGO Bears",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://cdn.allcitynetwork.com/wp-content/uploads/sites/7/2026/11/26200745/2026-11-26T213914Z_2073979095_MT1USATODAY30452648_RTRMADP_3_NFL-CHICAGO-BEARS-AT-DETROIT-LIONS-1-1024x576.jpg",
+   "title": "Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026",
+   "url": "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/",
+   "source": "Ars Technica",
+   "group": "Ars Technica",
+   "topic": "ai",
+   "summary": "We polled the Ars staff about their favorite pickups this year; here's the list.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/ars-gifts-2026-1152x648.jpg",
    "age": "1d ago",
-   "published": "2026-11-27T11:00:00+00:00"
+   "published": "2026-11-27T11:30:04+00:00"
   },
   {
-   "title": "'Jaw-dropping': Inside Rome Odunze's game-winning touchdown catch in Detroit",
-   "url": "https://www.chicagobears.com/news/jaw-dropping-inside-rome-odunze-game-winning-touchdown-catch-detroit",
-   "source": "ChicagoBears.com",
-   "group": "ChicagoBears.com",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/bxaitu8mv0jvca6yapz1.jpg",
-   "age": "2d ago",
-   "published": "2026-11-27T01:30:00+00:00"
+   "title": "France kicks off defense-industry pact to build up counter-drone efforts",
+   "url": "https://www.defensenews.com/global/europe/2026/11/27/france-kicks-off-defense-industry-pact-to-build-up-counter-drone-efforts/",
+   "source": "Defense News",
+   "group": "Defense News",
+   "topic": "defense",
+   "summary": "The wars in Ukraine and the Middle East have been a “quite brutal reality check,” and French forces have an urgent need for counter-drone capabilities, said Alice Rufo, …",
+   "image": "https://one.sightlinemg.com/wp-content/uploads/2026/11/GettyImages-2281120838.jpg",
+   "age": "1d ago",
+   "published": "2026-11-27T11:12:42+00:00"
   },
   {
-   "title": "Magic in the Motor City: Bears seize first place in NFC North behind T.J. Edwards’ tackle, offense’s late heroics",
-   "url": "https://allchgo.com/bears/bears-first-place-tj-edwards-tackle-offenses-heroics/",
-   "source": "CHGO Bears",
-   "group": "CHGO Bears",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://cdn.allcitynetwork.com/wp-content/uploads/sites/7/2026/11/26185957/2026-11-26T211305Z_2075720765_MT1USATODAY30452711_RTRMADP_3_NFL-CHICAGO-BEARS-AT-DETROIT-LIONS-1-1024x576.jpg",
+   "title": "Volvo's big batteries: We drive its updated 2028 plug-in hybrids",
+   "url": "https://arstechnica.com/cars/2026/11/volvos-big-batteries-we-drive-its-updated-2028-plug-in-hybrids/",
+   "source": "Ars Technica",
+   "group": "Ars Technica",
+   "topic": "ai",
+   "summary": "There’s just one thing we still don’t know: How much will they cost?",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/volvo-xc60-xc90-combo-1152x648.jpg",
    "age": "2d ago",
-   "published": "2026-11-27T01:14:22+00:00"
+   "published": "2026-11-27T08:00:53+00:00"
   },
   {
    "title": "Taiwan Navy Receives Last Tuo Chiang-class Missile Corvettes",
@@ -406,37 +379,37 @@
    "published": "2026-11-26T18:19:28+00:00"
   },
   {
-   "title": "La NFL Experience Barcelona se celebrará el domingo 6 de diciembre junto al RCD Espanyol en el RCDE Stadium",
-   "url": "https://www.chicagobears.com/news/la-nfl-experience-barcelona-se-celebrara-el-domingo-6-de-diciembre-junto-al-rcd-espanyol-en-el-rcde-stadium",
-   "source": "ChicagoBears.com",
-   "group": "ChicagoBears.com",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://static.clubs.nfl.com/image/private/t_editorial_landscape_12_desktop/bears/ogvna9866vsophagnqls.jpg",
+   "title": "GAO on How the Defense Department can Address Munitions Shortages",
+   "url": "https://news.usni.org/2026/11/26/gao-on-how-the-defense-department-can-address-munitions-shortages",
+   "source": "USNI News",
+   "group": "USNI News",
+   "topic": "defense",
+   "summary": "The following is the Nov. 19, 2026, Government Accountability Office report, DOD Munitions: Planning and Leadership Needed to Address Persistent Shortages. The report wa…",
+   "image": null,
    "age": "2d ago",
-   "published": "2026-11-26T15:06:00+00:00"
+   "published": "2026-11-26T14:48:32+00:00"
   },
   {
-   "title": "5 ways to help feed your neighbors by supporting Region food pantries",
-   "url": "https://nwitimes.com/opinion/columnists/jerry-davich/article_801af4e4-3151-4e6a-b5cf-9f938fcdd3f6.html",
-   "source": "NWI Times",
-   "group": "NWI Times",
-   "topic": "local",
-   "summary": "Local food pantries rely on community generosity, donations and volunteers to help feed struggling families, seniors and children.",
-   "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/8/73/87306fd6-b842-5c84-aed7-43b81e059b25/6a61b1723991a.image.jpg?resize=300%2C200",
-   "age": "2d ago",
-   "published": "2026-11-26T14:00:00+00:00"
+   "title": "Carla Babb Named Head of Content for Military Times and Defense News",
+   "url": "https://www.defensenews.com/news/2026/11/25/carla-babb-named-head-of-content-for-military-times-and-defense-news/",
+   "source": "Defense News",
+   "group": "Defense News",
+   "topic": "defense",
+   "summary": "Carla Babb is joining Military Times and Defense News as our new Head of Content. In nearly two decades covering national security and international affairs, Babb has ea…",
+   "image": "https://one.sightlinemg.com/wp-content/uploads/2026/11/Carla-Babb-Press-Release-Social-Image.png",
+   "age": "3d ago",
+   "published": "2026-11-25T21:51:50+00:00"
   },
   {
-   "title": "Thanksgiving gratitude for all the 'planet Jupiters' in our messy, chaotic lives | Davich",
-   "url": "https://nwitimes.com/opinion/columnists/jerry-davich/article_c7174f87-1a04-49f2-a192-1854c4f7beb2.html",
-   "source": "NWI Times",
-   "group": "NWI Times",
-   "topic": "local",
-   "summary": "Every family has a Jupiter — someone who absorbs life's chaos so others don't have to. This Thanksgiving, remember to thank yours.",
-   "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/3/70/370fb418-cb27-475a-a0a8-ef6b599f0f00/6b060863c96d4.image.jpg?resize=300%2C299",
-   "age": "2d ago",
-   "published": "2026-11-26T13:15:00+00:00"
+   "title": "Marine Corps Sets New Water Survival Requirements",
+   "url": "https://news.usni.org/2026/11/25/marine-corps-sets-new-water-survival-requirements",
+   "source": "USNI News",
+   "group": "USNI News",
+   "topic": "defense",
+   "summary": "The Marines have a new minimum fleet requirement for water survival, according to a policy released earlier this month. Under the new water survival novice qualification…",
+   "image": "https://news.usni.org/wp-content/uploads/2026/11/10011894-1-scaled.jpg",
+   "age": "3d ago",
+   "published": "2026-11-25T19:35:07+00:00"
   },
   {
    "title": "Delivery of first MV-75 for testing officially delayed amid funding setbacks: Army",
@@ -459,6 +432,28 @@
    "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/11/Capture-decran-le-2026-11-25-a-18.08.48-1024x561.png",
    "age": "3d ago",
    "published": "2026-11-25T17:45:00+00:00"
+  },
+  {
+   "title": "Israel increases defense budget by $5 billion as concerns continue over future funding",
+   "url": "https://breakingdefense.com/2026/11/israel-increases-defense-budget-by-5-billion-as-concerns-continue-over-future-funding/",
+   "source": "Breaking Defense",
+   "group": "Breaking Defense",
+   "topic": "defense",
+   "summary": "Israel has scrambled several times this year to increase its defense spending, at the cost of other priorities.",
+   "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2023/10/israel-tank-scaled-e1696872367451-1024x577.jpg",
+   "age": "3d ago",
+   "published": "2026-11-25T17:30:00+00:00"
+  },
+  {
+   "title": "Air Force issues Boeing $2.8 billion for more KC-46s",
+   "url": "https://breakingdefense.com/2026/11/air-force-issues-boeing-2-8-billion-for-more-kc-46s/",
+   "source": "Breaking Defense",
+   "group": "Breaking Defense",
+   "topic": "defense",
+   "summary": "The award brings the total number of air refuelers under contract to 203, and is the final production batch for the US Air Force under the program’s original fixed-price…",
+   "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2025/03/6990563-scaled-e1741031493269-1024x576.jpg",
+   "age": "3d ago",
+   "published": "2026-11-25T16:45:00+00:00"
   }
  ]
 }
