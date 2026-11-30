@@ -1,0 +1,114 @@
+{
+  "date": "2026-11-30",
+  "dateLabel": "Monday, November 30, 2026",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2026-11-30T21:46:04Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~3 days ago",
+      "empty": false,
+      "kicker": "Weekly market scorecard",
+      "subline": "Friday, November 27, 2026 close, still the most recent session with markets shut over the weekend — a holiday-shortened week that delivered Wall Street's sharpest rally in more than a year.",
+      "indices": [
+        { "name": "S&P 500", "close": "7,297.49", "change": "+5.6%", "heroLabel": "week", "sixMo": "-3.0%" },
+        { "name": "Dow", "close": "50,774.94", "change": "+5.5%", "heroLabel": "week", "sixMo": "+0.26%" },
+        { "name": "Nasdaq", "close": "24,129.50", "change": "+6.7%", "heroLabel": "week", "sixMo": "-9.5%" }
+      ],
+      "body": "Chip and AI names led the rebound from the prior week's AI-growth selloff — Micron, Marvell and SanDisk all surged and Anthropic shares climbed back above their IPO price — handing the Dow its biggest weekly gain since October 2022 on an upwardly revised GDP reading and Fed rate-cut optimism. The November jobs report and Nvidia CEO Jensen Huang's congressional appearance over China ties loom over the week ahead.",
+      "source": "Fox Business",
+      "url": "https://www.foxbusiness.com/markets/wall-street-stages-major-comeback-thanksgiving-shortened-trading-week"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Recent candidates — continued Sahel diplomacy and the Mexico DEA tip-line dispute — were already reported in the past two briefs, and no new, well-corroborated US-related international story from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "~3 days ago",
+      "empty": false,
+      "headline": "Taiwan logs sharp spike in PLA sorties as islanders vote in local elections",
+      "body": "Taiwan's Ministry of National Defense recorded 33 Chinese military aircraft sorties in the 24 hours through the morning of Saturday's nine-in-one local elections, 27 of which crossed the Taiwan Strait median line — a far sharper tempo than the single-digit daily counts logged earlier in the week.",
+      "source": "Taiwan Ministry of National Defense",
+      "url": "https://migflug.com/afterburner/taiwan-pla-aircraft-33-sorties-local-elections-2026/"
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "CENTCOM says it destroyed an Iranian drone boat laying mines in the Strait of Hormuz",
+      "body": "US Central Command said American forces observed Iran's IRGC launch an unmanned surface vessel that attempted to lay mines in the strait on Saturday and destroyed it with a precision strike before it could deploy them; Iran's IRGC Navy separately claimed two tankers were damaged by mines the same day, a claim CENTCOM has not confirmed.",
+      "source": "Maritime Executive",
+      "url": "https://maritime-executive.com/article/u-s-strikes-unmanned-vessel-laying-mines-in-the-strait-of-hormuz"
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Coverage of Golden Dome's planned space-interceptor tests and AI-enabled drone programs predates the 72-hour window and was previously reported; no new, dated military-technology development from a reputable outlet surfaced within that window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "~1h ago",
+      "empty": false,
+      "headline": "Researcher says a Claude-aided paper found a new weakness in post-quantum lattice cryptography",
+      "body": "Cryptographer Nadim Kobeissi said a forthcoming paper produced with help from Anthropic's Claude undermines assumptions behind lattice-based schemes such as RingLWE and ModuleLWE at 128-bit security settings; quantum-computing specialist Scott Aaronson and Bitcoin developers said the finding poses no practical threat yet, since exploiting it would require a quantum computer and it doesn't touch the elliptic-curve cryptography securing Bitcoin or Ethereum.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe"
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Tight end Colston Loveland's sprained MCL, confirmed over the weekend, was already reported in the past two briefs; no new, non-duplicate Bears story from an allowlisted outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Hendrick Motorsports' Nov. 16 announcement naming Adam Wall as Byron's new No. 24 crew chief was already reported in a prior brief; no new, non-spoiler Byron item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "byFaith's recent coverage of the Evangel Presbytery report and the PCA's largest-nurseries ranking was already reported in a prior brief; no new PCA item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    }
+  ]
+}
