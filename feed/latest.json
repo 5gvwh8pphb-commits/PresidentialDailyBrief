@@ -1,9 +1,9 @@
 {
- "generated": "2026-11-30T00:33:43+00:00",
+ "generated": "2026-11-30T09:13:56+00:00",
  "count": 40,
- "withImage": 39,
+ "withImage": 35,
  "bearsDay": false,
- "nascarDay": false,
+ "nascarDay": true,
  "sources": [
   "Ars Technica",
   "Breaking Defense",
@@ -13,30 +13,174 @@
   "NWI Times",
   "TechCrunch",
   "The War Zone",
-  "USNI News"
+  "USNI News",
+  "Yahoo Sports"
  ],
  "items": [
   {
-   "title": "Lainey Wilson says one country star jumped off golf cart to chase armadillos at her wedding",
-   "url": "https://www.foxnews.com/entertainment/lainey-wilson-says-one-country-star-jumped-off-golf-cart-chase-armadillos-her-wedding",
+   "title": "Shopping with Friends: Cyber Monday picks include Fox News merch, a Shark vacuum and more",
+   "url": "https://www.foxnews.com/deals/shopping-with-friends-cyber-monday-deals",
    "source": "Fox News",
    "group": "Fox News",
    "topic": "world",
-   "summary": "Lainey Wilson says one country star was the last guest on the dance floor at her wedding to Devlin Hodges, even chasing armadillos and jumping off a golf cart that night.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/lainey-wilson-cma.jpg?ve=1&tl=1",
-   "age": "33m ago",
-   "published": "2026-11-30T00:00:14+00:00"
+   "summary": "See the Cyber Monday picks from Shopping with Friends, including a gingerbread house snow globe, a Ninja tumbler blender and a Shark stick vacuum.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/524/cyber-monday.jpg?ve=1&tl=1",
+   "age": "1h ago",
+   "published": "2026-11-30T08:00:03+00:00"
   },
   {
-   "title": "Dave Chappelle defends Charlie Kirk joke, calls show leakers 'real' enemies of free speech",
-   "url": "https://www.foxnews.com/media/dave-chappelle-defends-charlie-kirk-joke-calls-show-leakers-real-enemies-free-speech",
+   "title": "US forces destroy Iranian sea drone attempting to lay mines in Strait of Hormuz, military says",
+   "url": "https://www.foxnews.com/world/us-forces-destroy-iranian-sea-drone-attempting-lay-mines-strait-hormuz-military-says",
    "source": "Fox News",
    "group": "Fox News",
    "topic": "world",
-   "summary": "Dave Chappelle defended his Charlie Kirk assassination joke, claiming leakers of his Karmageddon show footage are the true enemies of free speech.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/chappelle-kirk-split.jpg?ve=1&tl=1",
-   "age": "33m ago",
-   "published": "2026-11-30T00:00:10+00:00"
+   "summary": "CENTCOM announced a U.S. precision strike destroyed an Iranian unmanned vessel in the Strait of Hormuz before any sea mines were laid, keeping routes clear.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/centcom-strike-iran-sea-drone.png?ve=1&tl=1",
+   "age": "1h ago",
+   "published": "2026-11-30T07:50:08+00:00"
+  },
+  {
+   "title": "Texas man accused of shooting ex to death in front of their kids as she was making food for Thanksgiving",
+   "url": "https://www.foxnews.com/us/texas-man-accused-shooting-ex-death-front-kids-she-making-food-thanksgiving",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "Michael Jones, 41, faces a murder charge after allegedly shooting Sherisse Scott at her San Antonio apartment door while four of her children were inside.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/texas-woman-killed-by-ex.png?ve=1&tl=1",
+   "age": "1h ago",
+   "published": "2026-11-30T07:45:59+00:00"
+  },
+  {
+   "title": "Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+   "url": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "Lenders had less than $10 available to withdraw from a $105 million USD1 pool after World Liberty Financial’s WLFI token tumbled more than 50%.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108350005-1786739881279-gettyimages-2265823883-bonaviri-worldlib260313_np4Y4.jpeg?v=1786739904&amp;w=1920&amp;h=1080",
+   "age": "1h ago",
+   "published": "2026-11-30T07:27:33+00:00"
+  },
+  {
+   "title": "Hendrick Motorsports' 2026 NASCAR O'Reilly season in review",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSFduaHJoMWtTZjk2MWVTLW45bkJYUTJrVm41ZVBxYWh4NGxpdURTRGxpQjFXT2Y2NEgzRDMtZDVjLW9vOHI3TkdSR3piWkV1N2lncFRPOVlBbmgyS2VlaGRFUzlJckZKWkFzSDM0YUlOTlUzMG1uZXA0S0FTd2kzdU8yVFp0WU9MemhNRms5R0p1aFR1NjZwU0dtdUk?oc=5",
+   "source": "Yahoo Sports",
+   "group": "Byron & Hendrick",
+   "topic": "nascar",
+   "summary": "",
+   "image": null,
+   "age": "1h ago",
+   "published": "2026-11-30T07:21:00+00:00"
+  },
+  {
+   "title": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
+   "url": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "Sakana AI CEO David Ha said foundation models depreciate rapidly and that AI advances could sharply reduce the cost of training large models.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108560503-1796013286356-gettyimages-2199976423-AFP_36YA3D9.jpeg?v=1796013301&amp;w=1920&amp;h=1080",
+   "age": "1h ago",
+   "published": "2026-11-30T07:20:26+00:00"
+  },
+  {
+   "title": "Hendrick Motorsports' 2026 NASCAR Cup Series season in review",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbFF4NEVsOUZqYXd5S2ZCZWlCaTYzQzZ2aUJEV2RXRHlhcVhKcVUwWFFtS0VYVUdkRDI1bEllZVZKYjdTRHVWRFJTeldibTNRbk1wQ1dCaWlpalhINko0OUZWcHZ6XzcyQUVfSloxcW9EbjBWMVdaUGJnRzlFTlJydnhTRTZEb3FGdkFpZHFGeG5KUkU2b0h3?oc=5",
+   "source": "Yahoo Sports",
+   "group": "Byron & Hendrick",
+   "topic": "nascar",
+   "summary": "",
+   "image": null,
+   "age": "2h ago",
+   "published": "2026-11-30T06:59:00+00:00"
+  },
+  {
+   "title": "Don't miss Amazon's best Cyber Monday deals – up to 71% off",
+   "url": "https://www.foxnews.com/deals/amazon-cyber-monday-deals",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "Amazon s Cyber Monday deals include Levi’s that are less than $50 and generators, tech, beauty products and more up to 61% off.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/524/istock-1620250628.jpg?ve=1&tl=1",
+   "age": "2h ago",
+   "published": "2026-11-30T06:30:16+00:00"
+  },
+  {
+   "title": "Hendrick Motorsports reveals Alex Bowman's crew chief for 2027",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaFh6a3FST2RyZENqUlNKdWpwbndTT3RlWEFsRTVPNDNmMkNEWFBZWjZMY0F0aXQwdXBoc01CU1d1MktIbXVzOHVkS3JGb0pLbjdhNklsS0NaMnZYaElNNmM1bnlDdlJJUkU4TFI4cDR2WFVyUU9XZW5SZUlWcEhtVWRzYUhaemthS1A1N0ZMcG1UZEI5Vk96ZnpGdDFPdw?oc=5",
+   "source": "Yahoo Sports",
+   "group": "Byron & Hendrick",
+   "topic": "nascar",
+   "summary": "",
+   "image": null,
+   "age": "3h ago",
+   "published": "2026-11-30T06:10:00+00:00"
+  },
+  {
+   "title": "Hendrick Motorsports reveals William Byron's crew chief for 2027",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMFE3MUxKUk5wQ1BDcmpmOEltOGF1UU9BMTdLbVlWTHE3NUowdVMxR3Rfd1p2UzE1ZU9VQlNvM29jN0dlczZWYkdMZnQyOUM2d2ltdGw4TnJfa2FVbGpQRml0T1lkVTAtOXRMLWFjYkVkMUZEdlVQckppeHJ2MXJUQkdLSVcwaWpSZnpNTXo3dHh5ZUE5SUc1ZzRqTlhBMXdT?oc=5",
+   "source": "Yahoo Sports",
+   "group": "Byron & Hendrick",
+   "topic": "nascar",
+   "summary": "",
+   "image": null,
+   "age": "3h ago",
+   "published": "2026-11-30T06:09:00+00:00"
+  },
+  {
+   "title": "'Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year",
+   "url": "https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "In July last year, Trump had called the Indian economy 'dead' in a post on Truth Social and lifted tariffs on Indian goods to 50%.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108560502-1796012511677-gettyimages-2305027755-AFP_D7PZ3TA.jpeg?v=1796012534&amp;w=1920&amp;h=1080",
+   "age": "4h ago",
+   "published": "2026-11-30T05:11:28+00:00"
+  },
+  {
+   "title": "Medvedev suggests Boris Johnson should be hanged, warns of NATO war over Ukraine troop proposal",
+   "url": "https://www.foxnews.com/world/medvedev-suggests-boris-johnson-should-hanged-warns-nato-war-over-ukraine-troop-proposal",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "Former Russian President Dmitry Medvedev says Boris Johnson should be hanged over his call for European troops in Ukraine before a ceasefire is reached.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/medvedev-johnson.jpg?ve=1&tl=1",
+   "age": "4h ago",
+   "published": "2026-11-30T05:00:29+00:00"
+  },
+  {
+   "title": "Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election",
+   "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "Spain’s election toppled Sánchez, a leading leftist and vocal Trump critic, drawing cheers from right-wing leaders including Trump.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108560460-1796008326419-gettyimages-2306700633-AFP_D8W8684.jpeg?v=1796008356&amp;w=1920&amp;h=1080",
+   "age": "5h ago",
+   "published": "2026-11-30T04:12:00+00:00"
+  },
+  {
+   "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+   "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108553240-17949333922026-11-17t163422z_8978460_rc2spoab868l_rtrmadp_0_iran-crisis-tanker.jpeg?v=1794934694&amp;w=1920&amp;h=1080",
+   "age": "6h ago",
+   "published": "2026-11-30T02:34:00+00:00"
+  },
+  {
+   "title": "New regional alliances are forming, and how the GCC can expand its local industry",
+   "url": "https://breakingdefense.com/2026/11/new-regional-alliances-are-forming-and-how-the-gcc-can-expand-its-local-industry/",
+   "source": "Breaking Defense",
+   "group": "Breaking Defense",
+   "topic": "defense",
+   "summary": "Middle East Bureau Chief Agnes Helou breaks down new relationships that are forming in the region.",
+   "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/11/MEDD-118-PB.00_05_30_02.Still006-1024x576.jpg",
+   "age": "8h ago",
+   "published": "2026-11-30T01:00:00+00:00"
   },
   {
    "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
@@ -46,85 +190,8 @@
    "topic": "ai",
    "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/11/astrobase-co-founders.jpg?resize=1200,800",
-   "age": "33m ago",
+   "age": "9h ago",
    "published": "2026-11-30T00:00:00+00:00"
-  },
-  {
-   "title": "Yankees sign Luis Arraez, 3-time batting champion, to $45M deal before likely MLB lockout",
-   "url": "https://www.foxnews.com/outkick-sports/yankees-sign-luis-arraez-3-time-batting-champion-45m-deal-before-likely-mlb-lockout",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Luis Arraez reportedly agreed to a three-year, $45 million deal with the New York Yankees, bringing a three-time batting champion ahead of the MLB lockout.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/luis-arraez-phillies-astros-citizens-bank-park.jpg?ve=1&tl=1",
-   "age": "42m ago",
-   "published": "2026-11-29T23:51:07+00:00"
-  },
-  {
-   "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-   "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108114154-1741710289993-gettyimages-2203965898-porzycki-starlink250311_npDzQ.jpeg?v=1741710333&amp;w=1920&amp;h=1080",
-   "age": "50m ago",
-   "published": "2026-11-29T23:43:42+00:00"
-  },
-  {
-   "title": "Orange County weighs renaming John Wayne Airport after famed actor's Hall of Fame rejection",
-   "url": "https://www.foxnews.com/media/orange-county-weighs-renaming-john-wayne-airport-after-famed-actors-hall-fame-rejection",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "John Wayne Airport could revert to its former Orange County Airport name under a new proposal, weeks after the actor s failed Hall of Fame nomination.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/931/523/john-wayne-airport-santa-ana-fox-news-001.jpeg?ve=1&tl=1",
-   "age": "1h ago",
-   "published": "2026-11-29T23:15:31+00:00"
-  },
-  {
-   "title": "Russell Brand is 'praying' daily and reading Bible to birds in prison, wife Laura reveals",
-   "url": "https://www.foxnews.com/entertainment/russell-brand-praying-daily-reading-bible-birds-prison-wife-laura-reveals",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Russell Brand is praying every day from prison, wife Laura Brand reveals, as he reads the Bible aloud to birds during his 10-year sentence.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/russell-brand-laura.jpg?ve=1&tl=1",
-   "age": "1h ago",
-   "published": "2026-11-29T23:05:37+00:00"
-  },
-  {
-   "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
-   "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108296706-1777015790399-gettyimages-2195904316-TFSPI_28012025-4051.jpeg?v=1777016004&amp;w=1920&amp;h=1080",
-   "age": "1h ago",
-   "published": "2026-11-29T23:03:44+00:00"
-  },
-  {
-   "title": "Jets rookie David Bailey makes franchise history, but limps off field in win over Dolphins",
-   "url": "https://www.foxnews.com/outkick-sports/jets-rookie-david-bailey-makes-nfl-franchise-history-limps-off-field-win-dolphins",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "David Bailey broke the Jets rookie sack record and ties an NFL mark for most sacks through 11 games, but a late limp against the Dolphins raises concern.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/david-bailey-jets-dolphins-reaction.jpg?ve=1&tl=1",
-   "age": "1h ago",
-   "published": "2026-11-29T23:02:54+00:00"
-  },
-  {
-   "title": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
-   "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108559840-1795691440117-gettyimages-2306294564-AFP_D8MK768.jpeg?v=1795991946&amp;w=1920&amp;h=1080",
-   "age": "2h ago",
-   "published": "2026-11-29T22:26:45+00:00"
   },
   {
    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
@@ -134,7 +201,7 @@
    "topic": "ai",
    "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/11/2.-Dubai-future-week-2026-.jpg?resize=1200,675",
-   "age": "2h ago",
+   "age": "11h ago",
    "published": "2026-11-29T21:54:57+00:00"
   },
   {
@@ -145,7 +212,7 @@
    "topic": "ai",
    "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
    "image": "https://techcrunch.com/wp-content/uploads/2024/02/variston-spyware-barcelona.jpg?resize=1200,675",
-   "age": "3h ago",
+   "age": "11h ago",
    "published": "2026-11-29T21:29:31+00:00"
   },
   {
@@ -156,30 +223,8 @@
    "topic": "ai",
    "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
    "image": "https://techcrunch.com/wp-content/uploads/2025/03/mailbox-letters-Getty.jpg?resize=1200,800",
-   "age": "4h ago",
+   "age": "12h ago",
    "published": "2026-11-29T20:20:12+00:00"
-  },
-  {
-   "title": "'Hunger Games' feasts at lackluster Thanksgiving box office",
-   "url": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "The Thanksgiving holiday generated an estimated $217 million in ticket sales, one of the lowest hauls in modern cinematic history, according to Rentrak.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108560396-1795975674353-SOTR_Cropped.png?v=1795975807&amp;w=1920&amp;h=1080",
-   "age": "4h ago",
-   "published": "2026-11-29T19:55:37+00:00"
-  },
-  {
-   "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
-   "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-   "source": "TechCrunch",
-   "group": "TechCrunch",
-   "topic": "ai",
-   "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217852528.jpg?resize=1200,800",
-   "age": "4h ago",
-   "published": "2026-11-29T19:46:59+00:00"
   },
   {
    "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
@@ -189,7 +234,7 @@
    "topic": "ai",
    "summary": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/visionTOP-1152x648.jpg",
-   "age": "6h ago",
+   "age": "14h ago",
    "published": "2026-11-29T18:23:27+00:00"
   },
   {
@@ -200,19 +245,8 @@
    "topic": "local",
    "summary": "After overcoming personal tragedy and hardship, Tamye Diaferio turned her struggles into a mission of generosity, bringing Christmas magic and hope to families through h…",
    "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/5/dd/5dd635b7-c040-41d7-8b0e-88252f89157b/6b0b224649f72.image.jpg?resize=300%2C288",
-   "age": "11h ago",
+   "age": "19h ago",
    "published": "2026-11-29T13:15:00+00:00"
-  },
-  {
-   "title": "Netflix's gaming strategy is maturing. Will it pay off?",
-   "url": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "Netflix has narrowed its gaming push to four areas as it seeks stronger engagement, retention and a clearer payoff from games.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108555406-1795104521082-gettyimages-2299273885-TFSPI_11102026-7269.jpeg?v=1795104544&amp;w=1920&amp;h=1080",
-   "age": "11h ago",
-   "published": "2026-11-29T13:00:01+00:00"
   },
   {
    "title": "SEN. TODD YOUNG | Indiana is leading the next chapter of American aviation",
@@ -222,7 +256,7 @@
    "topic": "local",
    "summary": "Indiana's strengths position it not only to develop the next generation of drones, but to manufacture them here at home.",
    "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/1/f5/1f52635e-b815-52af-af6f-aad1be9102ba/68522256c1346.image.jpg",
-   "age": "12h ago",
+   "age": "21h ago",
    "published": "2026-11-29T12:00:00+00:00"
   },
   {
@@ -233,7 +267,7 @@
    "topic": "local",
    "summary": "GEORGE GRENCHIK: Our up-the-road neighbors, the Milwaukee Brewers are World Series champions for the first time ever.",
    "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/3/dd/3dd382ba-e9e2-11ed-9d74-9f64edd54298/6452ab4df14f0.image.jpg?resize=300%2C400",
-   "age": "12h ago",
+   "age": "21h ago",
    "published": "2026-11-29T11:45:00+00:00"
   },
   {
@@ -301,17 +335,6 @@
    "image": "https://www.twz.com/wp-content/uploads/2026/11/BAE-Systems-CV90-IFV_340960.jpg?quality=85",
    "age": "2d ago",
    "published": "2026-11-27T18:57:35+00:00"
-  },
-  {
-   "title": "Sneak Down The Chimney Undetected In This Newly Upgraded Very Stealthy Christmas Tree T-Shirt",
-   "url": "https://www.twz.com/uncategorized/sneak-down-the-chimney-undetected-in-this-newly-upgraded-very-stealthy-christmas-tree-t-shirt",
-   "source": "The War Zone",
-   "group": "The War Zone",
-   "topic": "defense",
-   "summary": "We are releasing a new variant of our hugely popular Silent Night T-shirt, along with three other reissued shirts in new colors for the holidays! The post Sneak Down The…",
-   "image": "https://www.twz.com/wp-content/uploads/2026/11/Silent-Night-black12.jpg?quality=85&w=2048",
-   "age": "2d ago",
-   "published": "2026-11-27T18:54:01+00:00"
   },
   {
    "title": "The best Black Friday deals Ars could find",
@@ -402,17 +425,6 @@
    "published": "2026-11-27T11:32:10+00:00"
   },
   {
-   "title": "Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026",
-   "url": "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/",
-   "source": "Ars Technica",
-   "group": "Ars Technica",
-   "topic": "ai",
-   "summary": "We polled the Ars staff about their favorite pickups this year; here's the list.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/ars-gifts-2026-1152x648.jpg",
-   "age": "2d ago",
-   "published": "2026-11-27T11:30:04+00:00"
-  },
-  {
    "title": "France kicks off defense-industry pact to build up counter-drone efforts",
    "url": "https://www.defensenews.com/global/europe/2026/11/27/france-kicks-off-defense-industry-pact-to-build-up-counter-drone-efforts/",
    "source": "Defense News",
@@ -444,17 +456,6 @@
    "image": null,
    "age": "3d ago",
    "published": "2026-11-26T14:48:32+00:00"
-  },
-  {
-   "title": "5 ways to help feed your neighbors by supporting Region food pantries",
-   "url": "https://nwitimes.com/opinion/columnists/jerry-davich/article_801af4e4-3151-4e6a-b5cf-9f938fcdd3f6.html",
-   "source": "NWI Times",
-   "group": "NWI Times",
-   "topic": "local",
-   "summary": "Local food pantries rely on community generosity, donations and volunteers to help feed struggling families, seniors and children.",
-   "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/8/73/87306fd6-b842-5c84-aed7-43b81e059b25/6a61b1723991a.image.jpg?resize=300%2C200",
-   "age": "3d ago",
-   "published": "2026-11-26T14:00:00+00:00"
   }
  ]
 }
