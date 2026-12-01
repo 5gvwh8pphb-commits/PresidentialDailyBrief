@@ -1,65 +1,257 @@
 {
- "generated": "2026-11-30T22:45:22+00:00",
+ "generated": "2026-12-01T11:20:33+00:00",
  "count": 40,
- "withImage": 36,
- "bearsDay": false,
+ "withImage": 37,
+ "bearsDay": true,
  "nascarDay": true,
  "sources": [
   "AOL.com",
   "Ars Technica",
   "Breaking Defense",
+  "CBS Sports NFL",
+  "CHGO Bears",
   "CNBC",
+  "ChicagoBears.com",
   "Defense News",
   "Fox News",
+  "NWI Times",
   "TechCrunch",
   "The War Zone",
   "USNI News",
+  "Windy City Gridiron",
   "Yahoo Sports"
  ],
  "items": [
   {
-   "title": "Nine European gadgets worth gifting this holiday season",
-   "url": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
+   "title": "Pilot’s plane was seized over Budweiser beer – now he’s in Supreme Court fight ‘about what’s right and wrong’",
+   "url": "https://www.foxnews.com/us/pilots-plane-seized-budweiser-beer-supreme-court-fight-whats-right-wrong",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "Ken Jouppi, 83, says he never dreamed his fight over Alaska s seizure of his $95,000 Cessna would reach the U.S. Supreme Court, where it lands Tuesday.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/ken-jouppi-fighting-supreme-court-to-reclaim-plane-3.jpg?ve=1&tl=1",
+   "age": "19m ago",
+   "published": "2026-12-01T11:00:44+00:00"
+  },
+  {
+   "title": "Congress turns up heat as Huang heads to the Hill with questions swirling over Trump's Nvidia assurances",
+   "url": "https://www.foxnews.com/politics/congress-turns-up-heat-huang-heads-hill-questions-swirling-over-trumps-nvidia-assurances",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "Jensen Huang heads to Capitol Hill this week as House and Senate committees probe alleged Nvidia chip diversion to China and ties to Chinese intelligence.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/Jensen-Huang-Nvidia-chips.png?ve=1&tl=1",
+   "age": "20m ago",
+   "published": "2026-12-01T11:00:24+00:00"
+  },
+  {
+   "title": "Jensen Huang faces a tightrope walk before Congress amid spy scandal",
+   "url": "https://www.cnbc.com/2026/12/01/jensen-huang-congress-nvidia-china.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "Lawmakers worry an affair the Nvidia CEO had may have jeopardized U.S. national security and artificial intelligence dominance.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108341193-17852564392026-07-28t163109z_1918297756_rc24nma8uttc_rtrmadp_0_nvida-huang-ai.jpeg?v=1796081280&amp;w=1920&amp;h=1080",
+   "age": "20m ago",
+   "published": "2026-12-01T11:00:01+00:00"
+  },
+  {
+   "title": "Chicago Bears News: Bears prepare for Jacksonville Jaguars",
+   "url": "https://www.windycitygridiron.com/chicago-bears-news/128694/chicago-bears-news-bears-prepare-for-jacksonville-jaguars",
+   "source": "Windy City Gridiron",
+   "group": "Windy City Gridiron",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://platform.windycitygridiron.com/wp-content/uploads/sites/180/2026/11/gettyimages-2178227448.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "age": "20m ago",
+   "published": "2026-12-01T11:00:00+00:00"
+  },
+  {
+   "title": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
+   "url": "https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "From U.S. President Donald Trump resigning to humans not being allowed to drive on the road, Saxo Bank laid out its most outrageous 2027 predictions on Monday.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108558891-17955580042026-11-24t220218z_1455087937_rc2kuoayz91p_rtrmadp_0_usa-trump.jpeg?v=1795558033&amp;w=1920&amp;h=1080",
+   "age": "1h ago",
+   "published": "2026-12-01T10:15:18+00:00"
+  },
+  {
+   "title": "SIMON HANKINSON: Nidal Hasan flew terror red flags for years before Fort Hood attack",
+   "url": "https://www.foxnews.com/opinion/simon-hankinson-nidal-hasan-flew-terror-red-flags-years-before-fort-hood-attack",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "Nidal Hasan faces execution by firing squad on December 3 in Killeen, Texas, 17 years after his Fort Hood rampage killed 13 and wounded over 30.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/1200/675/nidal-hasan-fort-hood-split.png?ve=1&tl=1",
+   "age": "1h ago",
+   "published": "2026-12-01T10:00:42+00:00"
+  },
+  {
+   "title": "LIZ PEEK: Democrats stumble over how to pay for their socialist agenda",
+   "url": "https://www.foxnews.com/opinion/liz-peek-democrats-stumble-pay-socialist-agenda",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "The reality is this: the U.S. has a spending problem, stemming from the out-of-control outlays sanctioned by Congress during and after the pandemic",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/us-national-debt-4.jpg?ve=1&tl=1",
+   "age": "1h ago",
+   "published": "2026-12-01T10:00:36+00:00"
+  },
+  {
+   "title": "Nvidia announces Nemotron 4 with open model champion Huang back at the helm",
+   "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "The announcement reinforces Nvidia's role as the biggest corporate backer of open-weight models.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108560985-1796067850648-gettyimages-2249114561-HUANG_SENATE.jpeg?v=1796067867&amp;w=1920&amp;h=1080",
+   "age": "1h ago",
+   "published": "2026-12-01T10:00:01+00:00"
+  },
+  {
+   "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
+   "url": "https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "Tata Sons is the holding company of the Indian multinational conglomerate Tata Group, which owns Jaguar Land Rover, Air India and Apple's key supplier Tata Electronics.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108561266-1796109369291-gettyimages-2290416457-INDIA_TATA.jpeg?v=1796109396&amp;w=1920&amp;h=1080",
+   "age": "2h ago",
+   "published": "2026-12-01T08:33:20+00:00"
+  },
+  {
+   "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+   "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
    "source": "TechCrunch",
    "group": "TechCrunch",
    "topic": "ai",
-   "summary": "While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2200759894.jpeg?resize=1200,794",
-   "age": "4m ago",
-   "published": "2026-11-30T22:40:40+00:00"
+   "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/soket-ai-co-founders.jpg?resize=1200,800",
+   "age": "2h ago",
+   "published": "2026-12-01T08:30:00+00:00"
   },
   {
-   "title": "First Image Of Mysterious Chinese Naval Ship",
+   "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+   "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+   "source": "TechCrunch",
+   "group": "TechCrunch",
+   "topic": "ai",
+   "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/Thibaut-and-Michael-Aries.jpg?resize=1200,800",
+   "age": "3h ago",
+   "published": "2026-12-01T08:00:00+00:00"
+  },
+  {
+   "title": "Eight Sleep offers free replacements after update disables some of its older devices",
+   "url": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/",
+   "source": "TechCrunch",
+   "group": "TechCrunch",
+   "topic": "ai",
+   "summary": "Multiple Eight Sleep users reported this month that their devices have been bricked.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/03/Eight-Sleep-Pod-5-Hero-1.png?resize=1200,674",
+   "age": "4h ago",
+   "published": "2026-12-01T06:54:40+00:00"
+  },
+  {
+   "title": "2027 NFL Draft order: Full list of first-round picks, team needs after Week 12",
+   "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-full-list-of-first-round-picks-team-needs-after-week-12/",
+   "source": "CBS Sports NFL",
+   "group": "CBS Sports NFL",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://sportshub.cbsistatic.com/i/2026/11/12/2b009960-1b97-445f-a37d-c64fdc78dcf3/gettyimages-2299737364-1.jpg",
+   "age": "6h ago",
+   "published": "2026-12-01T04:39:13+00:00"
+  },
+  {
+   "title": "New MH-60R/CG U.S. Coast Guard Helicopter Unveiled",
+   "url": "https://www.twz.com/sea/new-mh-60r-cg-u-s-coast-guard-helicopter-unveiled",
+   "source": "The War Zone",
+   "group": "The War Zone",
+   "topic": "defense",
+   "summary": "The new Seahawk derivative will have a host of special features and will begin to replace the service's aging MH-65 Dolphins. The post New MH-60R/CG U.S. Coast Guard Hel…",
+   "image": "https://www.twz.com/wp-content/uploads/2026/11/mh-60r-cg-version-for-the-us-coast-guard-unveiled.jpg?quality=85",
+   "age": "8h ago",
+   "published": "2026-12-01T02:28:54+00:00"
+  },
+  {
+   "title": "YFQ-42A Vengeance Fires Its First Missile And Did It From Its Weapons Bay",
+   "url": "https://www.twz.com/air/yfq-42a-vengeance-fires-its-first-missile-and-did-it-from-its-weapons-bay",
+   "source": "The War Zone",
+   "group": "The War Zone",
+   "topic": "defense",
+   "summary": "General Atomics has made history with the first air-to-air missile shot from a Collaborative Combat Aircraft-like drone's weapons bay. The post YFQ-42A Vengeance Fires I…",
+   "image": "https://www.twz.com/wp-content/uploads/2026/11/FQ44A.jpg?quality=85&w=2048",
+   "age": "10h ago",
+   "published": "2026-12-01T01:14:55+00:00"
+  },
+  {
+   "title": "‘Not an accident’: Russian missiles hit Poland as Ukraine’s allies wrap first major postwar force drill",
+   "url": "https://www.defensenews.com/global/europe/2026/11/30/not-an-accident-russian-missiles-hit-poland-as-ukraines-allies-wrap-first-major-postwar-force-drill/",
+   "source": "Defense News",
+   "group": "Defense News",
+   "topic": "defense",
+   "summary": "Poland called the strike a provocation timed to the coalition’s showcase as coalition co-leader France said that the force could deploy “tomorrow if necessary.\"",
+   "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/Screenshot-2026-11-30-at-7.41.26-PM.png",
+   "age": "10h ago",
+   "published": "2026-12-01T00:46:59+00:00"
+  },
+  {
+   "title": "Use FanDuel promo code to get $250 bonus bets for Buccaneers vs. Panthers, NFL Week 12 Monday Night Football",
+   "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-250-bonus-bets-for-buccaneers-vs-panthers-nfl-week-12-monday-night-football/",
+   "source": "CBS Sports NFL",
+   "group": "CBS Sports NFL",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://sportshub.cbsistatic.com/i/2026/11/22/2c19d49c-2186-4fb5-ad6f-22aabdcdd8b7/fanduel-thanksgiving-promo.png",
+   "age": "11h ago",
+   "published": "2026-12-01T00:07:42+00:00"
+  },
+  {
+   "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Panthers vs. Buccaneers, NFL Monday Night Football",
+   "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-panthers-vs-buccaneers-nfl-monday-night-football/",
+   "source": "CBS Sports NFL",
+   "group": "CBS Sports NFL",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://sportshub.cbsistatic.com/i/2026/09/29/a90f0e22-5b54-4b88-8257-901a4e7cd93f/kalshi-promo-code-cbssports55.jpg",
+   "age": "11h ago",
+   "published": "2026-12-01T00:05:21+00:00"
+  },
+  {
+   "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+   "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+   "source": "Ars Technica",
+   "group": "Ars Technica",
+   "topic": "ai",
+   "summary": "\"We made our accounting folks extremely ecstatic.\"",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2270382580-1152x648-1796077367.jpg",
+   "age": "11h ago",
+   "published": "2026-11-30T23:29:26+00:00"
+  },
+  {
+   "title": "New Exotic Chinese Trimaran Naval Ship Caught On Satellite Imagery",
    "url": "https://www.twz.com/news-features/new-exotic-chinese-trimaran-naval-ship-caught-on-satellite-imagery",
    "source": "The War Zone",
    "group": "The War Zone",
    "topic": "defense",
-   "summary": "A satellite image of one of China's largest shipyards gives us our first glimpse of the exotic trimaran vessel. The post First Image Of Mysterious Chinese Naval Ship app…",
+   "summary": "We have gotten our first images of a previously reported mysterious vessel at one of China's largest shipyards. The post New Exotic Chinese Trimaran Naval Ship Caught On…",
    "image": "https://www.twz.com/wp-content/uploads/2026/11/bizarre-chinese-trimaran-shanghai-satellite-imagery-copy.jpg?quality=85",
-   "age": "4m ago",
+   "age": "12h ago",
    "published": "2026-11-30T22:40:37+00:00"
   },
   {
-   "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
-   "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108558516-17955383482025-12-03t204438z_1611070846_rc269iamutg0_rtrmadp_0_nvidia-huang-congress.jpeg?v=1795635517&amp;w=1920&amp;h=1080",
-   "age": "11m ago",
-   "published": "2026-11-30T22:34:10+00:00"
-  },
-  {
-   "title": "Kristin Juszczyk responds after husband Kyle says Seahawks' Nick Emmanwori made vulgar remarks about her",
-   "url": "https://www.foxnews.com/outkick-sports/kristin-juszczyk-responds-husband-kyle-seahawks-nick-emmanwori-vulgar-remarks",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Kristin Juszczyk decided to be sly with her latest social media post after an altercation involving her husband, 49ers Kyle Juszczyk, and the Seahawks.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/kristin-juszczyk-warriors-lakers-game.jpg?ve=1&tl=1",
-   "age": "20m ago",
-   "published": "2026-11-30T22:24:56+00:00"
+   "title": "Chicago Bears sign running back Dameon Pierce",
+   "url": "https://www.windycitygridiron.com/chicago-bears-roster/128675/chicago-bears-sign-running-back-dameon-pierce-roschon-johnson-salvon-ahmed-practice-squad",
+   "source": "Windy City Gridiron",
+   "group": "Windy City Gridiron",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://platform.windycitygridiron.com/wp-content/uploads/sites/180/2026/11/gettyimages-2301955049.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "age": "12h ago",
+   "published": "2026-11-30T22:35:00+00:00"
   },
   {
    "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
@@ -69,30 +261,8 @@
    "topic": "ai",
    "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface.png",
-   "age": "26m ago",
+   "age": "13h ago",
    "published": "2026-11-30T22:19:21+00:00"
-  },
-  {
-   "title": "Americans warned to leave volatile nation 'immediately' amid terror threats",
-   "url": "https://www.foxnews.com/travel/americans-warned-leave-volatile-nation-immediately-amid-terror-threats",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "The U.S. State Department s Level 4 advisory urges Americans in Afghanistan to leave immediately, as no embassy in Kabul means no routine or emergency help.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/afghanistan-boats.jpg?ve=1&tl=1",
-   "age": "27m ago",
-   "published": "2026-11-30T22:17:39+00:00"
-  },
-  {
-   "title": "Pentagon Needs Billions For Munitions Storage Bunkers For All The New Weapons It’s Building",
-   "url": "https://www.twz.com/air/pentagon-needs-billions-for-munitions-storage-bunkers-for-all-the-new-weapons-its-building",
-   "source": "The War Zone",
-   "group": "The War Zone",
-   "topic": "defense",
-   "summary": "The U.S. is trying to refill and expand its weapons stockpile and it needs bunkers that aren't crumbling, and more of them, to store all of it. The post Pentagon Needs B…",
-   "image": "https://www.twz.com/wp-content/uploads/2026/11/Weapons-storage-igloo.jpg?quality=85",
-   "age": "32m ago",
-   "published": "2026-11-30T22:12:58+00:00"
   },
   {
    "title": "China’s new export rules may block US access to robotics hardware",
@@ -102,7 +272,7 @@
    "topic": "ai",
    "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg",
-   "age": "37m ago",
+   "age": "13h ago",
    "published": "2026-11-30T22:07:30+00:00"
   },
   {
@@ -113,63 +283,19 @@
    "topic": "defense",
    "summary": "A review of Tricare’s network provider directories found that up to 75% of listings have inaccuracies, a problem that could slow down military personnel and families’ ac…",
    "image": "https://one.sightlinemg.com/wp-content/uploads/2026/11/10090652.jpg",
-   "age": "40m ago",
+   "age": "13h ago",
    "published": "2026-11-30T22:04:25+00:00"
   },
   {
-   "title": "Reporter’s Notebook: Duffy’s $50B FAA plan faces Senate turbulence before Democrats take control",
-   "url": "https://www.foxnews.com/politics/reporters-notebook-duffys-50b-faa-plan-faces-senate-turbulence-democrats-take-control",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Transportation Secretary Sean Duffy seeks $50 billion for FAA modernization, but Senate Republicans lack the 51 votes needed to pass a reconciliation bill.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/sean-duffy-faa-fox-news.png?ve=1&tl=1",
-   "age": "41m ago",
-   "published": "2026-11-30T22:04:16+00:00"
-  },
-  {
-   "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
-   "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang, whose recent turmoil has raised concerns about U.S. AI chip diversion to China.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108522628-1793842915678-gettyimages-2276184284-aw1a5970_r6lydbm8.jpeg?v=1793842950&amp;w=1920&amp;h=1080",
-   "age": "42m ago",
-   "published": "2026-11-30T22:02:52+00:00"
-  },
-  {
-   "title": "Bill Maher criticizes ‘Queers for Palestine’ shirts, claims activists have ‘not done the work’",
-   "url": "https://www.foxnews.com/media/bill-maher-criticizes-queers-palestine-shirts-claims-activists-not-done-work",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Bill Maher slammed Queers for Palestine on his Club Random podcast, telling Jim Norton activists haven t done the work to grasp LGBTQ risks in Gaza.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/05/931/523/protests-maher.png?ve=1&tl=1",
-   "age": "44m ago",
-   "published": "2026-11-30T22:00:46+00:00"
-  },
-  {
-   "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
-   "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "\"We're looking seriously at a challenge\" of Trump's new tariff plans, Liberty Justice Center Chairman and CEO Sara Albrecht told CNBC.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108557930-1795474352613-gettyimages-2306083518-AFP_D8EF7G3.jpeg?v=1796075335&amp;w=1920&amp;h=1080",
-   "age": "44m ago",
-   "published": "2026-11-30T22:00:35+00:00"
-  },
-  {
-   "title": "Troy Aikman implies that Joe Buck has the power to stop him from calling ESPN Super Bowl",
-   "url": "https://www.foxnews.com/outkick-sports/troy-aikman-implies-joe-buck-power-stop-calling-espn-super-bowl",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Troy Aikman says he intends to call the Super Bowl for ESPN this season, unless Joe Buck decides otherwise, as his $18 million contract nears its end.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/931/523/joe-buck-troy-aikman-cowboys-buccaneers-fox-news_.jpg?ve=1&tl=1",
-   "age": "44m ago",
-   "published": "2026-11-30T22:00:27+00:00"
+   "title": "Joe Thuney is the Bears nominee for 2026 Art Rooney Sportsmanship Award",
+   "url": "https://www.windycitygridiron.com/chicago-bears-news/128676/joe-thuney-is-the-bears-nominee-for-2026-art-rooney-sportsmanship-award",
+   "source": "Windy City Gridiron",
+   "group": "Windy City Gridiron",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://platform.windycitygridiron.com/wp-content/uploads/sites/180/2026/11/gettyimages-2303539759.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "age": "13h ago",
+   "published": "2026-11-30T22:00:00+00:00"
   },
   {
    "title": "‘Congress and the Pentagon must rebuild trust. Our common defense depends on it.’",
@@ -179,63 +305,8 @@
    "topic": "defense",
    "summary": "For U.S. national security, crucial is the partnership required between Congress and the Defense Department, Kathleen H. Hicks and William “Mac” Thornberry argue.",
    "image": "https://one.sightlinemg.com/wp-content/uploads/2026/11/2026-11-10T172959Z_2_LYNXNPEMA9111_RTROPTP_4_USA-PERMITTING-CONGRESS.jpg",
-   "age": "45m ago",
+   "age": "13h ago",
    "published": "2026-11-30T22:00:00+00:00"
-  },
-  {
-   "title": "US blows up Iranian drone in struggle against magnetic mines",
-   "url": "https://www.defensenews.com/news/2026/11/30/us-blows-up-iranian-drone-in-struggle-against-magnetic-mines/",
-   "source": "Defense News",
-   "group": "Defense News",
-   "topic": "defense",
-   "summary": "A U.S. warplane blew up an Iranian unmanned surface vessel in the Strait of Hormuz with a direct hit yesterday amid hotly contested efforts to clear the vital shipping r…",
-   "image": "https://one.sightlinemg.com/wp-content/uploads/2026/08/AP21130768740077.jpg.jpg",
-   "age": "59m ago",
-   "published": "2026-11-30T21:45:42+00:00"
-  },
-  {
-   "title": "Apple launches its first (RED) products in three years",
-   "url": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
-   "source": "Ars Technica",
-   "group": "Ars Technica",
-   "topic": "ai",
-   "summary": "(RED) Apple products return for World AIDS day.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Apple-RED-product-lineup-1152x648.jpg",
-   "age": "1h ago",
-   "published": "2026-11-30T21:27:12+00:00"
-  },
-  {
-   "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-   "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-   "source": "TechCrunch",
-   "group": "TechCrunch",
-   "topic": "ai",
-   "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no governme…",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305721727.jpg?w=1024",
-   "age": "1h ago",
-   "published": "2026-11-30T21:17:40+00:00"
-  },
-  {
-   "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
-   "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108555372-1796055625019-108555372-1795102552807-gettyimages-2305321046-ANTHROPIC_IPO.jpg?v=1796056801&amp;w=1920&amp;h=1080",
-   "age": "1h ago",
-   "published": "2026-11-30T21:16:20+00:00"
-  },
-  {
-   "title": "High-Speed Compound Version Of China’s Z-20 Black Hawk Clone Breaks Cover",
-   "url": "https://www.twz.com/air/high-speed-compound-version-of-chinas-z-20-black-hawk-clone-breaks-cover",
-   "source": "The War Zone",
-   "group": "The War Zone",
-   "topic": "defense",
-   "summary": "Several new rotorcraft have been spotted ahead of Airshow China 2026, highlighting China’s interest in faster and increasingly autonomous vertical-lift aircraft. The pos…",
-   "image": "https://www.twz.com/wp-content/uploads/2026/11/Z-20-HIGH-SPEED-COMPOUND.jpg?quality=85",
-   "age": "1h ago",
-   "published": "2026-11-30T21:06:37+00:00"
   },
   {
    "title": "Chinese Fighters, Bombers Patrol at Scarborough Shoal Near Philippine Forces",
@@ -245,85 +316,8 @@
    "topic": "defense",
    "summary": "MANILA, Philippines — Beijing’s military patrol at Scarborough Shoal off the Philippines continues to intercept Manila’s aircraft and patrol vessels amid the ongoing Sou…",
    "image": "https://news.usni.org/wp-content/uploads/2026/11/image.png",
-   "age": "1h ago",
+   "age": "14h ago",
    "published": "2026-11-30T21:00:24+00:00"
-  },
-  {
-   "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
-   "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
-   "source": "TechCrunch",
-   "group": "TechCrunch",
-   "topic": "ai",
-   "summary": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a C…",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2219673294.jpg?resize=1200,750",
-   "age": "1h ago",
-   "published": "2026-11-30T20:59:55+00:00"
-  },
-  {
-   "title": "Netflix taps seasoned WBD execs for new film label",
-   "url": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed at Netflix.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108210243-1760038450811-gettyimages-2239555767-BLOOMBERG_SCREENTIME.jpeg?v=1796071794&amp;w=1920&amp;h=1080",
-   "age": "1h ago",
-   "published": "2026-11-30T20:58:36+00:00"
-  },
-  {
-   "title": "Amazon takes another shot at productivity software, this time with AI agents",
-   "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-   "source": "Ars Technica",
-   "group": "Ars Technica",
-   "topic": "ai",
-   "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg",
-   "age": "2h ago",
-   "published": "2026-11-30T20:13:36+00:00"
-  },
-  {
-   "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-   "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-   "source": "TechCrunch",
-   "group": "TechCrunch",
-   "topic": "ai",
-   "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/deChabot.jpg?resize=1200,780",
-   "age": "2h ago",
-   "published": "2026-11-30T20:09:28+00:00"
-  },
-  {
-   "title": "Rheinmetall finishes first F-35 mid-section at high-tech plant in rural Germany",
-   "url": "https://www.defensenews.com/global/europe/2026/11/30/rheinmetall-finishes-first-f-35-mid-section-at-high-tech-plant-in-rural-germany/",
-   "source": "Defense News",
-   "group": "Defense News",
-   "topic": "defense",
-   "summary": "German defense giant Rheinmetall has finished work on the first F-35A center fuselage section at its Weeze plant.",
-   "image": "https://one.sightlinemg.com/wp-content/uploads/2026/11/GettyImages-2307525857.jpg",
-   "age": "2h ago",
-   "published": "2026-11-30T19:55:25+00:00"
-  },
-  {
-   "title": "Automattic’s troubles continue with more layoffs, sources say",
-   "url": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
-   "source": "TechCrunch",
-   "group": "TechCrunch",
-   "topic": "ai",
-   "summary": "Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts in October.",
-   "image": "https://techcrunch.com/wp-content/uploads/2024/11/wordpress-automattic-v2.jpg?resize=1200,800",
-   "age": "3h ago",
-   "published": "2026-11-30T19:14:57+00:00"
-  },
-  {
-   "title": "Ukraine Shows One Of Its Most Prized Weapons For The First Time",
-   "url": "https://www.twz.com/air/ukraine-shows-one-of-its-most-prized-weapons-for-the-first-time",
-   "source": "The War Zone",
-   "group": "The War Zone",
-   "topic": "defense",
-   "summary": "Equipped with Erieye radar, the Saab 340 is a big force multiplier when it comes to shooting down Russia's notorious long-range drones and cruise missiles. The post Ukra…",
-   "image": "https://www.twz.com/wp-content/uploads/2026/11/UKRAINE-ERIEYE.jpg?quality=85",
-   "age": "3h ago",
-   "published": "2026-11-30T19:05:08+00:00"
   },
   {
    "title": "Marines, Sailors Prepare to Deploy as the Kearsarge ARG/MEU",
@@ -333,7 +327,7 @@
    "topic": "defense",
    "summary": "The 26th Marine Expeditionary Unit and Amphibious Squadron 4 have been conducting separate work-ups in November in preparation to deploy as the Kearsarge Amphibious Read…",
    "image": "https://news.usni.org/wp-content/uploads/2026/11/10114699-scaled.jpg",
-   "age": "3h ago",
+   "age": "16h ago",
    "published": "2026-11-30T19:00:12+00:00"
   },
   {
@@ -344,7 +338,7 @@
    "topic": "defense",
    "summary": "Several defense manufacturers have positioned their lighter fighters and turboprop aircraft as suitable for counter-drone warfare to offer militaries a cheaper alternati…",
    "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/02/M-346_F-Block-20-e1770224185989.jpg",
-   "age": "3h ago",
+   "age": "16h ago",
    "published": "2026-11-30T18:47:28+00:00"
   },
   {
@@ -355,7 +349,7 @@
    "topic": "defense",
    "summary": "[Sponsored] Persistent ISR is an operational task crewed ships are asked to perform constantly, and one that uncrewed systems can increasingly deal with particularly in …",
    "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/11/image1-1024x547.jpg",
-   "age": "4h ago",
+   "age": "17h ago",
    "published": "2026-11-30T18:19:41+00:00"
   },
   {
@@ -366,7 +360,7 @@
    "topic": "defense",
    "summary": "The Simcock Review found no evidence that leaders knowingly or consciously concealed safety concerns from Ministers or senior management, said Luke Pollard, UK Minister …",
    "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2024/01/IMG_4906-e1706125078975-1024x577.jpg",
-   "age": "4h ago",
+   "age": "17h ago",
    "published": "2026-11-30T17:47:00+00:00"
   },
   {
@@ -377,30 +371,8 @@
    "topic": "defense",
    "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Nov. 30, 2026, based on Navy…",
    "image": "https://news.usni.org/wp-content/uploads/2026/11/FT_11_30_26-1.jpg",
-   "age": "5h ago",
+   "age": "17h ago",
    "published": "2026-11-30T17:22:45+00:00"
-  },
-  {
-   "title": "UAE’s EDGE Group unveils Shaheen drone interceptor",
-   "url": "https://breakingdefense.com/2026/11/uaes-edge-group-unveils-shaheen-drone-interceptor/",
-   "source": "Breaking Defense",
-   "group": "Breaking Defense",
-   "topic": "defense",
-   "summary": "“Having completed flight trials, SHAHEEN is designed to protect critical infrastructure, borders and forward positions against hostile drones, EDGE said in a statement.",
-   "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/11/261130_EDGE_shaheen_cuas_HANDOUT.png",
-   "age": "5h ago",
-   "published": "2026-11-30T17:14:00+00:00"
-  },
-  {
-   "title": "George Washington Carrier Strike Group Now in the South China Sea",
-   "url": "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea",
-   "source": "USNI News",
-   "group": "USNI News",
-   "topic": "defense",
-   "summary": "The George Washington Carrier Strike Group is in the South China Sea following operations in the Middle East, USNI News has learned. USS George Washington (CVN-73) and d…",
-   "image": "https://news.usni.org/wp-content/uploads/2026/11/10123475-1-scaled.jpg",
-   "age": "5h ago",
-   "published": "2026-11-30T16:48:12+00:00"
   },
   {
    "title": "Hendrick Motorsports' 2026 NASCAR O'Reilly season in review",
@@ -410,7 +382,7 @@
    "topic": "nascar",
    "summary": "",
    "image": null,
-   "age": "15h ago",
+   "age": "1d ago",
    "published": "2026-11-30T07:21:00+00:00"
   },
   {
@@ -421,7 +393,7 @@
    "topic": "nascar",
    "summary": "",
    "image": null,
-   "age": "15h ago",
+   "age": "1d ago",
    "published": "2026-11-30T06:59:00+00:00"
   },
   {
@@ -432,30 +404,63 @@
    "topic": "nascar",
    "summary": "",
    "image": null,
-   "age": "16h ago",
+   "age": "1d ago",
    "published": "2026-11-30T06:10:00+00:00"
   },
   {
-   "title": "Hendrick Motorsports reveals William Byron's crew chief for 2027",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMFE3MUxKUk5wQ1BDcmpmOEltOGF1UU9BMTdLbVlWTHE3NUowdVMxR3Rfd1p2UzE1ZU9VQlNvM29jN0dlczZWYkdMZnQyOUM2d2ltdGw4TnJfa2FVbGpQRml0T1lkVTAtOXRMLWFjYkVkMUZEdlVQckppeHJ2MXJUQkdLSVcwaWpSZnpNTXo3dHh5ZUE5SUc1ZzRqTlhBMXdT?oc=5",
-   "source": "Yahoo Sports",
-   "group": "Byron & Hendrick",
-   "topic": "nascar",
-   "summary": "",
-   "image": null,
-   "age": "16h ago",
-   "published": "2026-11-30T06:09:00+00:00"
+   "title": "‘Santa’s my brother’ | East Chicago woman’s mission to make Christmas magical for children",
+   "url": "https://nwitimes.com/opinion/columnists/jerry-davich/article_46a7b5d0-2de4-4295-adb0-03eb5a0e9f49.html",
+   "source": "NWI Times",
+   "group": "NWI Times",
+   "topic": "local",
+   "summary": "After overcoming personal tragedy and hardship, Tamye Diaferio turned her struggles into a mission of generosity, bringing Christmas magic and hope to families through h…",
+   "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/5/dd/5dd635b7-c040-41d7-8b0e-88252f89157b/6b0b224649f72.image.jpg?resize=300%2C288",
+   "age": "1d ago",
+   "published": "2026-11-29T13:15:00+00:00"
   },
   {
-   "title": "Ukrainian Mothership That Launched Benghazi Sea Drone Attacks Hunted By Russia: Report",
-   "url": "https://www.twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report",
-   "source": "The War Zone",
-   "group": "The War Zone",
-   "topic": "defense",
-   "summary": "The deployment of an IL-38 maritime patrol aircraft to search for the mothership is part of a larger Russian effort to protect its growing interests in Libya. The post U…",
-   "image": "https://www.twz.com/wp-content/uploads/2026/11/IL38RussiaMothershipHunt-copy.jpg?quality=85",
+   "title": "SEN. TODD YOUNG | Indiana is leading the next chapter of American aviation",
+   "url": "https://nwitimes.com/opinion/article_2e0095ff-4e23-477c-bb21-0ec9f879b544.html",
+   "source": "NWI Times",
+   "group": "NWI Times",
+   "topic": "local",
+   "summary": "Indiana's strengths position it not only to develop the next generation of drones, but to manufacture them here at home.",
+   "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/1/f5/1f52635e-b815-52af-af6f-aad1be9102ba/68522256c1346.image.jpg",
+   "age": "1d ago",
+   "published": "2026-11-29T12:00:00+00:00"
+  },
+  {
+   "title": "GEORGE GRENCHIK | Name calling? Or calling it like it is?",
+   "url": "https://nwitimes.com/news/article_e5ab6c23-7143-459f-aca0-c5211c31fc02.html",
+   "source": "NWI Times",
+   "group": "NWI Times",
+   "topic": "local",
+   "summary": "GEORGE GRENCHIK: Our up-the-road neighbors, the Milwaukee Brewers are World Series champions for the first time ever.",
+   "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/3/dd/3dd382ba-e9e2-11ed-9d74-9f64edd54298/6452ab4df14f0.image.jpg?resize=300%2C400",
+   "age": "1d ago",
+   "published": "2026-11-29T11:45:00+00:00"
+  },
+  {
+   "title": "DA BRAGGS BLOG: The road only gets tougher from here, but the Bears are built for it",
+   "url": "https://allchgo.com/bears/road-only-gets-tougher-bears-are-built-for-it/",
+   "source": "CHGO Bears",
+   "group": "CHGO Bears",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://cdn.allcitynetwork.com/wp-content/uploads/sites/7/2026/11/27102453/Bears_BraggsBlog-1-1024x576.jpg",
    "age": "2d ago",
-   "published": "2026-11-28T18:38:59+00:00"
+   "published": "2026-11-28T18:58:25+00:00"
+  },
+  {
+   "title": "Colston Loveland week-to-week with knee injury",
+   "url": "https://www.chicagobears.com/news/colston-loveland-week-to-week-with-knee-injury",
+   "source": "ChicagoBears.com",
+   "group": "ChicagoBears.com",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/vre2krvikwixgvts5yox.jpg",
+   "age": "3d ago",
+   "published": "2026-11-27T19:05:00+00:00"
   }
  ]
 }
