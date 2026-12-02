@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-02",
+  "dateLabel": "Wednesday, December 2, 2026",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2026-12-02T06:12:51Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~8h ago",
+      "empty": false,
+      "kicker": "Prior-day market scorecard",
+      "subline": "Tuesday, December 1, 2026 close — a broad, tech-led rally that sent the Nasdaq to the biggest gain of the three indexes.",
+      "indices": [
+        { "name": "S&P 500", "close": "7,404.20", "change": "+59.47", "changePct": "+0.81%", "sixMo": "-2.6%" },
+        { "name": "Dow", "close": "50,935.33", "change": "+111.60", "changePct": "+0.22%", "sixMo": "-0.28%" },
+        { "name": "Nasdaq", "close": "24,800.05", "change": "+320.84", "changePct": "+1.31%", "sixMo": "-8.4%" }
+      ],
+      "body": "Amazon unveiled Ergo, a fast open-weight AI model, and new Trainium3-based chips at its AWS re:Invent conference, lifting cloud and chip names, while chip-sector sentiment stayed choppy amid former Nvidia CEO Jensen Huang's closed-door congressional testimony over the company's China dealings.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The main US-related international threads this week — the Strait of Hormuz standoff and China's outreach to Taiwan's opposition — are already covered on other beats or in prior briefs; no new, well-corroborated US-related international story from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Beijing courts Taiwan's opposition after its local-election setback, repeats 'reunification' push",
+      "body": "China's Taiwan Affairs Office chief Song Tao told a visiting Kuomintang delegation led by Vice Chairman Chang Jung-kung that the push for 'reunification' cannot be stopped regardless of Taiwan's politics, days after the China-friendly KMT lost five cities and counties, including Taichung, to the ruling DPP in local elections; Taiwan's Mainland Affairs Council said it views such exchanges favorably only if 'orderly and lawful' and that Chinese military harassment continues.",
+      "source": "Reuters via Yahoo News Singapore",
+      "url": "https://sg.news.yahoo.com/china-hosts-taiwan-opposition-election-234809843.html"
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "CENTCOM's destruction of an Iranian sea drone laying mines in the Strait of Hormuz, confirmed over the weekend, was already reported in Monday's brief; no new, dated military development from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "No new, dated military-technology development — a platform test, capability reveal, or program milestone — from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Amazon unveils Ergo, a fast open-weight AI model, at AWS re:Invent",
+      "body": "At re:Invent 2026, Amazon introduced Ergo, which it calls a fast, cost-effective frontier open-weights model for coding and agentic workflows that runs at over 400 output tokens per second on Bedrock via its new Trainium3-based chips; AWS also launched Greenlight, an automated-reasoning tool meant to let businesses trust AI agents with more complex work. No comparable Anthropic or Claude news broke within the window.",
+      "source": "About Amazon",
+      "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Tight end Colston Loveland's knee injury and the Dec. 6 game against the Jaguars were already reported in prior briefs; no new, non-duplicate Bears story from an allowlisted outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Byron's season has concluded; no new, non-spoiler item from a reputable outlet on his contract, sponsorships, or offseason schedule surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "byFaith's recent coverage — the MNA church-planting grant, the Evangel Presbytery report, and the Covenant College fire — was already reported in prior briefs; no new PCA item from a reputable outlet surfaced within that window.",
+      "source": null,
+      "url": null
+    }
+  ]
+}
