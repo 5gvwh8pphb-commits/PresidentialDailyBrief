@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-03",
+  "dateLabel": "Thursday, December 3, 2026",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2026-12-03T10:43:34Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~13h ago",
+      "empty": false,
+      "kicker": "Prior-day market scorecard",
+      "subline": "Wednesday, December 2, 2026 close — a split, volatile session: blue chips and energy names rallied while tech and crypto-linked shares slipped.",
+      "indices": [
+        { "name": "S&P 500", "close": "7,401.26", "change": "-2.94", "changePct": "-0.04%", "sixMo": "-2.7%" },
+        { "name": "Dow", "close": "51,257.32", "change": "+321.99", "changePct": "+0.63%", "sixMo": "-0.098%" },
+        { "name": "Nasdaq", "close": "24,689.01", "change": "-111.04", "changePct": "-0.45%", "sixMo": "-8.9%" }
+      ],
+      "body": "Energy and utilities paced the Dow's gain while a sharp bitcoin selloff — crypto's benchmark fell roughly 11% — and a jump in the VIX toward 20 weighed on Nasdaq-listed tech and crypto-linked shares; gold rose nearly 2% as investors sought safety.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Recent candidates — continued Sahel diplomacy and the Strait of Hormuz standoff — were already reported in prior briefs; no new, well-corroborated US-related international story from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Taiwan's routine daily PLA activity reports and Beijing's post-election rhetoric toward Taipei were already reported in prior briefs; no new, dated China-watch development from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The Strait of Hormuz mine-clearance and blockade standoff has been covered in recent briefs with no new dated development; no fresh military development from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The B-21's Nov. 13 weapons-release test and Golden Dome's planned interceptor tests were both reported previously and fall outside the window; no new, dated military-technology development from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Anthropic joins Amazon, Apple, Google, Microsoft and OpenAI in a joint push for post-quantum cryptography",
+      "body": "Anthropic signed a joint statement with Amazon, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backing US government guidance that urges organizations to move quickly to NIST's post-quantum cryptography standards, saying the companies will work to help governments and businesses make the shift across the internet.",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "~4h ago",
+      "empty": false,
+      "headline": "Illinois Senate advances new Bears stadium bill with one day left in veto session",
+      "body": "State Sen. Bill Cunningham filed a new version of stadium legislation Wednesday evening — which the Bears refer to as House Bill 881 — that would let cities of at least 70,000 residents form a stadium authority so the team could finance a publicly owned, property-tax-exempt stadium without state money; the Senate Executive Committee took it up Wednesday night with a full Senate vote possible Thursday, the veto session's final day, while Indiana Gov. Mike Braun said his state is 'getting close' on its competing Hammond pitch.",
+      "source": "CBS News Chicago",
+      "url": "https://www.cbsnews.com/chicago/news/illinois-general-assembly-veto-session-bears-stadium-legislation-wednesday/"
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Hendrick Motorsports' Nov. 20 crew-chief shakeup for Byron's No. 24 team, already reported in a prior brief, remains the most recent development; no new, non-spoiler Byron item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "PCA Administrative Committee launches overhauled online Westminster Standards and new polity video series",
+      "body": "The Administrative Committee released an interactive, searchable online edition of the Westminster Confession and catechisms to replace the old PDF, along with an updated Book of Church Order reflecting the 10 amendments ratified at the most recent General Assembly and a free 12-part video series on Presbyterian polity produced with the Committee on Discipleship Ministries; Stated Clerk Fred Greco said the committee is already preparing more resources for next year.",
+      "source": "byFaith",
+      "url": "https://byfaithonline.com/administrative-committee-launches-new-westminster-standards-resource-and-more/"
+    }
+  ]
+}
