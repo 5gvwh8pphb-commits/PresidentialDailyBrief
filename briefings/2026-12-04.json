@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-04",
+  "dateLabel": "Friday, December 4, 2026",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2026-12-04T17:26:48Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~20h ago",
+      "empty": false,
+      "kicker": "Prior-day market scorecard",
+      "subline": "Thursday, December 3, 2026 close — a mixed, cybersecurity-driven session after an NSA encryption warning sent quantum and cyber stocks surging.",
+      "indices": [
+        { "name": "S&P 500", "close": "7,405.98", "change": "+4.72", "changePct": "+0.06%", "sixMo": "-2.0%" },
+        { "name": "Dow", "close": "51,156.87", "change": "-100.45", "changePct": "-0.20%", "sixMo": "+0.93%" },
+        { "name": "Nasdaq", "close": "24,773.02", "change": "+84.01", "changePct": "+0.34%", "sixMo": "-7.8%" }
+      ],
+      "body": "Cybersecurity and quantum-computing shares jumped after the NSA urged an immediate shift to post-quantum encryption following Anthropic's disclosure that an internal Claude model found a potential attack on the math underlying current standards; financials sold off on the same news, crude fell on a surprise inventory build, and chipmakers rallied as Nvidia's Jensen Huang faced a Senate hearing on China chip exports.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "~3h ago",
+      "empty": false,
+      "headline": "Trump to give first sitting-president keynote at Reagan National Defense Forum today",
+      "body": "Trump speaks at 4 p.m. Pacific at the Reagan Presidential Library in Simi Valley to open the two-day forum, the first time a sitting president has addressed the 13-year-old gathering of defense officials and lawmakers, as he pushes Congress to pass a $1.5 trillion defense budget and the NDAA before Democrats take the House in January; the speech follows midterm losses that critics tied to his unresolved wars in Iran, Ukraine and Gaza.",
+      "source": "10News San Diego",
+      "url": "https://www.10news.com/news/california-news/president-trump-to-speak-at-reagan-defense-forum-in-simi-valley"
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Nvidia's Jensen Huang faces Congress over China chip exports and spying allegations",
+      "body": "Huang spent hours in a closed-door House Foreign Affairs and China Select Committee interview this week denying he gave former Megaspeed executive Alice Huang — whom U.S. officials suspect of spying for Beijing — any sensitive Nvidia data, and said he does not believe Megaspeed diverted restricted AI chips to China; he then faced a public Senate Banking Committee hearing on export controls Thursday, with House China Committee chair John Moolenaar saying Huang has 'credibility issues on many fronts.'",
+      "source": "Associated Press",
+      "url": "https://www.adn.com/business-economy/2026/12/01/nvidias-huang-tells-house-panels-he-did-not-believe-woman-with-whom-he-had-affair-was-a-spy/"
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Survivors dispute Hegseth's account of deadly Kuwait drone strike on US troops, 60 Minutes reports",
+      "body": "A CBS '60 Minutes' investigation found Army survivors of the March 1 Iranian drone strike on Port Shuaiba base in Kuwait — which killed six U.S. service members and wounded 20, the Iran war's deadliest attack on American troops — dispute Defense Secretary Pete Hegseth's description of the strike; survivor Maj. Stephen Ramsbottom said the failure was tactical, 'by the Army, our leadership, and myself, all the way down to my level.' The Pentagon has disclosed 23 total deaths among soldiers and contractors in the war to date.",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/cost-of-war-iran-60-minutes-transcript/"
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Recent coverage of Lockheed's PAC-3 Edge interceptor and Golden Dome's test timeline predates the window and was already reported; no new, dated military-technology platform test, capability reveal, or program milestone from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "NSA urges rapid shift to quantum-safe encryption after Anthropic's Claude cracked at post-quantum math",
+      "body": "Anthropic disclosed Nov. 30 that an internal Claude model found a potential attack on the lattice-based math underlying most post-quantum encryption standards; the NSA responded by telling national-security system operators to immediately accelerate migration to post-quantum cryptography, and reports say it privately asked Anthropic and OpenAI to pause further cryptography research, though outside cryptographers still call the attack impractical and say today's systems remain unaffected.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "~20h ago",
+      "empty": false,
+      "headline": "Illinois General Assembly passes Bears stadium bill, sends it to Gov. Pritzker",
+      "body": "The Illinois Senate voted 38-18 and the House 80-26 on Thursday, the veto session's final day, to approve HB 881, letting Chicago and Arlington Heights compete with Indiana's Hammond pitch by allowing cities of 70,000-plus residents to form a tax-exempt stadium authority; Pritzker, who supports the bill, said it includes no state construction funding, and sponsors acknowledged passage alone does not guarantee the Bears stay in Illinois.",
+      "source": "CBS News Chicago",
+      "url": "https://www.cbsnews.com/chicago/news/illinois-chicago-bears-stadium-bill-passes-general-assembly/"
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Hendrick Motorsports' late-November crew-chief shakeup affecting Byron's team was already reported in a prior brief and remains the most recent development; no new, non-spoiler Byron item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "byFaith's report on the Administrative Committee's new Westminster Standards and polity-video resources was already covered in Thursday's brief; no new PCA item from a reputable outlet surfaced within the recency window.",
+      "source": null,
+      "url": null
+    }
+  ]
+}
