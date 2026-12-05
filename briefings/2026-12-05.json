@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-05",
+  "dateLabel": "Saturday, December 5, 2026",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2026-12-05T17:33:13Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~21h ago",
+      "empty": false,
+      "kicker": "Prior-day market scorecard",
+      "subline": "Friday, December 4, 2026 close — an AI-led selloff erased the week's gains.",
+      "indices": [
+        { "name": "S&P 500", "close": "7,297.07", "change": "-108.91", "changePct": "-1.47%", "sixMo": "-3.8%" },
+        { "name": "Dow", "close": "50,760.79", "change": "-396.08", "changePct": "-0.77%", "sixMo": "-1.6%" },
+        { "name": "Nasdaq", "close": "24,186.78", "change": "-586.24", "changePct": "-2.37%", "sixMo": "-9.9%" }
+      ],
+      "body": "Nvidia fell about 7.8% and led a broad slide in chip and AI-infrastructure stocks after a report said OpenAI's revenue was running well below internal targets, reviving doubts about near-term payoffs from AI spending; a softer jobs report pulled Treasury yields lower but wasn't enough to offset the tech-led drop, and the S&P 500 ended roughly flat for the week despite the Friday selloff.",
+      "source": "The Associated Press",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "US envoys join Europe and Ukraine in virtual call to prepare new peace talks with Russia",
+      "body": "Special Envoys Jared Kushner and Steve Witkoff joined EU, NATO, E5 (France, Germany, Italy, Poland, UK) and Ukrainian officials Friday in a virtual coordination session ahead of a new round of multilateral peace talks with Russia; the European Commission said all sides are 'fully aligned and fully prepared,' but no date has been set and Moscow has not agreed to one.",
+      "source": "Kyiv Independent",
+      "url": "https://kyivindependent.com/officials-from-europe-ukraine-us-meet-to-align-positions-ahead-of-peace-talks-with-russia/"
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "No new, dated China/Taiwan/South China Sea development from a reputable outlet surfaced within the 72-hour window; available coverage was either undated or predates the window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "US forces destroy Iranian mine-laying drone boat in Strait of Hormuz",
+      "body": "CENTCOM said a US aircraft destroyed an Iranian Revolutionary Guard sea drone attempting to lay mines in the strait on Dec. 3, the second such intercept in about a week after a Nov. 29 strike, as US forces continue enforcing a maritime blockade of Iranian ports and say international transit lanes remain clear of mines.",
+      "source": "Stars and Stripes",
+      "url": "https://www.stripes.com/theaters/middle_east/2026-12-04/us-forces-destroy-mine-laying-drone-23662328.html"
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Finnish defense firm Patria unveils single-operator AI drone swarm",
+      "body": "Patria demonstrated SWARMR, which lets one human operator direct a mixed group of scout and strike drones as a single swarm while still approving every engagement; built on NestAI's NestOS, the drones switch to vision-based navigation if satellite links are jammed and keep coordinating if they lose contact with the ground station.",
+      "source": "The Defense Post",
+      "url": "https://thedefensepost.com/2026/12/04/patria-ai-drone-swarm/"
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "NSA and major tech firms urge rapid shift to post-quantum encryption after Claude cracks key math problem",
+      "body": "Anthropic said an internal Claude model found a way to crack a decades-old math problem underlying today's encryption standards, prompting the NSA to warn businesses to accelerate their move to post-quantum cryptography; Microsoft, Anthropic and six other companies jointly urged organizations to adopt NIST's new standards immediately, while stressing there is no imminent threat to current systems.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Bears rule out TE Colston Loveland, list three questionable ahead of Jaguars game",
+      "body": "Colston Loveland (knee) is out and remains week-to-week for Sunday's home game against Jacksonville, while right tackle Darnell Wright (calf), cornerback Kyler Gordon (shoulder) and tight end Hayden Large (abdomen) are questionable; quarterback Caleb Williams practiced fully all week despite a finger injury and carries no game designation.",
+      "source": "Chicago Bears",
+      "url": "https://www.chicagobears.com/news/injury-update-colston-loveland-out-darnell-wright-questionable-for-jaguars-game"
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Hendrick unveils William Byron's 2027 HP paint scheme",
+      "body": "Hendrick Motorsports revealed Byron's neon-numbered No. 24 HP scheme for 2027, part of a return to yellow car numbers across its full four-car lineup for the first time since 2020; Byron will run the scheme at Texas Motor Speedway on May 2 and Kansas Speedway on Oct. 3.",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nascar/articles/hendrick-unveils-paint-schemes-elliott-195929412.html"
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The most recent byFaith items (an MNA church-planting grant and an Evangel Presbytery report) predate the recency window, and the Administrative Committee's Westminster Standards resource was already covered in a prior brief; no new PCA item from a reputable outlet surfaced within the window.",
+      "source": null,
+      "url": null
+    }
+  ]
+}
