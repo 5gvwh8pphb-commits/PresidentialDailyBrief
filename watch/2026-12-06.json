@@ -1,0 +1,633 @@
+{
+ "date": "2026-12-06",
+ "dateLabel": "Sunday, December 6, 2026",
+ "generated": "2026-12-06T17:28:16Z",
+ "comparedTo": "2026-11-29",
+ "baseline": false,
+ "note": "No changes at any admin building this week.",
+ "counts": {
+  "moved": 0,
+  "titleChanged": 0,
+  "added": 0,
+  "seatEmpty": 0,
+  "gone": 0,
+  "unread": 6
+ },
+ "moved": [],
+ "titleChanged": [],
+ "added": [],
+ "gone": [],
+ "unread": [
+  {
+   "district": "Hanover",
+   "group": "account",
+   "url": "https://www.hanover.k12.in.us/departments-home/business",
+   "error": "HTTP Error 403: Forbidden",
+   "lastGood": "2026-11-29"
+  },
+  {
+   "district": "Hanover",
+   "group": "account",
+   "url": "https://www.hanover.k12.in.us/departments-home/human-resources-department",
+   "error": "HTTP Error 403: Forbidden",
+   "lastGood": "2026-11-29"
+  },
+  {
+   "district": "Michigan City",
+   "group": "account",
+   "url": "https://www.educatemc.net/welcome-to-city/about-us/leadership",
+   "error": "HTTP Error 403: Forbidden",
+   "lastGood": "2026-11-29"
+  },
+  {
+   "district": "NISEC",
+   "group": "account",
+   "url": "https://www.nisec.org/about-us",
+   "error": "HTTP Error 403: Forbidden",
+   "lastGood": "2026-11-29"
+  },
+  {
+   "district": "Hobart",
+   "group": "account",
+   "url": "https://www.hobart.k12.in.us/our-district/building-information/central-administration-office",
+   "error": "HTTP Error 403: Forbidden",
+   "lastGood": "2026-11-29"
+  },
+  {
+   "district": "Duneland",
+   "group": "prospect",
+   "url": "https://www.duneland.k12.in.us/administration/central-administration/district-administrators-directors-and-managers",
+   "error": "HTTP Error 403: Forbidden",
+   "lastGood": "2026-11-29"
+  }
+ ],
+ "noNames": [
+  "Eastern Pulaski",
+  "East Porter County",
+  "MSD New Durham",
+  "New Prairie",
+  "Union Township",
+  "Highland",
+  "Whiting",
+  "Gary",
+  "Lake Ridge"
+ ],
+ "board": {
+  "mentions": [],
+  "alerts": [],
+  "checked": [
+   {
+    "district": "Eastern Pulaski",
+    "status": "not connected"
+   },
+   {
+    "district": "East Porter County",
+    "status": "nothing new",
+    "documents": 0,
+    "failed": []
+   },
+   {
+    "district": "Hanover",
+    "status": "nothing new",
+    "documents": 0,
+    "failed": []
+   },
+   {
+    "district": "LaPorte",
+    "status": "nothing new",
+    "documents": 0,
+    "failed": []
+   },
+   {
+    "district": "Michigan City",
+    "status": "nothing new",
+    "documents": 0,
+    "failed": []
+   },
+   {
+    "district": "MSD Boone Twp",
+    "status": "read",
+    "documents": 2,
+    "failed": []
+   },
+   {
+    "district": "MSD New Durham",
+    "status": "nothing new",
+    "documents": 0,
+    "failed": []
+   },
+   {
+    "district": "New Prairie",
+    "status": "nothing new",
+    "documents": 0,
+    "failed": []
+   },
+   {
+    "district": "NISEC",
+    "status": "not connected"
+   },
+   {
+    "district": "Hobart",
+    "status": "unreachable",
+    "error": "HTTP Error 403: Forbidden"
+   },
+   {
+    "district": "Tri-Creek",
+    "status": "nothing new",
+    "documents": 0,
+    "failed": []
+   },
+   {
+    "district": "Union Township",
+    "status": "nothing new",
+    "documents": 0,
+    "failed": []
+   },
+   {
+    "district": "Valparaiso",
+    "status": "nothing new",
+    "documents": 0,
+    "failed": []
+   },
+   {
+    "district": "Duneland",
+    "status": "read",
+    "documents": 2,
+    "failed": []
+   },
+   {
+    "district": "Portage Twp",
+    "status": "read",
+    "documents": 2,
+    "failed": []
+   },
+   {
+    "district": "Highland",
+    "status": "nothing new",
+    "documents": 0,
+    "failed": []
+   },
+   {
+    "district": "Lake Station",
+    "status": "unreachable",
+    "error": "HTTP Error 403: Forbidden"
+   },
+   {
+    "district": "Hammond",
+    "status": "nothing new",
+    "documents": 0,
+    "failed": []
+   },
+   {
+    "district": "Whiting",
+    "status": "read",
+    "documents": 1,
+    "failed": []
+   },
+   {
+    "district": "Gary",
+    "status": "nothing new",
+    "documents": 0,
+    "failed": []
+   },
+   {
+    "district": "Lake Ridge",
+    "status": "nothing new",
+    "documents": 0,
+    "failed": []
+   }
+  ]
+ },
+ "districts": [
+  {
+   "name": "Eastern Pulaski",
+   "group": "account",
+   "status": "read",
+   "people": [],
+   "pages": [
+    "https://www.epulaski.k12.in.us/staff"
+   ]
+  },
+  {
+   "name": "East Porter County",
+   "group": "account",
+   "status": "read",
+   "people": [],
+   "pages": [
+    "https://www.eastporter.k12.in.us/staff"
+   ]
+  },
+  {
+   "name": "Hanover",
+   "group": "account",
+   "status": "unread",
+   "people": [
+    {
+     "name": "Phil Misecko",
+     "title": "Superintendent of Hanover Schools"
+    },
+    {
+     "name": "Adam Minth",
+     "title": "Assistant Superintendent of Business & Operations"
+    },
+    {
+     "name": "Tina Mudy",
+     "title": "Human Resources Coordinator"
+    }
+   ],
+   "pages": [
+    "https://www.hanover.k12.in.us/departments-home/administration",
+    "https://www.hanover.k12.in.us/departments-home/business",
+    "https://www.hanover.k12.in.us/departments-home/human-resources-department"
+   ]
+  },
+  {
+   "name": "LaPorte",
+   "group": "account",
+   "status": "read",
+   "people": [
+    {
+     "name": "Dr. Sandra Wood",
+     "title": "Superintendent of Schools"
+    },
+    {
+     "name": "Dr. Aaron Owney",
+     "title": "Assistant Superintendent"
+    },
+    {
+     "name": "Shaun Pluta",
+     "title": "Human Resource Director"
+    },
+    {
+     "name": "Tabatha Kehoe",
+     "title": "HR Coordinator/Leave Administrator"
+    },
+    {
+     "name": "Chris DeBruyn",
+     "title": "Director of Business Services"
+    },
+    {
+     "name": "Jayne Grillo",
+     "title": "Treasurer"
+    },
+    {
+     "name": "Natasha Henry",
+     "title": "Deputy Treasurer"
+    },
+    {
+     "name": "Christine Barton",
+     "title": "Payroll - Certified Staff"
+    },
+    {
+     "name": "Roberta Moehl",
+     "title": "Payroll - Non-Certified Staff"
+    },
+    {
+     "name": "Holly Casto",
+     "title": "Accounts Payable"
+    }
+   ],
+   "pages": [
+    "https://www.lpcsc.k12.in.us/en-US/central-administration-d1b81310"
+   ]
+  },
+  {
+   "name": "Michigan City",
+   "group": "account",
+   "status": "unread",
+   "people": [
+    {
+     "name": "Dr. Wendel McCollum",
+     "title": "Superintendent"
+    },
+    {
+     "name": "Cathy Bildhauser",
+     "title": "Associate Superintendent, Director of K-12 Curriculum"
+    },
+    {
+     "name": "Kristi Davis",
+     "title": "Assistant Superintendent of Operations"
+    },
+    {
+     "name": "Sally Clark",
+     "title": "Director of Human Resources"
+    }
+   ],
+   "pages": [
+    "https://www.educatemc.net/welcome-to-city/about-us/leadership"
+   ]
+  },
+  {
+   "name": "MSD Boone Twp",
+   "group": "account",
+   "status": "read",
+   "people": [
+    {
+     "name": "Brooks, Jeff",
+     "title": "District Superintendent"
+    },
+    {
+     "name": "Hindes, Beverly",
+     "title": "District Corp Treasurer"
+    },
+    {
+     "name": "Kubaszak, Karen",
+     "title": "District Accts Payable"
+    }
+   ],
+   "pages": [
+    "https://www.hebronschools.k12.in.us/35580_1"
+   ]
+  },
+  {
+   "name": "MSD New Durham",
+   "group": "account",
+   "status": "read",
+   "people": [],
+   "pages": [
+    "https://www.westville.k12.in.us/administration/district_staff"
+   ]
+  },
+  {
+   "name": "New Prairie",
+   "group": "account",
+   "status": "read",
+   "people": [],
+   "pages": [
+    "https://www.npusc.k12.in.us/"
+   ]
+  },
+  {
+   "name": "NISEC",
+   "group": "account",
+   "status": "unread",
+   "people": [
+    {
+     "name": "Peyton Gilmore",
+     "title": "Chief Financial Officer"
+    },
+    {
+     "name": "Christine Hazard",
+     "title": "HR Generalist"
+    }
+   ],
+   "pages": [
+    "https://www.nisec.org/about-us"
+   ]
+  },
+  {
+   "name": "Hobart",
+   "group": "account",
+   "status": "unread",
+   "people": [
+    {
+     "name": "Dr. Peggy Buffington",
+     "title": "Superintendent"
+    },
+    {
+     "name": "Bob Glover",
+     "title": "Business Manager"
+    },
+    {
+     "name": "Jonathan Mock",
+     "title": "Director of Human Resources & Compliance"
+    },
+    {
+     "name": "Martha Glover",
+     "title": "Insurance Benefit Coordinator"
+    }
+   ],
+   "pages": [
+    "https://www.hobart.k12.in.us/our-district/building-information/central-administration-office"
+   ]
+  },
+  {
+   "name": "Tri-Creek",
+   "group": "account",
+   "status": "read",
+   "people": [
+    {
+     "name": "Dr. Andy Anderson",
+     "title": "Superintendent"
+    },
+    {
+     "name": "Dana Bogathy",
+     "title": "Executive Director of Business Services"
+    },
+    {
+     "name": "Kelly Mikesell",
+     "title": "Fiscal Compliance Officer/Deputy Treasurer"
+    },
+    {
+     "name": "Annemarie Moen",
+     "title": "Director of Human Resources"
+    },
+    {
+     "name": "Olivia Pearman",
+     "title": "Financial Assistant—Payroll"
+    },
+    {
+     "name": "Katy Sherman",
+     "title": "Financial Assistant—Accounts Payable"
+    }
+   ],
+   "pages": [
+    "https://www.tricreek.k12.in.us/about/staff-directory"
+   ]
+  },
+  {
+   "name": "Union Township",
+   "group": "account",
+   "status": "read",
+   "people": [],
+   "pages": [
+    "https://wheeler.union.k12.in.us/o/utsc/staff"
+   ]
+  },
+  {
+   "name": "Valparaiso",
+   "group": "account",
+   "status": "read",
+   "people": [
+    {
+     "name": "Dr. Brian Smith",
+     "title": "Superintendent"
+    },
+    {
+     "name": "Dr. Nick Allison",
+     "title": "Assistant Superintendent for Secondary Education"
+    },
+    {
+     "name": "Dr. Judy Barbknecht",
+     "title": "Assistant Superintendent for Elementary Education"
+    },
+    {
+     "name": "Dr. Erin Hawkins",
+     "title": "Assistant Superintendent for Support Services"
+    },
+    {
+     "name": "Mr. Jim Holifield",
+     "title": "Chief Financial Officer"
+    }
+   ],
+   "pages": [
+    "https://www.valpo.k12.in.us/apps/pages/index.jsp?uREC_ID=1219855&type=d&pREC_ID=1535788"
+   ]
+  },
+  {
+   "name": "Duneland",
+   "group": "prospect",
+   "status": "unread",
+   "people": [
+    {
+     "name": "Robert McDermott, Ed.S.",
+     "title": "Superintendent of Schools"
+    },
+    {
+     "name": "Benjamin Tonagel, Ed.D.",
+     "title": "Assistant Superintendent"
+    },
+    {
+     "name": "Allen Cochran",
+     "title": "Chief Financial Officer"
+    },
+    {
+     "name": "Regan Keating",
+     "title": "Director of Human Resources"
+    },
+    {
+     "name": "Aaron Prybylla",
+     "title": "Director of Business Services"
+    }
+   ],
+   "pages": [
+    "https://www.duneland.k12.in.us/administration/central-administration/district-administrators-directors-and-managers"
+   ]
+  },
+  {
+   "name": "Portage Twp",
+   "group": "prospect",
+   "status": "read",
+   "people": [
+    {
+     "name": "Dr. Amanda Alaniz",
+     "title": "Superintendent of Portage Township Schools"
+    },
+    {
+     "name": "Dr. Michael Stephens",
+     "title": "Associate Superintendent of Portage Township Schools"
+    },
+    {
+     "name": "Nicholas Gron",
+     "title": "Chief Financial Officer"
+    }
+   ],
+   "pages": [
+    "https://www.portage.k12.in.us/apps/pages/index.jsp?uREC_ID=2027075&type=d&pREC_ID=2106151"
+   ]
+  },
+  {
+   "name": "Highland",
+   "group": "prospect",
+   "status": "read",
+   "people": [],
+   "pages": [
+    "https://www.highland.k12.in.us/staff"
+   ]
+  },
+  {
+   "name": "Lake Station",
+   "group": "prospect",
+   "status": "read",
+   "people": [
+    {
+     "name": "Jodi Carr",
+     "title": "Deputy Treasurer"
+    },
+    {
+     "name": "Eric Kurtz",
+     "title": "Assistant Superintendent"
+    },
+    {
+     "name": "Christine Pepa",
+     "title": "Superintendent"
+    },
+    {
+     "name": "Tammy Whisenant",
+     "title": "Director of Finance"
+    }
+   ],
+   "pages": [
+    "https://www.lakes.k12.in.us/administration/administration-office-staff"
+   ]
+  },
+  {
+   "name": "Hammond",
+   "group": "prospect",
+   "status": "read",
+   "people": [
+    {
+     "name": "Anthony O. Salinas Ed.S.",
+     "title": "Superintendent of Schools"
+    },
+    {
+     "name": "Ms. Alesia Pritchett",
+     "title": "Executive Director of Business Services"
+    },
+    {
+     "name": "Ms. Le Terra Smith",
+     "title": "Director of Human Resources"
+    },
+    {
+     "name": "Tina M. Franks",
+     "title": "Business Services Coordinator"
+    },
+    {
+     "name": "Lisa Greenwald",
+     "title": "Payroll Coordinator"
+    },
+    {
+     "name": "Lisa Pearson",
+     "title": "Payroll Coordinator"
+    },
+    {
+     "name": "Marcia Witherspoon",
+     "title": "Financial Specialist"
+    }
+   ],
+   "pages": [
+    "https://www.hammond.k12.in.us/district-info/sch-administration",
+    "https://www.hammond.k12.in.us/departments/business-office/index"
+   ]
+  },
+  {
+   "name": "Whiting",
+   "group": "prospect",
+   "status": "read",
+   "people": [],
+   "pages": [
+    "https://www.whiting.k12.in.us/staff"
+   ]
+  },
+  {
+   "name": "Gary",
+   "group": "prospect",
+   "status": "read",
+   "people": [],
+   "pages": [
+    "https://www.garycsc.k12.in.us/o/gcs/page/administration"
+   ]
+  },
+  {
+   "name": "Lake Ridge",
+   "group": "prospect",
+   "status": "read",
+   "people": [],
+   "pages": [
+    "https://www.lakeridge.k12.in.us/staff"
+   ]
+  }
+ ],
+ "modelCalls": 6,
+ "stories": []
+}
