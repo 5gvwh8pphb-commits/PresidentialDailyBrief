@@ -1,23 +1,18 @@
 {
- "generated": "2026-12-06T02:51:26+00:00",
+ "generated": "2026-12-06T11:07:05+00:00",
  "count": 40,
  "withImage": 40,
- "bearsDay": true,
+ "bearsDay": false,
  "nascarDay": false,
  "sources": [
   "Ars Technica",
   "Breaking Defense",
-  "CBS Sports NFL",
-  "CHGO Bears",
   "CNBC",
-  "ChicagoBears.com",
   "Defense News",
   "Fox News",
-  "NWI Times",
   "TechCrunch",
   "The War Zone",
-  "USNI News",
-  "Windy City Gridiron"
+  "USNI News"
  ],
  "items": [
   {
@@ -32,26 +27,92 @@
    "published": "2026-12-07T10:00:38+00:00"
   },
   {
-   "title": "Stephen Baldwin says Sean Penn called his sobriety a sign of weakness and got him fired",
-   "url": "https://www.foxnews.com/entertainment/stephen-baldwin-sean-penn-called-sobriety-sign-weakness-got-fired",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Stephen Baldwin says Sean Penn got him fired from Casualties of War and mocked his sobriety, telling him he was only sober because he was weak.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/stephen-baldwin.jpg?ve=1&tl=1",
-   "age": "7m ago",
-   "published": "2026-12-06T02:43:35+00:00"
+   "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+   "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108125174-1743618895320-OpenAI_Anth.jpg?v=1770839647&amp;w=1920&amp;h=1080",
+   "age": "42m ago",
+   "published": "2026-12-06T10:24:14+00:00"
   },
   {
-   "title": "‘Lost’ star Daniel Dae Kim rips Mamdani after brutal subway beating turned deadly",
-   "url": "https://www.foxnews.com/us/lost-star-daniel-dae-kim-rips-mamdani-brutal-subway-beating-turned-deadly",
+   "title": "American Culture Quiz: Test yourself on midnight munchies and tipping traditions",
+   "url": "https://www.foxnews.com/lifestyle/american-culture-quiz-test-yourself-midnight-munchies-tipping-traditions",
    "source": "Fox News",
    "group": "Fox News",
    "topic": "world",
-   "summary": "Daniel Dae Kim calls out Mayor Zohran Mamdani over the death of Brooklyn chef Jacky Liang, asking if the mayor will be the change he promised.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/daniel-dae-kim-split-1.jpg?ve=1&tl=1",
-   "age": "15m ago",
-   "published": "2026-12-06T02:36:11+00:00"
+   "summary": "The American Culture Quiz is a weekly test of our national traits, trends, history and people. This time, test your knowledge of midnight munchies, tipping traditions an…",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/quiz-collage-dec6.jpg?ve=1&tl=1",
+   "age": "1h ago",
+   "published": "2026-12-06T10:00:59+00:00"
+  },
+  {
+   "title": "Illegal immigration debate engulfs affluent NYC suburb after Republican mayor's controversial veto sparks fury",
+   "url": "https://www.foxnews.com/politics/illegal-immigration-debate-engulfs-affluent-nyc-suburb-republican-mayor-controversial-veto-sparks-fury",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "Peapack and Gladstone Mayor Mark Corigliano vetoed a council vote to lower flags to half-staff for National Angel Family Day, sparking backlash.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/half-mast-flag-angel-moms-split_001-1.jpg?ve=1&tl=1",
+   "age": "1h ago",
+   "published": "2026-12-06T10:00:39+00:00"
+  },
+  {
+   "title": "Lauren Boebert announces retirement from politics as she recaps her time, promises to ‘stay loud’",
+   "url": "https://www.foxnews.com/politics/honor-lauren-boebert-announces-retirement-politics-recaps-time-promises-stay-loud",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "Outgoing Rep. Lauren Boebert says she has no intent to run for political office again, but vows to stay loud and keep fighting for the American people.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/lauren-boebert-1.jpg?ve=1&tl=1",
+   "age": "2h ago",
+   "published": "2026-12-06T09:00:01+00:00"
+  },
+  {
+   "title": "CIA director reveals warning to Cuban regime as Trump administration turns its attention to Havana",
+   "url": "https://www.foxnews.com/politics/cia-director-reveals-warning-cuban-regime-trump-administration-turns-attention-havana",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "CIA Director John Ratcliffe says he warned Havana officials in May not to share Nicolás Maduro s fate, claiming Trump won t tolerate adversaries there.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/john-ratcliffe-cuba-warning.jpg?ve=1&tl=1",
+   "age": "4h ago",
+   "published": "2026-12-06T07:01:57+00:00"
+  },
+  {
+   "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+   "url": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.",
+   "image": "https://image.cnbcfm.com/api/v1/image/106576205-1591994034788tempuslab_2018.jpg?v=1776442423&amp;w=1920&amp;h=1080",
+   "age": "5h ago",
+   "published": "2026-12-06T06:00:01+00:00"
+  },
+  {
+   "title": "What Trump, Hegseth and Vought said at Reagan, plus a check in on VC funding",
+   "url": "https://breakingdefense.com/2026/12/what-trump-hegseth-and-vought-said-at-reagan-plus-a-check-in-on-vc-funding/",
+   "source": "Breaking Defense",
+   "group": "Breaking Defense",
+   "topic": "defense",
+   "summary": "Breaking Defense s Aaron Mehta and Ashley Roque find the common threads between speeches from President Donald Trump, Defense Secretary Pete Hegseth and OMB director Rus…",
+   "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/HegsethRNDF2026-1024x557.png",
+   "age": "5h ago",
+   "published": "2026-12-06T05:27:50+00:00"
+  },
+  {
+   "title": "Nidal Hasan executed by firing squad at Fort Hood",
+   "url": "https://www.defensenews.com/video/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood-2/",
+   "source": "Defense News",
+   "group": "Defense News",
+   "topic": "defense",
+   "summary": "Nidal Hasan, a former U.S. Army major who killed 13 people and injured 32 others during a mass shooting at Fort Hood, Texas, in 2009, was executed by a firing squad made…",
+   "image": "https://cdn.jwplayer.com/videos/ft9c2a3q-5ZsksG4j.mp4",
+   "age": "6h ago",
+   "published": "2026-12-06T04:39:32+00:00"
   },
   {
    "title": "GOP will have to take ‘piecemeal’ approach on scaling $1.5T budget mountain: Calvert",
@@ -61,30 +122,8 @@
    "topic": "defense",
    "summary": "To fully fund defense priorities leftover from the reconciliation request, we re going to have to make the arguments for other buckets of money down the road, said Rep. …",
    "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/ken-calvert-2026-scaled-e1796521714489-1024x577.jpg",
-   "age": "45m ago",
+   "age": "9h ago",
    "published": "2026-12-06T02:05:28+00:00"
-  },
-  {
-   "title": "Trump’s transportation chief Sean Duffy orders FAA to protect John Wayne Airport name in California",
-   "url": "https://www.foxnews.com/politics/trumps-transportation-chief-sean-duffy-orders-faa-protect-john-wayne-airport-name-california",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Sean Duffy says the FAA will keep John Wayne Airport s name on federal charts and add new waypoints JOHNW, WAYNN and TDUKE over Orange County.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/08/931/523/sean-duffy-listening-trucker-presser.jpg?ve=1&tl=1",
-   "age": "58m ago",
-   "published": "2026-12-06T01:52:45+00:00"
-  },
-  {
-   "title": "Chicago Bears vs. Jacksonville Jaguars: Picks and Predictions",
-   "url": "https://www.windycitygridiron.com/chicago-bears-analysis/129108/chicago-bears-vs-jacksonville-jaguars-picks-and-predictions-caleb-williams-kyle-monangai",
-   "source": "Windy City Gridiron",
-   "group": "Windy City Gridiron",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://platform.windycitygridiron.com/wp-content/uploads/sites/180/2026/12/reuters-tagreuters.com2024newsml_MT1USATODAY24482684206757535.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "age": "2h ago",
-   "published": "2026-12-06T00:30:00+00:00"
   },
   {
    "title": "China’s Mysterious Trimaran Is An Ultra-Modular Uncrewed Arsenal Ship",
@@ -94,7 +133,7 @@
    "topic": "defense",
    "summary": "The bizarre naval vessel that was spotted in a shipyard in Shanghai is all about stuffing as many containerized weapons and sensors onboard as possible. The post China s…",
    "image": "https://www.twz.com/wp-content/uploads/2026/12/Chinese-triman-drone-ship.jpg?quality=85",
-   "age": "3h ago",
+   "age": "11h ago",
    "published": "2026-12-05T23:11:25+00:00"
   },
   {
@@ -105,41 +144,8 @@
    "topic": "defense",
    "summary": "“Production lines will not expand. Submarine hulls will not hit the water, and missiles, whether they re defensive or offensive, will not reach our warfighters or allies…",
    "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/hegseth-reagan-e1796509326807-1024x577.jpg",
-   "age": "4h ago",
+   "age": "12h ago",
    "published": "2026-12-05T22:25:34+00:00"
-  },
-  {
-   "title": "DA BRAGGS BLOG: It’s time we give the Region its due",
-   "url": "https://allchgo.com/bears/da-braggs-blog-its-time-we-give-the-region-its-due/",
-   "source": "CHGO Bears",
-   "group": "CHGO Bears",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://cdn.allcitynetwork.com/wp-content/uploads/sites/7/2026/12/04221353/Bears_BraggsBlog-2-1024x576.jpg",
-   "age": "4h ago",
-   "published": "2026-12-05T22:00:00+00:00"
-  },
-  {
-   "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
-   "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108372953-1791245442647-2012-07-24T110000Z_96427114_TM3E87P1D1001_RTRMADP_3_FBI-REPORT-FORTHOOD.JPG?v=1792076287&amp;w=1920&amp;h=1080",
-   "age": "5h ago",
-   "published": "2026-12-05T21:33:46+00:00"
-  },
-  {
-   "title": "NFL fines Saints QB Tyler Shough for delaying game after he suffered injury vs. Bengals",
-   "url": "https://www.cbssports.com/nfl/news/nfl-fines-saints-qb-tyler-shough-delaying-game-injury-bengals/",
-   "source": "CBS Sports NFL",
-   "group": "CBS Sports NFL",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/01/90d08d77-8a81-4eba-8616-9485a8719477/shough.jpg",
-   "age": "5h ago",
-   "published": "2026-12-05T21:29:00+00:00"
   },
   {
    "title": "Laser focused: Caudle urges Pentagon-wide directed energy strategy",
@@ -149,30 +155,8 @@
    "topic": "defense",
    "summary": "Caudle has long advocated for integrating laser weapons on ships more quickly.",
    "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/02/Caudle-scaled-e1770755870823-1024x577.jpg",
-   "age": "5h ago",
+   "age": "13h ago",
    "published": "2026-12-05T21:18:11+00:00"
-  },
-  {
-   "title": "NFL week 13 anytime TD best bets: Tony Pollard will score during Tennessee's tornado watch",
-   "url": "https://www.cbssports.com/nfl/news/nfl-week-13-anytime-td-best-bets-titans-tony-pollard-bears-packers/",
-   "source": "CBS Sports NFL",
-   "group": "CBS Sports NFL",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/05/d7599323-7222-4ea0-8e8b-f0159268ce0a/tp.jpg",
-   "age": "5h ago",
-   "published": "2026-12-05T21:15:11+00:00"
-  },
-  {
-   "title": "Seahawks RB Jadarian Price suffers season-ending injury in practice, per report",
-   "url": "https://www.cbssports.com/nfl/news/seahawks-rb-jadarian-price-suffers-season-ending-injury-update/",
-   "source": "CBS Sports NFL",
-   "group": "CBS Sports NFL",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/15/e42ffe4b-d198-491a-8fb6-85590bc3cdea/price-getty.jpg",
-   "age": "5h ago",
-   "published": "2026-12-05T21:14:14+00:00"
   },
   {
    "title": "New Details On China’s Orbital Missile Interceptor Test From America’s Top Commander In The Pacific",
@@ -182,8 +166,19 @@
    "topic": "defense",
    "summary": "Adm. Sam Paparo, commander of U.S. Pacific Command, said he was \"surprised by the brazenness of China's employment of a weapon from space.\" The post New Details On China…",
    "image": "https://www.twz.com/wp-content/uploads/2026/12/Satellite-test-by-china-interceptor.jpg?quality=85",
-   "age": "5h ago",
+   "age": "14h ago",
    "published": "2026-12-05T20:53:01+00:00"
+  },
+  {
+   "title": "OMB chief still wants $1.5T for defense, but Dems signal that’s ‘not realistic’",
+   "url": "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic/",
+   "source": "Breaking Defense",
+   "group": "Breaking Defense",
+   "topic": "defense",
+   "summary": "“We have the ability to get something done on a bipartisan basis, and if that breaks down, we still have options to close it out before the end of the year,” Russ Vought…",
+   "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/vought-crowd-scaled-e1796502455671-1024x577.jpg",
+   "age": "14h ago",
+   "published": "2026-12-05T20:41:44+00:00"
   },
   {
    "title": "US official: China tested a new kind of space weapon nobody else has",
@@ -193,7 +188,7 @@
    "topic": "ai",
    "summary": "\"China appears to have done something the United States has not done.\"",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sy-33_vantor-1152x648.jpg",
-   "age": "6h ago",
+   "age": "14h ago",
    "published": "2026-12-05T20:24:32+00:00"
   },
   {
@@ -204,19 +199,8 @@
    "topic": "ai",
    "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
-   "age": "6h ago",
+   "age": "14h ago",
    "published": "2026-12-05T20:22:40+00:00"
-  },
-  {
-   "title": "Who is the best team in the NFL?",
-   "url": "https://www.windycitygridiron.com/chicago-bears-discussion/129048/who-is-the-best-team-in-the-nfl-49ers-bills-bears-bengals-chiefs",
-   "source": "Windy City Gridiron",
-   "group": "Windy City Gridiron",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://platform.windycitygridiron.com/wp-content/uploads/sites/180/2026/12/gettyimages-2188948655.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "age": "7h ago",
-   "published": "2026-12-05T19:35:37+00:00"
   },
   {
    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
@@ -226,19 +210,8 @@
    "topic": "ai",
    "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
    "image": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800",
-   "age": "8h ago",
+   "age": "16h ago",
    "published": "2026-12-05T18:51:03+00:00"
-  },
-  {
-   "title": "Game Preview: Jaguars vs. Bears | 2026 Week 13",
-   "url": "https://www.chicagobears.com/news/game-preview-jaguars-vs-bears-2026-week-13",
-   "source": "ChicagoBears.com",
-   "group": "ChicagoBears.com",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/pesuabrkrgci3cfo2zla.jpg",
-   "age": "8h ago",
-   "published": "2026-12-05T17:56:00+00:00"
   },
   {
    "title": "F-16 Pilot Rescued By Drone Boat After Jet Crashes In Strait Of Hormuz (Updated)",
@@ -248,19 +221,8 @@
    "topic": "defense",
    "summary": "The incident happened as skirmishes between the U.S. and Iran over the key body of water are on the rise again. The post F-16 Pilot Rescued By Drone Boat After Jet Crash…",
    "image": "https://www.twz.com/wp-content/uploads/2026/12/F-16CrashSoH.jpg?quality=85",
-   "age": "9h ago",
+   "age": "17h ago",
    "published": "2026-12-05T17:20:04+00:00"
-  },
-  {
-   "title": "Chicago Bears vs. Jacksonville Jaguars: Week 13 Players to Watch",
-   "url": "https://www.windycitygridiron.com/chicago-bears-analysis/129009/chicago-bears-vs-jacksonville-jaguars-week-13-players-to-watch-jourdan-lewis-nate-boerkircher",
-   "source": "Windy City Gridiron",
-   "group": "Windy City Gridiron",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://platform.windycitygridiron.com/wp-content/uploads/sites/180/2026/12/gettyimages-2252096387.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "age": "9h ago",
-   "published": "2026-12-05T17:00:00+00:00"
   },
   {
    "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
@@ -270,7 +232,7 @@
    "topic": "ai",
    "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-3.13.39-PM.png?resize=1200,902",
-   "age": "9h ago",
+   "age": "18h ago",
    "published": "2026-12-05T17:00:00+00:00"
   },
   {
@@ -281,19 +243,52 @@
    "topic": "markets",
    "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
    "image": "https://image.cnbcfm.com/api/v1/image/108564970-1796416248594-gettyimages-2308125660-1r1_4332_npawjxit.jpeg?v=1796416295&amp;w=1920&amp;h=1080",
-   "age": "9h ago",
+   "age": "18h ago",
    "published": "2026-12-05T16:58:33+00:00"
   },
   {
-   "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-   "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+   "title": "Jensen Huang does not recall",
+   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "source": "TechCrunch",
+   "group": "TechCrunch",
+   "topic": "ai",
+   "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
+   "age": "18h ago",
+   "published": "2026-12-05T16:45:11+00:00"
+  },
+  {
+   "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+   "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+   "source": "TechCrunch",
+   "group": "TechCrunch",
+   "topic": "ai",
+   "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/10/Pebble-ring.jpg?resize=1200,675",
+   "age": "18h ago",
+   "published": "2026-12-05T16:15:00+00:00"
+  },
+  {
+   "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+   "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
    "source": "CNBC",
    "group": "CNBC",
    "topic": "markets",
-   "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108098120-1738791949909-gettyimages-2162970675-BITCOIN_2024.jpeg?v=1770044287&amp;w=1920&amp;h=1080",
-   "age": "11h ago",
-   "published": "2026-12-05T15:23:35+00:00"
+   "summary": "During his testimony, Huang told House lawmakers \"I do not recall\" nearly 140 times, and \"I don't know,\" more than 120 times, according to the transcript.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108563686-1796314675161-gettyimages-2308091882-cs015049_8ab6yjj2.jpeg?v=1796314692&amp;w=1920&amp;h=1080",
+   "age": "21h ago",
+   "published": "2026-12-05T13:52:30+00:00"
+  },
+  {
+   "title": "AI is changing the labor market — even if it’s not killing jobs",
+   "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108264378-1770816437743-108264378-1770816236827-gettyimages-2260443049-US_JOBS.jpg?v=1770816446&amp;w=1920&amp;h=1080",
+   "age": "22h ago",
+   "published": "2026-12-05T13:00:01+00:00"
   },
   {
    "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
@@ -303,19 +298,8 @@
    "topic": "ai",
    "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vanity-1152x648.jpg",
-   "age": "14h ago",
+   "age": "23h ago",
    "published": "2026-12-05T12:00:40+00:00"
-  },
-  {
-   "title": "The RUNDOWN: Everything you need to know about the Bears in Week 13 against the Jaguars",
-   "url": "https://allchgo.com/bears/everything-need-to-know-bears-week-13-against-jaguars/",
-   "source": "CHGO Bears",
-   "group": "CHGO Bears",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://cdn.allcitynetwork.com/wp-content/uploads/sites/7/2026/12/04212830/2026-11-26T182206Z_1647260861_MT1USATODAY30451740_RTRMADP_3_NFL-CHICAGO-BEARS-AT-DETROIT-LIONS-1-1024x576.jpg",
-   "age": "15h ago",
-   "published": "2026-12-05T11:00:00+00:00"
   },
   {
    "title": "US F-16 goes down near Iran, pilot rescued by drone boat",
@@ -340,6 +324,39 @@
    "published": "2026-12-04T22:52:03+00:00"
   },
   {
+   "title": "Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week",
+   "url": "https://www.twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-218",
+   "source": "The War Zone",
+   "group": "The War Zone",
+   "topic": "defense",
+   "summary": "The AI came for us... That's how it all began... The post Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week appeared first on TWZ.",
+   "image": "https://www.twz.com/wp-content/uploads/2026/12/3021277-copy.jpg?quality=85",
+   "age": "1d ago",
+   "published": "2026-12-04T22:40:00+00:00"
+  },
+  {
+   "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+   "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+   "source": "Ars Technica",
+   "group": "Ars Technica",
+   "topic": "ai",
+   "summary": "LA used 100+ people and 2 helicopters in search for man.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/influencer-la-river-1152x648-1796422261.jpg",
+   "age": "1d ago",
+   "published": "2026-12-04T22:14:15+00:00"
+  },
+  {
+   "title": "This Chinese Satellite Just Fired A Space-Based Anti-Missile Interceptor: Report",
+   "url": "https://www.twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report",
+   "source": "The War Zone",
+   "group": "The War Zone",
+   "topic": "defense",
+   "summary": "A Chinese test of a satellite-launched interceptor, even if it was unsuccessful, has broad implications as the weaponization of space accelerates. The post This Chinese …",
+   "image": "https://www.twz.com/wp-content/uploads/2026/12/china-Shiyan-33-space-launched-interceptor-test.jpg?quality=85",
+   "age": "1d ago",
+   "published": "2026-12-04T22:07:30+00:00"
+  },
+  {
    "title": "Nearly A Third Of Ships Sailing Through ‘Tehran Tollbooth’ Aren’t Linked to Iran",
    "url": "https://news.usni.org/2026/12/04/nearly-a-third-of-ships-sailing-through-tehran-tollbooth-arent-linked-to-iran",
    "source": "USNI News",
@@ -351,15 +368,15 @@
    "published": "2026-12-04T21:53:41+00:00"
   },
   {
-   "title": "Injury Update: Colston Loveland out, Darnell Wright questionable for Jaguars game",
-   "url": "https://www.chicagobears.com/news/injury-update-colston-loveland-out-darnell-wright-questionable-for-jaguars-game",
-   "source": "ChicagoBears.com",
-   "group": "ChicagoBears.com",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/kgtcqmtelhh1eefmwako.jpg",
+   "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+   "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+   "source": "Ars Technica",
+   "group": "Ars Technica",
+   "topic": "ai",
+   "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308082820-1024x648.jpg",
    "age": "1d ago",
-   "published": "2026-12-04T20:44:14+00:00"
+   "published": "2026-12-04T21:12:07+00:00"
   },
   {
    "title": "USNI News Western Pacific Pulse: Dec. 4, 2026",
@@ -406,59 +423,37 @@
    "published": "2026-12-04T17:07:59+00:00"
   },
   {
-   "title": "Caleb Williams teams up with local art students, 'Iceman' muralist to design shoes representing Caleb Cares for My Cause My Cleats",
-   "url": "https://www.chicagobears.com/news/caleb-williams-teams-up-with-local-art-students-iceman-muralist-to-design-shoes-representing-caleb-cares-for-my-cause-my-cleats",
-   "source": "ChicagoBears.com",
-   "group": "ChicagoBears.com",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/gptlsleo8mhcgbkciiaz.jpg",
+   "title": "Austria to extend compulsory military service to 9 months",
+   "url": "https://www.defensenews.com/global/europe/2026/12/04/austria-to-extend-compulsory-military-service-to-9-months/",
+   "source": "Defense News",
+   "group": "Defense News",
+   "topic": "defense",
+   "summary": "Austria will extend compulsory military service from six to nine months after a proposed legislation secured the necessary two-thirds majority needed ahead of the Wednes…",
+   "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-04T133802Z_1_LYNXMPEMB314V_RTROPTP_4_AUSTRIA-MILITARY.jpg",
    "age": "1d ago",
-   "published": "2026-12-04T15:35:00+00:00"
+   "published": "2026-12-04T17:02:14+00:00"
   },
   {
-   "title": "Arlington Heights vs. Chicago: What’s next in the Bears’ stadium saga? CHGO reacts",
-   "url": "https://allchgo.com/bears/arlington-heights-vs-chicago-whats-next-in-the-bears-stadium-saga-chgo-reacts/",
-   "source": "CHGO Bears",
-   "group": "CHGO Bears",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://cdn.allcitynetwork.com/wp-content/uploads/sites/7/2026/12/03135207/Screenshot-2026-12-03-at-1.47.57-PM-1024x576.jpg",
+   "title": "American ‘Super Frigate’ Concept, German Ship Want in on Next U.S. Navy Warship Program",
+   "url": "https://news.usni.org/2026/12/03/american-super-frigate-concept-german-ship-want-in-on-next-u-s-navy-warship-program",
+   "source": "USNI News",
+   "group": "USNI News",
+   "topic": "defense",
+   "summary": "A clean-sheet American warship design and a German export frigate have gone public with concepts for the Navy’s follow-on program to the cancelled Constellation-class fr…",
+   "image": "https://news.usni.org/wp-content/uploads/2026/12/Untitled-December-03-2026-at-17.21.04.png",
    "age": "2d ago",
-   "published": "2026-12-03T22:54:28+00:00"
+   "published": "2026-12-03T22:25:45+00:00"
   },
   {
-   "title": "$1 million, 15 nonprofit finalists, and one big announcement Thursday night",
-   "url": "https://nwitimes.com/opinion/columnists/jerry-davich/article_c1547136-72f3-4783-a6cc-4ed8feff6288.html",
-   "source": "NWI Times",
-   "group": "NWI Times",
-   "topic": "local",
-   "summary": "15 Northwest Indiana nonprofits are awaiting the announcement of a lifetime when the Crown Point Community Foundation will reveal the winner of its $1 Million Dollar Cha…",
-   "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/f/9d/f9d52d2d-7be3-4b7c-9fc3-b82b6a1afed6/69c1ba7c24145.image.jpg?resize=300%2C249",
+   "title": "French Navy Establishes First Drone Unit for Mine Countermeasure Missions",
+   "url": "https://news.usni.org/2026/12/03/french-navy-establishes-first-drone-unit-for-mine-countermeasure-missions",
+   "source": "USNI News",
+   "group": "USNI News",
+   "topic": "defense",
+   "summary": "The French Navy is transforming its mine countermeasures flotilla into the service’s first naval drone unit. The mine countermeasures unit, established in 2021, will bec…",
+   "image": "https://news.usni.org/wp-content/uploads/2026/12/ThalesPathmaster.jpg",
    "age": "2d ago",
-   "published": "2026-12-03T14:00:00+00:00"
-  },
-  {
-   "title": "Locked-out BP worker’s recipe for giving back: Grilling for strangers in need",
-   "url": "https://nwitimes.com/opinion/columnists/jerry-davich/article_875db14c-68eb-4837-8014-cf8dddd427d4.html",
-   "source": "NWI Times",
-   "group": "NWI Times",
-   "topic": "local",
-   "summary": "Matt Atterbury has turned his love of grilling into a labor of love, preparing free meals for families in need despite personal and financial setbacks, inspiring his dau…",
-   "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/4/f3/4f317f7f-ce46-4483-9193-9c04eece8e69/6b106ba5ef093.image.jpg?resize=300%2C258",
-   "age": "2d ago",
-   "published": "2026-12-03T13:15:00+00:00"
-  },
-  {
-   "title": "Why Christmas lights still brighten our spirits, generation after generation | Davich",
-   "url": "https://nwitimes.com/opinion/columnists/jerry-davich/article_29b6f89d-e1cb-4ce4-b911-33068d77e167.html",
-   "source": "NWI Times",
-   "group": "NWI Times",
-   "topic": "local",
-   "summary": "The Christmas tree lighting ceremony in every city is about more than flipping a switch. It’s about strangers showing up to share an emotional connection that goes back …",
-   "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/5/88/588d7851-18ee-4ea8-8a0e-2abe9391431a/6b0f33a153a56.image.jpg?resize=300%2C225",
-   "age": "3d ago",
-   "published": "2026-12-02T13:15:00+00:00"
+   "published": "2026-12-03T20:05:46+00:00"
   }
  ]
 }
