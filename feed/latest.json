@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-07T01:20:55+00:00",
+ "generated": "2026-12-07T10:03:14+00:00",
  "count": 40,
- "withImage": 40,
+ "withImage": 38,
  "bearsDay": false,
- "nascarDay": false,
+ "nascarDay": true,
  "sources": [
   "Ars Technica",
   "Breaking Defense",
@@ -12,7 +12,8 @@
   "Fox News",
   "TechCrunch",
   "The War Zone",
-  "USNI News"
+  "USNI News",
+  "Yahoo Sports"
  ],
  "items": [
   {
@@ -23,63 +24,107 @@
    "topic": "world",
    "summary": "Kroger is cutting 3,000 U.S. corporate roles while hiring in Bangalore, as Sen. Eric Schmitt blasts it and economists blame Washington s cost policies.",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/931/523/US-Capitol-building-august-25-2026.jpg?ve=1&tl=1",
-   "age": "just now",
+   "age": "2m ago",
    "published": "2026-12-07T10:00:38+00:00"
   },
   {
-   "title": "Candace Cameron Bure says she still gets 'substantial' residual checks from 'Full House' decades after finale",
-   "url": "https://www.foxnews.com/entertainment/candace-cameron-bure-says-she-still-gets-substantial-residual-checks-from-full-house-decades-after-finale",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Full House star Candace Cameron Bure still collects substantial residual checks decades later, while co-star Jodie Sweetin claims she got a one-cent check.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/candace-cameron-bure-full-house.jpg?ve=1&tl=1",
-   "age": "22m ago",
-   "published": "2026-12-07T00:57:56+00:00"
-  },
-  {
-   "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
-   "url": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+   "title": "Treasury yields hold steady ahead of Fed decision and $119 billion in auctions",
+   "url": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html",
    "source": "CNBC",
    "group": "CNBC",
    "topic": "markets",
-   "summary": "Modern China's first generation of entrepreneurs face a business transition test.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108563174-1796283613464-gettyimages-2256640969-Exchange_Rate.jpeg?v=1796283704&amp;w=1920&amp;h=1080",
-   "age": "28m ago",
-   "published": "2026-12-07T00:52:54+00:00"
+   "summary": "Treasury yields were little changed early Monday as investors looked ahead to the Federal Reserve's final rate decision of the year on Wednesday.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108563198-1796289038105-gettyimages-2307860014-anotherday46814724_f9uxdwad.jpeg?v=1796632226&amp;w=1920&amp;h=1080",
+   "age": "8m ago",
+   "published": "2026-12-07T09:54:29+00:00"
   },
   {
-   "title": "CDC issues urgent warning over 4 superbugs killing thousands of Americans each year",
-   "url": "https://www.foxnews.com/health/cdc-issues-urgent-warning-over-4-superbugs-killing-thousands-americans-each-year",
+   "title": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
+   "url": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "CIA Director John Ratcliffe said he expects Ukraine to withstand another winter and that U.S. intelligence points to little change on the frontline by spring.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108565419-1796631660736-gettyimages-2307887725-REAGAN_DEFENSE_FORUM.jpeg?v=1796631719&amp;w=1920&amp;h=1080",
+   "age": "8m ago",
+   "published": "2026-12-07T09:54:25+00:00"
+  },
+  {
+   "title": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is ‘near the bottom’",
+   "url": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "Binance co-CEO Richard Teng told CNBC Monday that fears around quantum risks were based on \"unfounded rumors,\" and that Bitcoin is nearing its bottom.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108487113-1793379275894-gettyimages-2298522855-SINGAPORE_TOKEN2049.jpeg?v=1793379302&amp;w=1920&amp;h=1080",
+   "age": "9m ago",
+   "published": "2026-12-07T09:54:11+00:00"
+  },
+  {
+   "title": "The Jensen Huang fiasco: How the so-called genius shredded his credibility",
+   "url": "https://www.foxnews.com/opinion/jensen-huang-fiasco-how-so-called-genius-shredded-his-credibility",
    "source": "Fox News",
    "group": "Fox News",
    "topic": "world",
-   "summary": "The Centers for Disease Control and Prevention flags Candida auris, CRE and drug-resistant gonorrhea among urgent superbug threats in a new report.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/woman-in-hospital.jpg?ve=1&tl=1",
-   "age": "47m ago",
-   "published": "2026-12-07T00:33:21+00:00"
+   "summary": "Nvidia CEO Jensen Huang faced bipartisan disbelief at the Senate hearing as senators mocked his claims about the Alice Huang affair and chip smuggling.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/jensen-huang-december-3-2026.jpg?ve=1&tl=1",
+   "age": "2h ago",
+   "published": "2026-12-07T08:00:03+00:00"
   },
   {
-   "title": "Biden inaugural poet Amanda Gorman links Brooklyn chef's tragic murder to White supremacy",
-   "url": "https://www.foxnews.com/media/biden-inaugural-poet-amanda-gorman-links-brooklyn-chef-tragic-murder-white-supremacy",
+   "title": "Marine veteran Texas deputy shot and killed while responding to RV park disturbance call",
+   "url": "https://www.foxnews.com/us/marine-veteran-texas-deputy-shot-killed-responding-rv-park-disturbance-call",
    "source": "Fox News",
    "group": "Fox News",
    "topic": "world",
-   "summary": "Poet Amanda Gorman linked Jie Cai Jacky Liang s subway death from Black youths to the system of White supremacy in a controversial social media video.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/524/amanda-gorman.jpg?ve=1&tl=1",
-   "age": "47m ago",
-   "published": "2026-12-07T00:33:11+00:00"
+   "summary": "Midland County Deputy Adolfo Mijares, a Marine Corps veteran, was killed early Sunday responding to a domestic disturbance at an RV park in West Texas.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/texas-deputy-marine-killed-libe-of-duty.png?ve=1&tl=1",
+   "age": "2h ago",
+   "published": "2026-12-07T07:51:35+00:00"
   },
   {
-   "title": "Daniel Penny accuses AOC of 'hiding like a rat' after chef's fatal NYC subway beating",
-   "url": "https://www.foxnews.com/us/daniel-penny-accuses-aoc-hiding-like-rat-after-chefs-fatal-nyc-subway-beating",
+   "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
+   "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108564453-1796384896229-gettyimages-2206416206-AFP_37WF6NR.jpeg?v=1796384980&amp;w=1920&amp;h=1080",
+   "age": "3h ago",
+   "published": "2026-12-07T06:47:44+00:00"
+  },
+  {
+   "title": "Pair of Texas deputies wounded in hostage standoff released from hospital",
+   "url": "https://www.foxnews.com/us/pair-texas-deputies-wounded-hostage-standoff-released-hospital",
    "source": "Fox News",
    "group": "Fox News",
    "topic": "world",
-   "summary": "Marine veteran Daniel Penny calls out Alexandria Ocasio-Cortez over her Jordan Neely murderer post, asking if she spoke out on chef Jacky Liang s death.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/daniel-penny-aoc-jacky-liang-nyc-subway-beating.png?ve=1&tl=1",
-   "age": "1h ago",
-   "published": "2026-12-07T00:15:52+00:00"
+   "summary": "Two Montgomery County deputies wounded in a Texas hostage standoff are home from the hospital, but a sergeant remains in critical condition, officials say.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/montgomery-county-texas-shooting.jpg?ve=1&tl=1",
+   "age": "4h ago",
+   "published": "2026-12-07T05:54:31+00:00"
+  },
+  {
+   "title": "Wall Street is no longer going to sleep. What does that mean for global investors?",
+   "url": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "The battle for global capital is not confined to traditional market hours anymore, as U.S. stock exchanges extend trading to reach investors across time zones.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108556472-1795185975533-gettyimages-2305472104-US_STOCKS.jpeg?v=1795185995&amp;w=1920&amp;h=1080",
+   "age": "5h ago",
+   "published": "2026-12-07T04:36:05+00:00"
+  },
+  {
+   "title": "Steelers grind out ugly win over Texans to take solo lead in AFC North",
+   "url": "https://www.foxnews.com/outkick-sports/steelers-grind-ugly-win-texans-solo-lead-afc-north",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "Mason Rudolph led the Pittsburgh Steelers past the Houston Texans on Sunday Night Football, a rainy 13-10 win that seized first place in the AFC North.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/mason-rudolph-steelers-texans-acrisure-stadium-scaled.jpg?ve=1&tl=1",
+   "age": "5h ago",
+   "published": "2026-12-07T04:26:12+00:00"
   },
   {
    "title": "Global arms-industry revenue climbs to record in 2025, SIPRI reports",
@@ -89,7 +134,7 @@
    "topic": "defense",
    "summary": "The global arms industry had its best year ever in 2025, with combined revenue for the world’s 100 largest arms manufacturers rising 7.7% from year earlier to a record $…",
    "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2234156214.jpg",
-   "age": "2h ago",
+   "age": "11h ago",
    "published": "2026-12-06T23:01:00+00:00"
   },
   {
@@ -100,7 +145,7 @@
    "topic": "ai",
    "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
-   "age": "3h ago",
+   "age": "12h ago",
    "published": "2026-12-06T21:42:49+00:00"
   },
   {
@@ -111,7 +156,7 @@
    "topic": "ai",
    "summary": "This was probably inevitable.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/bowen-yang-jensen-huang.jpg?resize=1200,645",
-   "age": "4h ago",
+   "age": "12h ago",
    "published": "2026-12-06T21:03:40+00:00"
   },
   {
@@ -122,19 +167,8 @@
    "topic": "ai",
    "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2286225221.jpg?w=1024",
-   "age": "4h ago",
+   "age": "13h ago",
    "published": "2026-12-06T20:29:22+00:00"
-  },
-  {
-   "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
-   "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108550519-17945172422026-11-12t205340z_1943274483_rc2kmoapsktf_rtrmadp_0_usa-justice-fentanyl.jpeg?v=1796579812&amp;w=1920&amp;h=1080",
-   "age": "4h ago",
-   "published": "2026-12-06T20:23:06+00:00"
   },
   {
    "title": "China’s Mysterious Trimaran Is An Ultra-Modular Uncrewed Arsenal Ship (Updated)",
@@ -144,7 +178,7 @@
    "topic": "defense",
    "summary": "The bizarre naval vessel that was spotted in a shipyard in Shanghai is all about stuffing as many containerized weapons and sensors onboard as possible. The post China s…",
    "image": "https://www.twz.com/wp-content/uploads/2026/12/Chinese-triman-drone-ship.jpg?quality=85",
-   "age": "7h ago",
+   "age": "16h ago",
    "published": "2026-12-06T17:38:20+00:00"
   },
   {
@@ -155,19 +189,8 @@
    "topic": "ai",
    "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vought4-1152x648-1796576342.jpg",
-   "age": "7h ago",
+   "age": "16h ago",
    "published": "2026-12-06T17:29:12+00:00"
-  },
-  {
-   "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
-   "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "Schumer's retirement will set off a rare open primary to replace him in New York.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108214972-1761076170998-gettyimages-2242438987-_kr10890_zfi1yh5s.jpeg?v=1761076262&amp;w=1920&amp;h=1080",
-   "age": "7h ago",
-   "published": "2026-12-06T17:21:36+00:00"
   },
   {
    "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
@@ -177,7 +200,7 @@
    "topic": "ai",
    "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/laura-major-motional.jpg?resize=1200,800",
-   "age": "8h ago",
+   "age": "16h ago",
    "published": "2026-12-06T17:05:00+00:00"
   },
   {
@@ -188,19 +211,8 @@
    "topic": "ai",
    "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
    "image": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675",
-   "age": "8h ago",
+   "age": "17h ago",
    "published": "2026-12-06T16:32:36+00:00"
-  },
-  {
-   "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
-   "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
-   "image": "https://image.cnbcfm.com/api/v1/image/107352730-1703868801733-gettyimages-1892494355-lastday145845_j5gyl9sr.jpeg?v=1730998929&amp;w=1920&amp;h=1080",
-   "age": "11h ago",
-   "published": "2026-12-06T14:19:33+00:00"
   },
   {
    "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
@@ -210,19 +222,8 @@
    "topic": "ai",
    "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/steam.jpeg",
-   "age": "13h ago",
+   "age": "21h ago",
    "published": "2026-12-06T12:15:42+00:00"
-  },
-  {
-   "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
-   "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108125174-1743618895320-OpenAI_Anth.jpg?v=1770839647&amp;w=1920&amp;h=1080",
-   "age": "14h ago",
-   "published": "2026-12-06T10:24:14+00:00"
   },
   {
    "title": "What Trump, Hegseth and Vought said at Reagan, plus a check in on VC funding",
@@ -232,7 +233,7 @@
    "topic": "defense",
    "summary": "Breaking Defense s Aaron Mehta and Ashley Roque find the common threads between speeches from President Donald Trump, Defense Secretary Pete Hegseth and OMB director Rus…",
    "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/HegsethRNDF2026-1024x557.png",
-   "age": "19h ago",
+   "age": "1d ago",
    "published": "2026-12-06T05:27:50+00:00"
   },
   {
@@ -243,7 +244,7 @@
    "topic": "defense",
    "summary": "Nidal Hasan, a former U.S. Army major who killed 13 people and injured 32 others during a mass shooting at Fort Hood, Texas, in 2009, was executed by a firing squad made…",
    "image": "https://cdn.jwplayer.com/videos/ft9c2a3q-5ZsksG4j.mp4",
-   "age": "20h ago",
+   "age": "1d ago",
    "published": "2026-12-06T04:39:32+00:00"
   },
   {
@@ -254,7 +255,7 @@
    "topic": "defense",
    "summary": "To fully fund defense priorities leftover from the reconciliation request, we re going to have to make the arguments for other buckets of money down the road, said Rep. …",
    "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/ken-calvert-2026-scaled-e1796521714489-1024x577.jpg",
-   "age": "23h ago",
+   "age": "1d ago",
    "published": "2026-12-06T02:05:28+00:00"
   },
   {
@@ -289,17 +290,6 @@
    "image": "https://www.twz.com/wp-content/uploads/2026/12/Satellite-test-by-china-interceptor.jpg?quality=85",
    "age": "1d ago",
    "published": "2026-12-05T20:53:01+00:00"
-  },
-  {
-   "title": "OMB chief still wants $1.5T for defense, but Dems signal that’s ‘not realistic’",
-   "url": "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic/",
-   "source": "Breaking Defense",
-   "group": "Breaking Defense",
-   "topic": "defense",
-   "summary": "“We have the ability to get something done on a bipartisan basis, and if that breaks down, we still have options to close it out before the end of the year,” Russ Vought…",
-   "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/vought-crowd-scaled-e1796502455671-1024x577.jpg",
-   "age": "1d ago",
-   "published": "2026-12-05T20:41:44+00:00"
   },
   {
    "title": "US official: China tested a new kind of space weapon nobody else has",
@@ -390,6 +380,17 @@
    "published": "2026-12-04T21:53:41+00:00"
   },
   {
+   "title": "Hendrick Unveils New Paint Schemes for Elliott, Byron in 2027",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVmE2SFFfeW5HcUpIeE05RlFieWN2eGpaRVhmZmo1aldlXzRhWjVIbE1wbEpSazlZUzY0SGU2MDlwR0VGX0xJTDI4UWhpVEJFLUZLMUFxTlZVUXlFbmxjNTJSUHdkWW50UkZCa0NlQnhCTkhTaFVvMlQxSF9fdWhnWG9hRGpBQmkxajBjM2NEOGxxWW9nMnJqUTFR?oc=5",
+   "source": "Yahoo Sports",
+   "group": "Byron & Hendrick",
+   "topic": "nascar",
+   "summary": "",
+   "image": null,
+   "age": "2d ago",
+   "published": "2026-12-04T19:59:29+00:00"
+  },
+  {
    "title": "USNI News Western Pacific Pulse: Dec. 4, 2026",
    "url": "https://news.usni.org/2026/12/04/usni-news-western-pacific-pulse-dec-4-2026",
    "source": "USNI News",
@@ -434,6 +435,17 @@
    "published": "2026-12-04T17:07:59+00:00"
   },
   {
+   "title": "“Ripping the 24s Off”- NASCAR Insider Reveals the Reality Behind Hendrick Motorsports’ Overhaul",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTnFsZUlpSEVTSmx3NXdwcHdoRlNZQmxHUHMyMWxQMDR5NENEdXdKejFaYWxKd3kwdW14MXhacEJQS3IwUDVFN2FMbE5ObXlmRkhrbnBMbzVaMF9tazhLbmRMemRBLUlHZEtsSWJVQ2ZPeFZQM2JjUnpwRjhTRHpKY05fR3cwZmc2djVPb2l4bw?oc=5",
+   "source": "Yahoo Sports",
+   "group": "Byron & Hendrick",
+   "topic": "nascar",
+   "summary": "",
+   "image": null,
+   "age": "2d ago",
+   "published": "2026-12-04T15:47:33+00:00"
+  },
+  {
    "title": "American ‘Super Frigate’ Concept, German Ship Want in on Next U.S. Navy Warship Program",
    "url": "https://news.usni.org/2026/12/03/american-super-frigate-concept-german-ship-want-in-on-next-u-s-navy-warship-program",
    "source": "USNI News",
@@ -443,17 +455,6 @@
    "image": "https://news.usni.org/wp-content/uploads/2026/12/Untitled-December-03-2026-at-17.21.04.png",
    "age": "3d ago",
    "published": "2026-12-03T22:25:45+00:00"
-  },
-  {
-   "title": "French Navy Establishes First Drone Unit for Mine Countermeasure Missions",
-   "url": "https://news.usni.org/2026/12/03/french-navy-establishes-first-drone-unit-for-mine-countermeasure-missions",
-   "source": "USNI News",
-   "group": "USNI News",
-   "topic": "defense",
-   "summary": "The French Navy is transforming its mine countermeasures flotilla into the service’s first naval drone unit. The mine countermeasures unit, established in 2021, will bec…",
-   "image": "https://news.usni.org/wp-content/uploads/2026/12/ThalesPathmaster.jpg",
-   "age": "3d ago",
-   "published": "2026-12-03T20:05:46+00:00"
   }
  ]
 }
