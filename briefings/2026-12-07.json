@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-07",
+  "dateLabel": "Monday, December 7, 2026",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2026-12-07T22:10:37Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~3 days ago",
+      "empty": false,
+      "kicker": "Weekly market scorecard",
+      "subline": "Friday, December 4, 2026 close — a volatile week that finished almost exactly where it started after Friday's AI-led selloff erased the week's earlier gains.",
+      "indices": [
+        { "name": "S&P 500", "close": "7,297.07", "change": "-0.01%", "heroLabel": "week", "sixMo": "-3.8%" },
+        { "name": "Dow", "close": "50,760.79", "change": "-0.03%", "heroLabel": "week", "sixMo": "-1.6%" },
+        { "name": "Nasdaq", "close": "24,186.78", "change": "+0.24%", "heroLabel": "week", "sixMo": "-9.9%" }
+      ],
+      "body": "Chip and AI-infrastructure stocks swung hard all week after a report that OpenAI's revenue is running well below internal targets revived doubts about near-term AI spending payoffs, with Nvidia alone falling about 7.8% on Friday. Industrials were the week's best-performing sector and a softer November jobs report pulled Treasury yields lower, but neither offset the Friday slide, leaving the S&P 500 and Dow essentially flat and the Nasdaq up less than a quarter point for the week.",
+      "source": "The Associated Press",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "This week's envoy coordination call on Russia-Ukraine talks and the Houthi missile strike near Riyadh were already reported or fall outside the window; no new, dated US-related international story from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The Senate Banking chairman's move to fold three China AI-chip bills into the NDAA was already reported earlier this week, and no new Taiwan Strait or South China Sea development from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "CENTCOM says friendly fire brought down a US F-16 near the Strait of Hormuz",
+      "body": "The single-seat jet went down in the water near Iran on Dec. 4; a US drone boat and Air Force combat-search-and-rescue helicopters recovered the pilot, who Air Force officials say is in stable condition. CENTCOM said Dec. 6 that another American fighter aircraft caused the downing, the latest in a string of friendly-fire incidents during the Iran conflict that has now damaged more than 80 US aircraft.",
+      "source": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/"
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Patria's AI-directed drone-swarm demonstration and the B-21's November weapons-release test were already reported in prior briefs; no new, dated platform test, capability reveal, or program milestone from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "Anthropic and OpenAI confirm their AI models found real flaws in internet encryption",
+      "body": "The two companies said Saturday that researchers separately testing unreleased models found weaknesses in the math underlying some widely used cryptography; both call the flaws no immediate threat to the public but are restricting access to the findings and moving their own systems to post-quantum cryptography by mid-2027. Google responded by setting a March 2027 deadline to stop trusting Chrome certificate-authority keys built on the P-256 elliptic curve.",
+      "source": "Help Net Security",
+      "url": "https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/"
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Sunday's game against Jacksonville and this week's injury report were already reported in Friday's and Saturday's briefs; no new Bears item from an allowed source, and nothing that would reveal Sunday's result, surfaced within the recency window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Hendrick's 2027 HP paint-scheme reveal, already reported in this week's briefs, and the November NASCAR Awards remain the most recent coverage; no new, non-spoiler Byron item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The Administrative Committee's Westminster Standards resource and Fred Greco's election as stated clerk remain the most recent byFaith coverage and were already reported in prior briefs; no new PCA item from a reputable outlet surfaced within the recency window.",
+      "source": null,
+      "url": null
+    }
+  ]
+}
