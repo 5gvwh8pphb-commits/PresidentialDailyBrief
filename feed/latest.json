@@ -1,53 +1,178 @@
 {
- "generated": "2026-12-07T23:54:47+00:00",
+ "generated": "2026-12-08T08:57:26+00:00",
  "count": 40,
  "withImage": 39,
- "bearsDay": false,
+ "bearsDay": true,
  "nascarDay": true,
  "sources": [
   "Ars Technica",
   "Breaking Defense",
+  "CBS Sports NFL",
+  "CHGO Bears",
   "CNBC",
+  "ChicagoBears.com",
   "Defense News",
   "Fox News",
   "TechCrunch",
   "The War Zone",
   "USNI News",
-  "Yahoo Sports"
+  "Windy City Gridiron",
+  "شبكة تواصل الإخبارية"
  ],
  "items": [
   {
-   "title": "Jalen Hurts' blood clots have decreased as Eagles quarterback shows recovery progress, agent reveals",
-   "url": "https://www.foxnews.com/outkick-sports/jalen-hurts-blood-clots-decreased-eagles-quarterback-shows-recovery-progress-agent-reveals",
+   "title": "Trump defends using funds from TikTok settlement to build triumphal arch: 'We're allowed to use that money'",
+   "url": "https://www.foxnews.com/politics/trump-defends-using-funds-tiktok-settlement-build-triumphal-arch-allowed-use-money",
    "source": "Fox News",
    "group": "Fox News",
    "topic": "world",
-   "summary": "Jalen Hurts agent said his blood clots have decreased in latest testing, though no timeline is set for the Philadelphia Eagles quarterback s return.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/931/523/jalen-hurts-eagles-jaguars-london.jpg?ve=1&tl=1",
-   "age": "10m ago",
-   "published": "2026-12-07T23:44:13+00:00"
+   "summary": "President Donald Trump defended using TikTok settlement funds for his 250-foot arch near Arlington National Cemetery as the project faces legal challenges.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/president-trump-arch-1.jpg?ve=1&tl=1",
+   "age": "45m ago",
+   "published": "2026-12-08T08:12:17+00:00"
   },
   {
-   "title": "Country star Riley Green calls out rowdy fan after pausing Las Vegas concert",
-   "url": "https://www.foxnews.com/entertainment/country-star-riley-green-calls-out-rowdy-fan-after-pausing-las-vegas-concert",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Riley Green paused his National Finals Rodeo week show in Las Vegas to question a fan over pushing, putting her on probation before the crowd.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/931/523/riley-green-performs-today-rockefeller.jpg?ve=1&tl=1",
-   "age": "21m ago",
-   "published": "2026-12-07T23:32:54+00:00"
+   "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
+   "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108566131-1796711552171-gettyimages-2308214778-AA_08122026_3076953.jpeg?v=1796711562&amp;w=1920&amp;h=1080",
+   "age": "1h ago",
+   "published": "2026-12-08T07:53:49+00:00"
   },
   {
-   "title": "Netflix adding Ryan Clark and Elle Duncan to NFL broadcast is insulting to fans | BOBBY BURACK",
-   "url": "https://www.foxnews.com/outkick-sports/netflix-adding-ryan-clark-elle-duncan-nfl-broadcast-insulting-fans-bobby-burack",
+   "title": "Treasury yields little changed ahead of Fed’s December meeting",
+   "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "Yields on U.S. Treasurys were little changed on Tuesday.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108565659-1796657199004-gettyimages-2308164792-AFP_D9QY3XZ.jpeg?v=1796657236&amp;w=1920&amp;h=1080",
+   "age": "1h ago",
+   "published": "2026-12-08T07:17:47+00:00"
+  },
+  {
+   "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+   "url": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "More U.S. service members on Navy aircraft carriers have died by suicide since the Iran war began than have been killed by enemy fire in the conflict.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108553830-1794979870818-gettyimages-2298692151-AA_09102026_2985511.jpeg?v=1794979883&amp;w=1920&amp;h=1080",
+   "age": "2h ago",
+   "published": "2026-12-08T06:31:53+00:00"
+  },
+  {
+   "title": "Cruz breaks with GOP colleagues, says lawmakers 'pounding the hell' out of Jensen Huang doing a 'lot of harm'",
+   "url": "https://www.foxnews.com/politics/cruz-breaks-gop-colleagues-says-lawmakers-pounding-hell-jensen-huang-doing-lot-harm",
    "source": "Fox News",
    "group": "Fox News",
    "topic": "world",
-   "summary": "Netflix adds Ryan Clark and Elle Duncan to its Christmas Day NFL coverage, a move critics say will alienate football fans this holiday season.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/08/931/523/ryan-clark-espn.jpg?ve=1&tl=1",
-   "age": "25m ago",
-   "published": "2026-12-07T23:29:43+00:00"
+   "summary": "Sen. Ted Cruz says politicians beating up on Nvidia CEO Jensen Huang are doing a lot of harm and putting America at greater risk in the global AI race.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/jensen-huang-december-3-2026.jpg?ve=1&tl=1",
+   "age": "3h ago",
+   "published": "2026-12-08T05:32:05+00:00"
+  },
+  {
+   "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
+   "url": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "SpiceJet airline said it plans to raise 55 billion rupees ($593 million) to restore its operations and is actively engaged with potential investors.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108566103-1796701703570-gettyimages-1850679432-kachroo-notitle231213_npjs3.jpeg?v=1796701718&amp;w=1920&amp;h=1080",
+   "age": "4h ago",
+   "published": "2026-12-08T04:48:03+00:00"
+  },
+  {
+   "title": "Six lessons learned, NFL Week 13: Brock Purdy is MVP, Broncos find WR1, Bengals have glaring defensive problem",
+   "url": "https://www.cbssports.com/nfl/news/six-lessons-learned-nfl-week-13-brock-purdy-mvp-broncos-find-wr1/",
+   "source": "CBS Sports NFL",
+   "group": "CBS Sports NFL",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/07/31ccfd5d-3984-412b-a97c-9d6f08c73546/brock-purdy-49ers-6.jpg",
+   "age": "4h ago",
+   "published": "2026-12-08T04:46:22+00:00"
+  },
+  {
+   "title": "Chalkboard Promo Code 2026 FOXNEWS1: Get a 50% Deposit Match Up to $500 + Free Square",
+   "url": "https://www.foxnews.com/outkick-betting/chalkboard-bonus-code",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "Claim the Chalkboard promo code for December 2026. Get a 50% Deposit Match Up to $500 + Free Square, see how to sign up, the full terms, and whether the offer is worth i…",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/524/dotcom_1280x720_chalkboard.jpg?ve=1&tl=1",
+   "age": "4h ago",
+   "published": "2026-12-08T04:40:31+00:00"
+  },
+  {
+   "title": "Dallas Cowboys melt down with costly errors in Seattle primetime loss that effectively ends their season",
+   "url": "https://www.foxnews.com/outkick-sports/dallas-cowboys-melt-down-costly-errors-seattle-primetime-loss-effectively-ends-season",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "Jerry Jones watched from his suite as Jerry Sucks signs popped up and Dallas s defense fell apart in a 36-10 Monday Night Football loss to Seattle.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/dallas-cowboys-seattle-seahawks-nfl-4.jpg?ve=1&tl=1",
+   "age": "4h ago",
+   "published": "2026-12-08T04:31:50+00:00"
+  },
+  {
+   "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+   "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+   "source": "Ars Technica",
+   "group": "Ars Technica",
+   "topic": "ai",
+   "summary": "\"I think you'll just be left in a state of wonder at what is out there.\"",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/2000x1244-1152x648-1796695395.jpg",
+   "age": "6h ago",
+   "published": "2026-12-08T02:25:21+00:00"
+  },
+  {
+   "title": "Cowboys vs. Seahawks odds, picks, player props: Expert's NFL Week 13 best bets for Monday Night Football",
+   "url": "https://www.cbssports.com/betting/news/cowboys-vs-seahawks-odds-picks-player-props-experts-nfl-week-13-best-bets-for-monday-night-football/",
+   "source": "CBS Sports NFL",
+   "group": "CBS Sports NFL",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/07/b1f6c53e-ad9e-459a-9b4c-c609d2aba9ce/cowboys2.jpg",
+   "age": "8h ago",
+   "published": "2026-12-08T00:55:26+00:00"
+  },
+  {
+   "title": "Cowboys vs. Seahawks odds: Monday Night Football first touchdown scorer picks, predictions for NFL Week 13",
+   "url": "https://www.cbssports.com/betting/news/cowboys-vs-seahawks-odds-monday-night-football-first-touchdown-scorer-picks-predictions-nfl-week-13/",
+   "source": "CBS Sports NFL",
+   "group": "CBS Sports NFL",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/03/21974549-6f4c-45da-b760-7ea529409258/jsn2.jpg",
+   "age": "8h ago",
+   "published": "2026-12-08T00:35:13+00:00"
+  },
+  {
+   "title": "Navy Promises to Recover More Killed in Pearl Harbor Attack, IDs 2 USS Arizona Sailors",
+   "url": "https://news.usni.org/2026/12/07/navy-promises-to-recover-more-killed-in-pearl-harbor-attack-ids-2-uss-arizona-sailors",
+   "source": "USNI News",
+   "group": "USNI News",
+   "topic": "defense",
+   "summary": "The Navy s top officer revealed the identities of two sailors Monday whose remains were recovered from the battleship USS Arizona (BB-39) as part of an effort to recover…",
+   "image": "https://news.usni.org/wp-content/uploads/2026/12/9860186-scaled.jpg",
+   "age": "8h ago",
+   "published": "2026-12-08T00:30:01+00:00"
+  },
+  {
+   "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Cowboys vs. Seahawks on Monday Night Football",
+   "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-for-cowboys-vs-seahawks-monday-night-football/",
+   "source": "CBS Sports NFL",
+   "group": "CBS Sports NFL",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://sportshub.cbsistatic.com/i/2026/09/29/a90f0e22-5b54-4b88-8257-901a4e7cd93f/kalshi-promo-code-cbssports55.jpg",
+   "age": "8h ago",
+   "published": "2026-12-08T00:27:10+00:00"
   },
   {
    "title": "USS Zumwalt Back to Navy After 3 Year Modernization, Now Underway in the Caribbean",
@@ -57,7 +182,7 @@
    "topic": "defense",
    "summary": "Guided-missile destroyer USS Zumwalt (DDG-1000) has sailed away from HII Ingalls Shipbuilding more than three years after arriving at the Mississippi shipyard for upgrad…",
    "image": "https://news.usni.org/wp-content/uploads/2026/12/featured_Zumwalt_Trials_CPS_4432f715ac-scaled.jpeg",
-   "age": "28m ago",
+   "age": "9h ago",
    "published": "2026-12-07T23:26:10+00:00"
   },
   {
@@ -68,52 +193,8 @@
    "topic": "ai",
    "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
    "image": "https://techcrunch.com/wp-content/uploads/2022/08/GettyImages-1232015093.jpg?resize=1200,800",
-   "age": "33m ago",
+   "age": "9h ago",
    "published": "2026-12-07T23:21:34+00:00"
-  },
-  {
-   "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
-   "url": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "In the wake of \"suspicious activity,\" Principal Financial Group took systems offline. Experts explain how to protect a nest egg from cybersecurity threats.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108565686-1796658660624-gettyimages-1216299238-recessie2.jpeg?v=1796658679&amp;w=1920&amp;h=1080",
-   "age": "47m ago",
-   "published": "2026-12-07T23:07:17+00:00"
-  },
-  {
-   "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
-   "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "Two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, who spoke with them Tuesday about CEO Jensen Huang.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108562447-1796220352983-108562447-1796220292436-gettyimages-2307294696-NVIDIA_CONGRESS.jpg?v=1796242088&amp;w=1920&amp;h=1080",
-   "age": "59m ago",
-   "published": "2026-12-07T22:55:00+00:00"
-  },
-  {
-   "title": "State Department global vendor payment system remains down two weeks after cyber breach",
-   "url": "https://www.foxnews.com/us/state-department-global-vendor-payment-system-remains-two-weeks-cyber-breach",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "An internal State Department vendor payment network remains offline two weeks after a breach resembling a phishing attack rather than a full hijack.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/12/931/523/department-of-state-sign-july-2025.jpg?ve=1&tl=1",
-   "age": "1h ago",
-   "published": "2026-12-07T22:50:56+00:00"
-  },
-  {
-   "title": "Popeyes turns viral gravy-dunking hack into official menu offering",
-   "url": "https://www.foxnews.com/food-drink/popeyes-turns-viral-gravy-dunking-hack-official-menu-offering",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Popeyes turns a viral menu hack into the new Cajun Dip Sandwich, pairing its fried chicken sandwich with Cajun Gravy for dunking starting Dec. 7.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/popeyes-cajun-dip-sandwich.png?ve=1&tl=1",
-   "age": "1h ago",
-   "published": "2026-12-07T22:42:23+00:00"
   },
   {
    "title": "Recovered files expose years of bar exam tampering in Arkansas",
@@ -123,19 +204,19 @@
    "topic": "ai",
    "summary": "Alleged tampering went on for 5 years.",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-97702476-1152x648-1796680783.jpg",
-   "age": "1h ago",
+   "age": "10h ago",
    "published": "2026-12-07T22:30:19+00:00"
   },
   {
-   "title": "Bitcoin is bottoming. Here's how Mike Khouw is playing it",
-   "url": "https://www.cnbc.com/2026/12/07/bitcoin-is-bottoming-heres-how-mike-khouw-is-playing-it.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "Bitcoin is showing signs of bottoming based on previous drawdowns",
-   "image": "https://image.cnbcfm.com/api/v1/image/105496652-1740495612547-105496652-1539107947284gettyimages-917296340-1.jpg?v=1770315543&amp;w=1920&amp;h=1080",
-   "age": "1h ago",
-   "published": "2026-12-07T22:19:46+00:00"
+   "title": "Bears vs. Jaguars Game Balls: Rome Odunze Lights The Secondary On Fire",
+   "url": "https://www.windycitygridiron.com/chicago-bears-news/129218/bears-vs-jaguars-game-balls-rome-odunze-lights-the-secondary-on-fire",
+   "source": "Windy City Gridiron",
+   "group": "Windy City Gridiron",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://platform.windycitygridiron.com/wp-content/uploads/sites/180/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30529203287256253.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "age": "10h ago",
+   "published": "2026-12-07T22:19:23+00:00"
   },
   {
    "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
@@ -145,7 +226,7 @@
    "topic": "ai",
    "summary": "People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up 23.5%.",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2289752682-1024x648.jpg",
-   "age": "1h ago",
+   "age": "10h ago",
    "published": "2026-12-07T22:07:54+00:00"
   },
   {
@@ -156,19 +237,8 @@
    "topic": "ai",
    "summary": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/11/allstate-GettyImages-2291452807-Medium-1.jpeg?w=640",
-   "age": "2h ago",
+   "age": "11h ago",
    "published": "2026-12-07T21:52:18+00:00"
-  },
-  {
-   "title": "California orders wireless carriers to publish accurate signal strength maps",
-   "url": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
-   "source": "Ars Technica",
-   "group": "Ars Technica",
-   "topic": "ai",
-   "summary": "AT T, Verizon, and T-Mobile want to keep their internal coverage data secret.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/cellular-tower-1152x648-1796672423.jpg",
-   "age": "2h ago",
-   "published": "2026-12-07T21:41:12+00:00"
   },
   {
    "title": "X-BAT VTOL “Fighter” Drone Nears First Flight",
@@ -178,7 +248,7 @@
    "topic": "defense",
    "summary": "Shield AI is counting down to begin tethered flight testing of its autonomous VTOL combat jet in Kansas. The post X-BAT VTOL Fighter Drone Nears First Flight appeared fi…",
    "image": "https://www.twz.com/wp-content/uploads/2026/12/X-BAT-PROTOTYPE.jpg?quality=85",
-   "age": "2h ago",
+   "age": "11h ago",
    "published": "2026-12-07T21:29:12+00:00"
   },
   {
@@ -189,7 +259,7 @@
    "topic": "ai",
    "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
    "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800",
-   "age": "2h ago",
+   "age": "11h ago",
    "published": "2026-12-07T21:23:35+00:00"
   },
   {
@@ -200,7 +270,7 @@
    "topic": "defense",
    "summary": "Adm. Sam Paparo pointed to hundreds of new fighters and ballistic missiles China added in just 18 months and said \"the hour does grow nigh.\" The post China s Confidence …",
    "image": "https://www.twz.com/wp-content/uploads/2025/07/Chinese-Invasion.jpg?quality=85",
-   "age": "2h ago",
+   "age": "11h ago",
    "published": "2026-12-07T21:13:17+00:00"
   },
   {
@@ -211,52 +281,19 @@
    "topic": "defense",
    "summary": "Jessica West, senior researcher at Canada s Project Ploughshares, said the current geopolitical divisions are so great that it seems like the antagonists are living in t…",
    "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2023/02/230203_un_geneva_GettyImages-1144038762-scaled-e1675453594661-1024x576.jpg",
-   "age": "3h ago",
+   "age": "12h ago",
    "published": "2026-12-07T20:51:43+00:00"
   },
   {
-   "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-   "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "Raising rates might be the easiest decision the Fed will have to make for a while.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108476036-1793212682499-gettyimages-2301906498-AFP_D4QF6QF.jpeg?v=1793212736&amp;w=1920&amp;h=1080",
-   "age": "3h ago",
-   "published": "2026-12-07T20:42:19+00:00"
-  },
-  {
-   "title": "Suno wants to redefine what counts as AI-generated music with new label",
-   "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-   "source": "TechCrunch",
-   "group": "TechCrunch",
-   "topic": "ai",
-   "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?resize=1200,600",
-   "age": "3h ago",
-   "published": "2026-12-07T20:00:00+00:00"
-  },
-  {
-   "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
-   "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
-   "source": "TechCrunch",
-   "group": "TechCrunch",
-   "topic": "ai",
-   "summary": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
-   "image": "https://techcrunch.com/wp-content/uploads/2024/08/brain-brain.jpg?resize=1200,675",
-   "age": "3h ago",
-   "published": "2026-12-07T19:56:22+00:00"
-  },
-  {
-   "title": "Bitcoin volatility surpasses FTX collapse turmoil",
-   "url": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "Bitcoin volatility surpasses FTX collapse; here's where the biggest traders see it going next",
-   "image": "https://image.cnbcfm.com/api/v1/image/108565508-1796646130228-gettyimages-2307677997-Bitcoin.jpeg?v=1796646190&amp;w=1920&amp;h=1080",
-   "age": "4h ago",
-   "published": "2026-12-07T19:53:26+00:00"
+   "title": "Bears fans, how s your first-place schedule angst doing these days?",
+   "url": "https://www.windycitygridiron.com/chicago-bears-analysis/129134/bears-fans-hows-your-first-place-schedule-angst-doing-these-days-ben-johnson-caleb-williams",
+   "source": "Windy City Gridiron",
+   "group": "Windy City Gridiron",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://platform.windycitygridiron.com/wp-content/uploads/sites/180/2026/12/gettyimages-2308041638.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "age": "13h ago",
+   "published": "2026-12-07T19:45:00+00:00"
   },
   {
    "title": "China’s Surging AI-Fueled ‘Kill Web’ Battle Networks Risk Eroding Key U.S. Military Advantage",
@@ -266,19 +303,8 @@
    "topic": "defense",
    "summary": "Ominous messages are coming from top U.S. officials over the Chinese military's rapid advances in networking that put targets at risk globally. The post China s Surging …",
    "image": "https://www.twz.com/wp-content/uploads/2026/12/df-26-deploy.jpg?quality=85",
-   "age": "4h ago",
+   "age": "13h ago",
    "published": "2026-12-07T19:24:00+00:00"
-  },
-  {
-   "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
-   "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
-   "source": "Ars Technica",
-   "group": "Ars Technica",
-   "topic": "ai",
-   "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Saronic_Corsair-1152x648.jpg",
-   "age": "4h ago",
-   "published": "2026-12-07T19:02:43+00:00"
   },
   {
    "title": "USNI News Fleet and Marine Tracker: Dec. 7, 2026",
@@ -288,7 +314,7 @@
    "topic": "defense",
    "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Dec. 7, 2026, based on Navy …",
    "image": "https://news.usni.org/wp-content/uploads/2026/12/FT_12_07_26.jpg",
-   "age": "5h ago",
+   "age": "14h ago",
    "published": "2026-12-07T18:20:03+00:00"
   },
   {
@@ -299,30 +325,8 @@
    "topic": "defense",
    "summary": "A new cabinet was sworn in days after the Riksdag OKed a larger Swedish role in NATO.",
    "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261207_swedish_soldier_GettyImages-1241185258-e1796666488950.jpg",
-   "age": "5h ago",
+   "age": "14h ago",
    "published": "2026-12-07T18:14:41+00:00"
-  },
-  {
-   "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
-   "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
-   "source": "Ars Technica",
-   "group": "Ars Technica",
-   "topic": "ai",
-   "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ck3-1152x648.jpg",
-   "age": "6h ago",
-   "published": "2026-12-07T17:52:54+00:00"
-  },
-  {
-   "title": "Once An A-10 Defender, Senator Now Says It May Be Time To Retire The Warthog",
-   "url": "https://www.twz.com/air/once-an-a-10-defender-senator-now-says-it-may-be-time-to-retire-the-warthog",
-   "source": "The War Zone",
-   "group": "The War Zone",
-   "topic": "defense",
-   "summary": "Outgoing Iowa Senator Joni Ernst suggests the iconic attack jets could be transferred to foreign partners. The post Once An A-10 Defender, Senator Now Says It May Be Tim…",
-   "image": "https://www.twz.com/wp-content/uploads/2026/12/A-10-PAIR.jpg?quality=85",
-   "age": "6h ago",
-   "published": "2026-12-07T17:36:50+00:00"
   },
   {
    "title": "Beyond humanoids: China’s military robotics ambitions",
@@ -332,7 +336,7 @@
    "topic": "defense",
    "summary": "A review of Chinese military procurement requests reveals where Beijing is placing its robotics bets, and where the Pentagon should take notice.",
    "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2022/05/220524_robots_laptops_GettyImages-920743046-scaled-e1790867759757-1024x577.jpg",
-   "age": "6h ago",
+   "age": "15h ago",
    "published": "2026-12-07T17:29:32+00:00"
   },
   {
@@ -343,30 +347,19 @@
    "topic": "defense",
    "summary": "The British Royal Navy is to fly a Northrop Grumman Collaborative Combat Aircraft (CCA) from the deck of an aircraft carrier next year as it seeks jet-powered drones to …",
    "image": "https://one.sightlinemg.com/wp-content/uploads/2026/10/Talon-Blue-FF_resized.jpg.jpg",
-   "age": "6h ago",
+   "age": "15h ago",
    "published": "2026-12-07T17:19:32+00:00"
   },
   {
-   "title": "Give Fighter Aircraft Automatic Gun Engagement Software To Shoot Down Drones And Cruise Missiles",
-   "url": "https://www.twz.com/air/give-fighter-aircraft-automatic-gun-engagement-software-to-shoot-down-drones-and-cruise-missiles",
-   "source": "The War Zone",
-   "group": "The War Zone",
-   "topic": "defense",
-   "summary": "Allowing pilots to engage enemy drones and cruise missiles with their guns by locking on and pushing a button would be a boon for modern air defense. The post Give Fight…",
-   "image": "https://www.twz.com/wp-content/uploads/2026/12/F16-gun-automation-copy.jpg?quality=85",
-   "age": "6h ago",
-   "published": "2026-12-07T17:01:51+00:00"
-  },
-  {
-   "title": "U.S. Forces Kill 2 in Strike on Alleged Drug Boat in the Caribbean",
-   "url": "https://news.usni.org/2026/12/07/u-s-forces-kill-2-instrike-on-alleged-drug-boat-in-caribbean",
-   "source": "USNI News",
-   "group": "USNI News",
-   "topic": "defense",
-   "summary": "Forces with U.S. Southern Command’s Joint Task Force Western Hemisphere struck an alleged drug boat on Saturday, killing two people aboard. The strike – the first one in…",
-   "image": "https://news.usni.org/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-11.06.47-AM-scaled.png",
-   "age": "7h ago",
-   "published": "2026-12-07T16:16:12+00:00"
+   "title": "10 Bears Takes: 7 in a Row, Another Weather Game, and Rome Odunze has Arrived",
+   "url": "https://www.windycitygridiron.com/chicago-bears-game-information/129188/10-bears-takes-7-in-a-row-another-weather-game-and-rome-odunze-has-arrived-caleb-williams",
+   "source": "Windy City Gridiron",
+   "group": "Windy City Gridiron",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://platform.windycitygridiron.com/wp-content/uploads/sites/180/2026/12/gettyimages-2308021818.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "age": "16h ago",
+   "published": "2026-12-07T16:00:00+00:00"
   },
   {
    "title": "Advancing on all fronts: International weapons systems | Defense News Weekly Full Episode 12.8.26",
@@ -376,7 +369,7 @@
    "topic": "defense",
    "summary": "Along the Arctic borders, high-altitude flight paths, and the space domain, militaries around the globe are making advancements. Plus: Insight into the U.S.’s layered dr…",
    "image": "https://cdn.jwplayer.com/videos/9oYsOC1x-5ZsksG4j.mp4",
-   "age": "8h ago",
+   "age": "17h ago",
    "published": "2026-12-07T15:50:23+00:00"
   },
   {
@@ -387,74 +380,85 @@
    "topic": "defense",
    "summary": "Troops from NATO drill with tanks and other equipment in the snow to prep for Russian aggression, and Israel debuts a new interceptor.",
    "image": "https://cdn.jwplayer.com/videos/Hv81TJru-5ZsksG4j.mp4",
-   "age": "8h ago",
+   "age": "17h ago",
    "published": "2026-12-07T15:49:02+00:00"
   },
   {
-   "title": "Refining layered drone defense: commanders discuss how to ‘stop the swarm’",
-   "url": "https://www.defensenews.com/news/2026/12/07/refining-layered-drone-defense-commanders-discuss-how-to-stop-the-swarm/",
-   "source": "Defense News",
-   "group": "Defense News",
-   "topic": "defense",
-   "summary": "Army commanders from a range of disciplines talk through how to best defend from drone swarms in this highlighted panel from AUSA 2026.",
-   "image": "https://cdn.jwplayer.com/videos/EgEoMYja-5ZsksG4j.mp4",
-   "age": "8h ago",
-   "published": "2026-12-07T15:46:59+00:00"
-  },
-  {
-   "title": "EUCOM deputy commander: Hybrid attacks require ‘unified response’ from NATO allies",
-   "url": "https://breakingdefense.com/2026/12/eucom-commander-hybrid-attacks-require-unified-response-from-nato-allies/",
-   "source": "Breaking Defense",
-   "group": "Breaking Defense",
-   "topic": "defense",
-   "summary": "There is obviously “an ongoing [hybrid warfare] campaign that is oriented very deliberately at disrupting the unity of the NATO alliance, said Lt. Gen. Curtis Taylor, de…",
-   "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261204_DVIDS_gen_taylor_southern_border_9818491-scaled-e1796416145478-1024x577.jpg",
-   "age": "10h ago",
-   "published": "2026-12-07T13:00:00+00:00"
-  },
-  {
-   "title": "What Trump, Hegseth and Vought said at Reagan, plus a check in on VC funding",
-   "url": "https://breakingdefense.com/2026/12/what-trump-hegseth-and-vought-said-at-reagan-plus-a-check-in-on-vc-funding/",
-   "source": "Breaking Defense",
-   "group": "Breaking Defense",
-   "topic": "defense",
-   "summary": "Breaking Defense s Aaron Mehta and Ashley Roque find the common threads between speeches from President Donald Trump, Defense Secretary Pete Hegseth and OMB director Rus…",
-   "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/HegsethRNDF2026-1024x557.png",
+   "title": "Bears 27, Jaguars 9: Caleb Williams, Bears dominate in sloppy conditions behind big day from Jaylon Johnson",
+   "url": "https://allchgo.com/bears/bears-27-jaguars-9-williams-dominate-jaylon-johnson/",
+   "source": "CHGO Bears",
+   "group": "CHGO Bears",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://cdn.allcitynetwork.com/wp-content/uploads/sites/7/2026/12/06150602/2026-12-06T200100Z_1570148378_MT1USATODAY30529315_RTRMADP_3_NFL-JACKSONVILLE-JAGUARS-AT-CHICAGO-BEARS-1-1024x576.jpg",
    "age": "1d ago",
-   "published": "2026-12-06T05:27:50+00:00"
+   "published": "2026-12-06T21:20:15+00:00"
   },
   {
-   "title": "Nearly A Third Of Ships Sailing Through ‘Tehran Tollbooth’ Aren’t Linked to Iran",
-   "url": "https://news.usni.org/2026/12/04/nearly-a-third-of-ships-sailing-through-tehran-tollbooth-arent-linked-to-iran",
-   "source": "USNI News",
-   "group": "USNI News",
-   "topic": "defense",
-   "summary": "Approximately a third of the ships using the Iran-specified route through the Strait of Hormuz are not Iranian-linked vessels, Lloyd’s List Intelligence experts said Thu…",
-   "image": "https://news.usni.org/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-4.51.58-PM.png",
-   "age": "3d ago",
-   "published": "2026-12-04T21:53:41+00:00"
+   "title": "Vote your favorite Bears to the 2027 Pro Bowl",
+   "url": "https://www.chicagobears.com/news/vote-your-favorite-bears-to-2027-pro-bowl",
+   "source": "ChicagoBears.com",
+   "group": "ChicagoBears.com",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/r7pomuzohwke21nfutui.png",
+   "age": "1d ago",
+   "published": "2026-12-06T14:00:00+00:00"
   },
   {
-   "title": "USNI News Western Pacific Pulse: Dec. 4, 2026",
-   "url": "https://news.usni.org/2026/12/04/usni-news-western-pacific-pulse-dec-4-2026",
-   "source": "USNI News",
-   "group": "USNI News",
-   "topic": "defense",
-   "summary": "The following is a summary of major ship movements and exercises in the Western Pacific over the last week. In the South China Sea Aircraft carrier USS George Washington…",
-   "image": "https://news.usni.org/wp-content/uploads/2026/12/10132137-scaled.jpg",
+   "title": "Bears vs. Jaguars Predictions: Weathering the storm? Bears prepare for Week 13 in the elements",
+   "url": "https://allchgo.com/bears/bears-jaguars-predictions-weathering-the-storm-week-13/",
+   "source": "CHGO Bears",
+   "group": "CHGO Bears",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://cdn.allcitynetwork.com/wp-content/uploads/sites/7/2026/12/04222554/2026-12-01T185619Z_74120297_MT1USATODAY30486617_RTRMADP_3_QUARTERBACK-CALEB-WILLIAMS-LED-THE-CHICAGO-BEARS-TO-A-1-1024x576.jpg",
+   "age": "1d ago",
+   "published": "2026-12-06T11:00:00+00:00"
+  },
+  {
+   "title": "DA BRAGGS BLOG: It’s time we give the Region its due",
+   "url": "https://allchgo.com/bears/da-braggs-blog-its-time-we-give-the-region-its-due/",
+   "source": "CHGO Bears",
+   "group": "CHGO Bears",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://cdn.allcitynetwork.com/wp-content/uploads/sites/7/2026/12/04221353/Bears_BraggsBlog-2-1024x576.jpg",
+   "age": "2d ago",
+   "published": "2026-12-05T22:00:00+00:00"
+  },
+  {
+   "title": "Game Preview: Jaguars vs. Bears | 2026 Week 13",
+   "url": "https://www.chicagobears.com/news/game-preview-jaguars-vs-bears-2026-week-13",
+   "source": "ChicagoBears.com",
+   "group": "ChicagoBears.com",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/pesuabrkrgci3cfo2zla.jpg",
+   "age": "2d ago",
+   "published": "2026-12-05T17:56:00+00:00"
+  },
+  {
+   "title": "Injury Update: Colston Loveland out, Darnell Wright questionable for Jaguars game",
+   "url": "https://www.chicagobears.com/news/injury-update-colston-loveland-out-darnell-wright-questionable-for-jaguars-game",
+   "source": "ChicagoBears.com",
+   "group": "ChicagoBears.com",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/kgtcqmtelhh1eefmwako.jpg",
    "age": "3d ago",
-   "published": "2026-12-04T19:31:27+00:00"
+   "published": "2026-12-04T20:44:14+00:00"
   },
   {
    "title": "“Ripping the 24s Off”- NASCAR Insider Reveals the Reality Behind Hendrick Motorsports’ Overhaul",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTnFsZUlpSEVTSmx3NXdwcHdoRlNZQmxHUHMyMWxQMDR5NENEdXdKejFaYWxKd3kwdW14MXhacEJQS3IwUDVFN2FMbE5ObXlmRkhrbnBMbzVaMF9tazhLbmRMemRBLUlHZEtsSWJVQ2ZPeFZQM2JjUnpwRjhTRHpKY05fR3cwZmc2djVPb2l4bw?oc=5",
-   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uZlo0YlVacmQ1QmdhUXVyc1YzeTdFYTdVMGszNl9TanpmYm52a0U3SHV1cUZ3RmlmVHpBeU9KbWtPTm1RX1pqZjIxVE5hM2RqV2dz?oc=5",
+   "source": "شبكة تواصل الإخبارية",
    "group": "Byron & Hendrick",
    "topic": "nascar",
    "summary": "",
    "image": null,
    "age": "3d ago",
-   "published": "2026-12-04T15:47:33+00:00"
+   "published": "2026-12-04T16:00:51+00:00"
   }
  ]
 }
