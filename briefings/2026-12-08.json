@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-08",
+  "dateLabel": "Tuesday, December 8, 2026",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2026-12-08T20:52:42Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~1 day ago",
+      "empty": false,
+      "kicker": "Prior-day market scorecard",
+      "subline": "Monday, December 7, 2026 close — a tech-led selloff deepened on Nvidia governance concerns and Anthropic's call to slow AI development.",
+      "indices": [
+        { "name": "S&P 500", "close": "7,222.54", "change": "-74.53", "changePct": "-1.02%", "sixMo": "-2.5%" },
+        { "name": "Dow", "close": "50,420.61", "change": "-340.18", "changePct": "-0.67%", "sixMo": "-0.72%" },
+        { "name": "Nasdaq", "close": "23,826.04", "change": "-360.74", "changePct": "-1.49%", "sixMo": "-8.1%" }
+      ],
+      "body": "Nvidia fell about 5.8% after disclosing a delayed SEC filing, material weaknesses in financial controls, and a board probe into CEO Jensen Huang over possible conflicts of interest and export-rule violations; newly public Anthropic dropped roughly 8% after CEO Dario Amodei called for slowing advanced AI development over control risks, even as Meta rose nearly 4% on its Muse AI app's European launch.",
+      "source": "The Motley Fool",
+      "url": "https://fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The Gaza stabilization force's initial deployment plan (announced Dec. 3) and Senate Democrats' push to cut off Iran-war funding ahead of Friday's shutdown deadline (first proposed Dec. 1) both predate the 72-hour window; no new, dated US-related international story from a reputable outlet surfaced within it.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "China coast guard fires water cannon at Philippine ship; US backs Manila",
+      "body": "A Chinese coast guard vessel fired a water cannon and made what the Philippines called 'dangerous maneuvers' against the ship BRP Teresa Magbanua over the weekend as it monitored a Chinese research vessel operating inside the Philippines' exclusive economic zone off Ilocos Norte. The US embassy called China's actions 'a clear threat to safety of life at sea' and reaffirmed its mutual-defense commitment to the Philippines, while Beijing accused Washington of taking sides and undermining regional stability.",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/china/south-china-sea-clash-us-backs-philippines-china-fires-water-cannon-pa-rcna613243"
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Tanker attacks surge in Strait of Hormuz as US presses Iran blockade",
+      "body": "UKMTO has logged at least six attacks on commercial vessels in the Strait so far in December, with five ships struck since Friday and three crew members evacuated from one vessel; US forces disabled a tanker trying to run the blockade on Dec. 6, the seventh such strike since July, and CENTCOM separately destroyed a second Iranian sea drone attempting to lay mines in the waterway.",
+      "source": "Stars and Stripes",
+      "url": "https://www.stripes.com/theaters/middle_east/2026-12-07/shutdown-funding-iran-hormuz-attacks-ships-f-16-23689659.html"
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The Air Force's AIM-120 live-fire test from a YFQ-42A Vengeance combat drone (Dec. 1) and ongoing Golden Dome and hypersonic-defense budget planning predate the 72-hour window; no new, dated platform test, capability reveal, or program milestone from a reputable outlet surfaced within it.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "~7h ago",
+      "empty": false,
+      "headline": "Anthropic bars Claude from being used to find new ways to break encryption",
+      "body": "The policy change, effective immediately across Claude Opus 5.5, Fable 5.2 and Mythos 5.2, follows last week's disclosure that unreleased Anthropic and OpenAI models found a theoretical weakness in widely used cryptography math; the company says routine work like retiring outdated cipher suites is still allowed, but acknowledges the safeguard may also catch some legitimate math and cryptography research.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption"
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Sunday's home game against Jacksonville falls under the spoiler rule, and this week's injury updates were already reported in prior briefs; no new, non-result Bears item from an allowed source surfaced within the recency window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Hendrick's 2027 crew-chief shakeup and Byron's season-ending standings were already reported or fall under the spoiler rule; no new, non-spoiler Byron item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The most recent byFaith coverage (the Christian Nationalism study committee's partial report and Fred Greco's election as stated clerk) predates the recency window and was already reported in prior briefs; no new PCA item from a reputable outlet surfaced within it.",
+      "source": null,
+      "url": null
+    }
+  ]
+}
