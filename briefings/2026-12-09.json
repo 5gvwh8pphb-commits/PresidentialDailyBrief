@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-09",
+  "dateLabel": "Wednesday, December 9, 2026",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2026-12-09T23:44:49Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~1 day ago",
+      "empty": false,
+      "kicker": "Prior-day market scorecard",
+      "subline": "Tuesday, December 8, 2026 close — stocks fell for a second straight session as Tesla's collapsed SpaceX merger talks and Nvidia's governance troubles kept pressuring the broader tech trade.",
+      "indices": [
+        { "name": "S&P 500", "close": "7,209.54", "change": "-87.53", "changePct": "-1.20%", "sixMo": "-2.6%" },
+        { "name": "Dow", "close": "50,378.31", "change": "-382.48", "changePct": "-0.75%", "sixMo": "-0.80%" },
+        { "name": "Nasdaq", "close": "23,777.27", "change": "-409.50", "changePct": "-1.69%", "sixMo": "-8.3%" }
+      ],
+      "body": "Tesla extended its slide after talks on a SpaceX merger collapsed over valuation disagreements, and Nvidia's delayed quarterly filing and board-level governance questions kept weighing on sentiment across the tech-heavy indexes.",
+      "source": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/economy/us-stocks-close-lower-on-tesla-spacex-fallout-nvidia-delay/4151203"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Coordination calls among Ukraine, European allies and US envoys over the next round of Russia peace talks (Dec. 4) and Kyiv's hope for a session before year-end predate or sit at the edge of the 72-hour window with no firm confirmation; no new, dated US-related international story from a reputable outlet surfaced within it.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Reporting on Chinese coast guard activity near Scarborough Shoal and Taiwan's defense-budget standoff dates to several weeks ago; no new, dated Taiwan Strait, South China Sea, or US-China security development from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The Strait of Hormuz tanker attacks and US blockade enforcement already reported in recent briefs remain the most current confirmed activity; additional Iranian claims of tanker fires circulating this week are unconfirmed by US or independent sources, so no new, dated military development surfaced within the window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "B-21 and F-47 production updates and Golden Dome's 2028 initial-capability target were already reported in prior weeks; no new, dated platform test, capability reveal, or program milestone from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "~10h ago",
+      "empty": false,
+      "headline": "Anthropic's new ban on AI-assisted cryptography research also covers its vetted security partners",
+      "body": "Anthropic confirmed its usage-policy change barring Claude from developing new ways to break widely used cryptography extends even to members of its Cyber Verification Program, the vetted security researchers normally given liberal access for legitimate work; the company estimates the restriction affects under 0.006% of Claude Opus 5.5 sessions.",
+      "source": "UPI",
+      "url": "https://www.upi.com/Top_News/US/2026/12/09/anthropic-prohibits-claude-breaking-cryptography-security/9151796831834/"
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "~5h ago",
+      "empty": false,
+      "headline": "Bears waive cornerback Tyrique Stevenson; Coby Bryant 'getting close' to a return",
+      "body": "Coach Ben Johnson said waiving the 2023 second-round pick, who lost his starting job to rookie Malik Muhammad and hadn't played defensive snaps the last two games, was 'in the best interest of everybody'; Chicago signed CB Isaac Yiadom to the 53-man roster in the corresponding move. Johnson also said safety Coby Bryant, out all season with a knee injury, is nearing a return.",
+      "source": "Chicago Tribune",
+      "url": "https://sports.yahoo.com/nfl/articles/chicago-bears-coach-ben-johnson-184300813.html"
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Hendrick Motorsports' 2027 crew-chief shakeup, promoting Adam Wall to lead Byron's No. 24 team, and the November NASCAR Awards remain the most recent coverage; no new, non-spoiler Byron item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "byFaith's most recent coverage, a Dec. 5 pastor profile tied to the Ministerial Relief Fund and a Dec. 1 piece on the fund's history, both fall outside the 72-hour window; no new PCA item from a reputable outlet surfaced within it.",
+      "source": null,
+      "url": null
+    }
+  ]
+}
