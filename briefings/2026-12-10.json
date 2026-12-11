@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-10",
+  "dateLabel": "Thursday, December 10, 2026",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2026-12-11T02:03:14Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~1 day ago",
+      "empty": false,
+      "kicker": "Prior-day market scorecard",
+      "subline": "Wednesday, December 9, 2026 close — a volatile, Fed-driven session that whipsawed before finishing nearly flat.",
+      "indices": [
+        { "name": "S&P 500", "close": "7,258.07", "change": "+0.99", "changePct": "+0.01%", "sixMo": "-1.7%" },
+        { "name": "Dow", "close": "50,735.17", "change": "-3.63", "changePct": "-0.01%", "sixMo": "-0.27%" },
+        { "name": "Nasdaq", "close": "24,063.38", "change": "+37.28", "changePct": "+0.16%", "sixMo": "-6.3%" }
+      ],
+      "body": "Stocks swung sharply after the Federal Reserve raised rates a quarter point and signaled at least two more hikes in 2027, with the S&P 500 down as much as 1.4% intraday before recovering into the close; semiconductors rallied as Micron jumped 11% after a CHIPS Act buyback restriction expired, while Microsoft fell nearly 4% and software shares broadly declined.",
+      "source": "Vista Partners",
+      "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "Unexplained US government plane makes second unannounced Moscow trip in three days",
+      "body": "Flight-tracking data showed a US Justice Department Boeing 757 landing at Moscow's Vnukovo airport on Dec. 6 and again on Dec. 8, each stop lasting about an hour, with neither Washington nor the Kremlin offering any public explanation. The visits follow a similar unannounced trip in August during which CIA Director John Ratcliffe met Russian intelligence officials in Moscow.",
+      "source": "Kyiv Independent",
+      "url": "https://kyivindependent.com/us-government-plane-lands-in-moscow-with-no-visit-publicly-announced-flight-tracking-data-shows/"
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "~11h ago",
+      "empty": false,
+      "headline": "China showcases mass-producible attack drones, AI-enabled systems at Zhuhai air show",
+      "body": "At Airshow China 2026, state-owned contractor AVIC said it could produce up to 100,000 low-cost CS-series attack drones a year alongside new AI-powered military systems and upgraded anti-submarine aircraft; analysts said the capabilities, while unproven at mass-production scale, could complicate US planning for a Taiwan Strait or South China Sea conflict by enabling Iran-style saturation drone strikes.",
+      "source": "Reuters",
+      "url": "https://www.cp24.com/news/world/2026/12/10/china-flexes-military-muscle-at-zhuhai-air-show-as-us-rivalry-intensifies/"
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "LNG tankers struck again in Strait of Hormuz as attacks keep escalating",
+      "body": "UKMTO reported an LNG carrier hit by an unidentified projectile and set ablaze about 9 nautical miles northeast of Khasab, Oman on Dec. 7, with all crew reported safe; maritime security reporting said a second LNG carrier and a VLCC were struck in the strait the following day, extending a surge in tanker attacks amid the ongoing US-Iran standoff over the waterway.",
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/world/mena/middle-east-war-maritime-security-concerns-rise-as-lng-tanker-hit-in-hormuz-1.500769118"
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "China's drone and AI-systems reveal at the Zhuhai air show (covered under China watch) was the most notable platform news this week; no new, dated US platform test, capability reveal, or program milestone from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "CIA reportedly shares secret intelligence on China's AI progress with Anthropic, OpenAI and other US labs",
+      "body": "The Washington Post reported that a new CIA unit has been briefing leading American AI companies, including Anthropic, OpenAI, Google, Meta and xAI, on classified assessments of where China's AI research is succeeding or struggling, a break from longstanding policy against sharing intelligence for competitive advantage; China's foreign ministry called the reported program a threat to fair competition.",
+      "source": "The Washington Post",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/"
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Sunday's seventh straight win falls under the spoiler rule, and this week's coverage has centered on that result; no new, non-result roster, injury, or front-office item from an allowed source surfaced within the recency window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Hendrick's 2027 crew-chief shakeup, moving Rudy Fugle to the No. 48 and promoting Adam Wall to lead Byron's No. 24 team, was already reported in prior briefs; no new, non-spoiler Byron item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "byFaith's most recent coverage remains General Assembly and summer 2026 items already reported or outside the window; no new PCA item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    }
+  ]
+}
