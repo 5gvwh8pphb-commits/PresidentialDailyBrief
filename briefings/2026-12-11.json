@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-11",
+  "dateLabel": "Friday, December 11, 2026",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2026-12-12T02:03:27Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~1 day ago",
+      "empty": false,
+      "kicker": "Prior-day market scorecard",
+      "subline": "Thursday, December 10, 2026 close — a broad, chip-led selloff pushed the S&P 500 about 9.9% below its October record and sent the VIX above 26.",
+      "indices": [
+        { "name": "S&P 500", "close": "7,046.57", "change": "-211.50", "changePct": "-2.91%", "sixMo": "-3.0%" },
+        { "name": "Dow", "close": "49,148.59", "change": "-1,586.58", "changePct": "-3.13%", "sixMo": "-1.5%" },
+        { "name": "Nasdaq", "close": "23,334.34", "change": "-729.04", "changePct": "-3.03%", "sixMo": "-7.3%" }
+      ],
+      "body": "Selling was concentrated in chipmakers and megacap tech: Applied Materials, Lam Research, Intel and AMD each fell more than 6%, and Nvidia, Apple, Microsoft, Alphabet and Amazon alone accounted for well over half the S&P 500's point loss.",
+      "source": "Portfolio Terminal",
+      "url": "https://portfolio-terminal.com/markets/stock-market-close/december-10-2026"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Gadi Eisenkot sworn in as Israel's prime minister, ending Netanyahu's tenure",
+      "body": "Israel's Knesset confirmed former military chief Gadi Eisenkot's new coalition government in a 58-50 confidence vote Thursday, ending Benjamin Netanyahu's run as the country's longest-serving prime minister. Eisenkot's minority government, which depends on Arab-party support to govern, has pledged to continue backing West Bank settlements while vowing to dismantle Hamas's military wing within 18 months.",
+      "source": "Democracy Now",
+      "url": "https://www.democracynow.org/2026/12/11/headlines"
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Researchers detail Chinese disinformation campaign targeting Taiwan, Japan, Philippines",
+      "body": "Analysts from Taiwan's INDSR, Japan Nexus Intelligence and the Philippines' We Protect Our Seas told a Tokyo briefing that roughly a third of China-linked social media posts across the three countries show signs of coordinated inauthentic activity aimed at eroding trust in elected leaders and discouraging joint action among First Island Chain states. They expect the campaigns to intensify ahead of the PLA's 2027 centenary and Taiwan's 2028 presidential election.",
+      "source": "Taipei Times",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/10/2003869196"
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "CENTCOM says Hormuz blockade has cost Iran $35 billion in lost oil revenue",
+      "body": "At a two-day Freedom of Navigation and Energy Forum in London that wrapped Thursday, CENTCOM commander Adm. Brad Cooper told shipping executives that US-protected sea lanes have carried about 4,500 vessels and 2 billion barrels of crude since summer, while the naval blockade on Iran has cost Tehran an estimated $35 billion in oil revenue. The US currently has 20 warships and hundreds of aircraft enforcing the blockade and escorting tankers through the strait.",
+      "source": "The National",
+      "url": "https://www.thenationalnews.com/news/uk/2026/12/10/us-officials-brief-shipping-industry-on-security-in-strait-of-hormuz/"
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "No new, dated US platform test, capability reveal, or program milestone from a reputable outlet surfaced within the 72-hour window; the most notable recent item, Adm. Paparo's account of a Chinese orbital missile-interceptor test, was reported Dec. 6 and falls outside it.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Claude Duet exits research preview, reaches Pro, Max, Ultra and Team plans",
+      "body": "Anthropic's Claude Duet, a proactive agent that checks connected tools like email and calendar and takes on tasks on its own, is now available to Pro, Max, Ultra and Team subscribers, no longer limited to the US waitlist it launched with in October. Sensitive actions like sending messages or making payments still require explicit approval.",
+      "source": "Anthropic",
+      "url": "https://claude.com/changelog"
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Kyler Gordon trending toward a return to Bears' secondary this week",
+      "body": "Cornerback Kyler Gordon was a full practice participant Thursday and is trending toward playing Sunday against Miami after missing most of the past six weeks with a shoulder injury, with defensive coordinator Dennis Allen discussing how to reintegrate him into the secondary rotation.",
+      "source": "Bears Wire",
+      "url": "https://sports.yahoo.com/nfl/articles/ben-johnson-shares-encouraging-bears-152925112.html"
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Hendrick Motorsports' 2027 crew-chief shakeup and season-recap coverage remain the most recent reporting; no new, non-spoiler Byron item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "~today",
+      "empty": false,
+      "headline": "byFaith essay urges PCA leaders to weigh pastoral cost of AI adoption",
+      "body": "In a Dec. 11 byFaith piece, pastor Daniel Nealon argues that while AI tools can save church staff real time, congregations shouldn't adopt them uncritically since Christ distributes spiritual gifts to people, not software. He urges elders and leaders to weigh warmth, dignity and pastoral care alongside efficiency and cost before bringing AI into ministry.",
+      "source": "byFaith",
+      "url": "https://byfaithonline.com/spiritual-gifts-the-local-church-and-ai/"
+    }
+  ]
+}
