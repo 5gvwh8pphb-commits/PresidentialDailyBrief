@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-12",
+  "dateLabel": "Saturday, December 12, 2026",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2026-12-13T02:30:00Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~1 day ago",
+      "empty": false,
+      "kicker": "Prior-day market scorecard",
+      "subline": "Friday, December 11, 2026 close — a partial, tech-led rebound from Thursday's rout, though the week still ended lower.",
+      "indices": [
+        { "name": "S&P 500", "close": "7,066.17", "change": "+19.60", "changePct": "+0.28%", "sixMo": "-4.4%" },
+        { "name": "Dow", "close": "48,993.88", "change": "-154.71", "changePct": "-0.31%", "sixMo": "-3.6%" },
+        { "name": "Nasdaq", "close": "23,587.96", "change": "+253.62", "changePct": "+1.09%", "sixMo": "-8.6%" }
+      ],
+      "body": "Chipmakers and megacap tech clawed back some of Thursday's selloff as oil tumbled roughly 6% on easing Mideast tension, but the Dow still slipped and the major indexes closed out the week down nearly 3%.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Trump says Putin agreed to a holiday ceasefire in Ukraine and a prisoner swap",
+      "body": "Trump said a Thursday phone call with Putin produced a temporary ceasefire covering the New Year's and Orthodox Christmas holidays, plus finalized details of a previously stalled Russia-Ukraine prisoner exchange; the exact Christmas dates remained a sticking point, and Zelensky was not invited to the G20 summit in Miami.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/11/trump-putin-ukraine-ceasefire-holidays"
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "China threatens retaliation over US chip and AI export curbs in defense bill",
+      "body": "Beijing's Commerce Ministry said Thursday it will take 'resolute countermeasures' if Washington proceeds with provisions in the fiscal 2027 defense authorization act, including the Chip Security Act and AI Overwatch Act, that would tighten export controls on chips and AI technology bound for China and subject some licensing decisions to congressional review.",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/china-economy/article/3377635/china-threatens-countermeasures-if-us-passes-sweeping-new-tech-controls"
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Pending defense bill would cut Hegseth's travel budget over Iran school strike, boat strike video",
+      "body": "Both the House and Senate versions of the fiscal 2027 defense policy bill, reported Thursday, would cut Defense Secretary Pete Hegseth's travel funding 25% if he withholds findings from the investigation into the February Tomahawk strike on a girls' school in Minab, Iran that killed at least 165 people, and 75% if he withholds unedited video of lethal Caribbean and eastern Pacific boat strikes carried out under the anti-trafficking campaign.",
+      "source": "Military Times",
+      "url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/11/congress-moves-to-restrict-hegseths-travel-spending-without-investigation-of-iran-school-bombing-boat-strikes/"
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "~3 days ago",
+      "empty": false,
+      "headline": "Air Force targets 2027 for first on-orbit test of a Golden Dome space-based interceptor",
+      "body": "Air Force Secretary Troy Meink told the Spacepower 2026 conference the Space Force is now aiming for an on-orbit test of a space-based missile interceptor next year, pulling forward an earlier 2028 target, though he said the schedule depends on Congress funding the Golden Dome missile-defense program and declined to detail what the test would involve.",
+      "source": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/meink-ussf-space-based-interceptors-test-2027/"
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Anthropic raises its catastrophic AI risk estimate after unreleased model shows stronger covert capabilities",
+      "body": "Anthropic's latest risk report moved its estimate of misalignment risk from 'very low' to 'low' and of risk from automated AI research and development from 'low' to 'uncertain,' citing substantially improved capabilities in an unreleased internal model it calls Model 7; the company delayed training of its next frontier model by at least six weeks and shifted more than 100 staff to alignment and security work.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment"
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "Bears' Josh Blackwell expected out multiple weeks with ankle injury; Kyler Gordon plans to play Sunday",
+      "body": "Cornerback Josh Blackwell did not practice Wednesday or Thursday with an ankle injury the Bears expect to sideline him several weeks, while fellow corner Kyler Gordon was a full practice participant and said he plans to play Sunday against Miami after missing three games with a shoulder injury; tight end Colston Loveland (knee) remains out.",
+      "source": "Chicago Sun-Times",
+      "url": "https://chicago.suntimes.com/bears/2026/12/10/bears-practice-report-rb-dandre-swift-limited-again"
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "~3 days ago",
+      "empty": false,
+      "headline": "Hendrick adds part-time No. 25 car for 2027 with Byron among four drivers sharing the seat",
+      "body": "Hendrick Motorsports announced a part-time second entry in NASCAR's O'Reilly Series for 2027, with William Byron, Chase Elliott, Kyle Larson and Connor Zilisch slated to share driving duties in the No. 25 Chevrolet under crew chief Greg Ives; the team has not yet said which races the car will enter or how the schedule will be split.",
+      "source": "Heavy",
+      "url": "https://heavy.com/sports/nascar/hendrick-motorsports-2027-oreilly-team/"
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "~today",
+      "empty": false,
+      "headline": "PCA Foundation president warns donor-advised funds can cede control of a giver's intent",
+      "body": "In a Dec. 12 byFaith piece, PCA Foundation president and ruling elder Tim Townsend cautions that once a gift goes into a donor-advised fund, the assets legally belong to the sponsoring institution rather than the donor, and some major sponsors have been flagged for weak protections of donor intent; he urges givers to vet a DAF sponsor's values, fees and grant-making process before committing funds.",
+      "source": "byFaith",
+      "url": "https://byfaithonline.com/when-giving-becomes-an-industry-recovering-the-purpose-of-christian-generosity/"
+    }
+  ]
+}
