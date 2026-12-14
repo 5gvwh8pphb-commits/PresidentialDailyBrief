@@ -2,13 +2,14 @@ name: District watch
 
 on:
   schedule:
-    # 08:00 UTC Monday = 3:00 AM Central Daylight Time Monday.
+    # 08:05 UTC Monday = 3:05 AM Central Daylight Time Monday (off the top of the hour,
+    # where GitHub's queue is worst).
     # Moved off Sunday so it no longer shares the weekly briefs' usage window;
     # it still overlaps the daily brief (3:40). The watch itself is mostly plain
     # HTTP: Claude is only called for a page whose admin passage changed since
     # last week, a few short calls on a normal Monday.
-    # Note: drifts an hour earlier when CST resumes in November (2:00 AM).
-    - cron: '0 8 * * 1'
+    # Note: drifts an hour earlier when CST resumes in November (2:05 AM).
+    - cron: '5 8 * * 1'
   workflow_dispatch:
 
 permissions:
