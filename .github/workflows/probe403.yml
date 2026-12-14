@@ -1,0 +1,16 @@
+name: Probe 403 (temporary)
+on:
+  push:
+    branches: [claude/eloquent-bardeen-xzsvve]
+    paths: ['.github/workflows/probe403.yml', 'tools/probe403.py']
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q curl_cffi playwright && python -m playwright install --with-deps chromium >/dev/null
+      - run: python tools/probe403.py
