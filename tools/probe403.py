@@ -1,7 +1,7 @@
 """Temporary: check watch.fetch() now gets through on a GitHub runner."""
 import sys; sys.path.insert(0, "tools")
 import watch
-for d in watch.json.load(open("watch/districts.json")):
+for d in watch.json.load(open("watch/districts.json"))["districts"]:
     if not isinstance(d, dict) or d.get("name") not in ("Hanover", "Michigan City", "LaPorte"):
         continue
     for pg in d["pages"]:
