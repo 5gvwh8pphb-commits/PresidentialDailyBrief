@@ -1,130 +1,166 @@
 {
- "generated": "2026-12-13T15:11:52+00:00",
+ "generated": "2026-12-14T05:47:00+00:00",
  "count": 40,
- "withImage": 40,
+ "withImage": 37,
  "bearsDay": false,
- "nascarDay": false,
+ "nascarDay": true,
  "sources": [
   "Ars Technica",
   "Breaking Defense",
   "CNBC",
   "Defense News",
   "Fox News",
+  "Hendrick Motorsports",
   "NWI Times",
+  "Sports Illustrated",
   "TechCrunch",
   "The War Zone",
-  "USNI News"
+  "USNI News",
+  "Yahoo Sports"
  ],
  "items": [
   {
-   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "title": "Josh Allen leads Bills past Packers in fourth-quarter thriller after erasing a 17-point hole at Lambeau",
+   "url": "https://www.foxnews.com/outkick-sports/josh-allen-leads-bills-past-packers-fourth-quarter-thriller-erasing-17-point-hole-lambeau",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "Josh Allen s late touchdown capped a 17-point comeback as the Bills kept control of the AFC s top seed despite two missed Tyler Bass extra points.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/josh-allen-buffalo-bills-lambeau-field.jpg?ve=1&tl=1",
+   "age": "40m ago",
+   "published": "2026-12-14T05:06:26+00:00"
+  },
+  {
+   "title": "Robert Pattinson says fiancée Suki Waterhouse told him 'be a man' before landing James Bond role",
+   "url": "https://www.foxnews.com/entertainment/robert-pattinson-fiancee-suki-waterhouse-told-him-be-man-landing-james-bond-role",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "Robert Pattinson admitted a boiler mishap at his London home sparked a masculinity crisis, as the next James Bond turned to ChatGPT for help.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/robert-pattinson-suki-waterhouse.jpg?ve=1&tl=1",
+   "age": "1h ago",
+   "published": "2026-12-14T04:41:16+00:00"
+  },
+  {
+   "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+   "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108569854-1797210219577-gettyimages-2305542874-wh_briefing_250_112026.jpeg?v=1797210358&amp;w=1920&amp;h=1080",
+   "age": "1h ago",
+   "published": "2026-12-14T04:25:20+00:00"
+  },
+  {
+   "title": "Microsoft president warns lack of public trust could hold back AI innovation",
+   "url": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "Microsoft's Brad Smith urged Congress to move faster on AI safeguards, warning that safety risks could undermine public trust and hold back innovation.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108566401-1796739905804-gettyimages-2308307356-AFP_D9UV93D.jpeg?v=1796739989&amp;w=1920&amp;h=1080",
+   "age": "2h ago",
+   "published": "2026-12-14T03:39:23+00:00"
+  },
+  {
+   "title": "Georgia mayor escorted from meeting after refusing to give up gavel as council adopts ouster charges",
+   "url": "https://www.foxnews.com/politics/georgia-mayor-escorted-meeting-refusing-give-gavel-council-adopts-ouster-charges",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "Jonesboro Mayor Donya Sartor was escorted out of a City Council meeting after refusing to yield the gavel as members moved to adopt formal removal charges.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/georgia-mayor-escorted-meeting.png?ve=1&tl=1",
+   "age": "2h ago",
+   "published": "2026-12-14T03:28:15+00:00"
+  },
+  {
+   "title": "Rams' Kyren Williams explains will always preach wearing Q-Collar to teammates: 'You have to protect yourself'",
+   "url": "https://www.foxnews.com/outkick-sports/rams-kyren-williams-explains-will-always-preach-wearing-q-collar-teammates-protect-yourself",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "Kyren Williams explained how the Q-Collar protects the brain from repetitive head impacts, and why he pushes Rams teammates to wear the FDA-cleared neck band.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Kyren-Williams-Q-Collar-1-scaled.jpg?ve=1&tl=1",
+   "age": "2h ago",
+   "published": "2026-12-14T03:23:21+00:00"
+  },
+  {
+   "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+   "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "India's largest airline IndiGo has canceled hundreds of flights amid a global Microsoft service outage that disrupted its flight operations.",
+   "image": "https://image.cnbcfm.com/api/v1/image/100802479-107788047.jpg?v=1532564676&amp;w=1920&amp;h=1080",
+   "age": "2h ago",
+   "published": "2026-12-14T03:17:35+00:00"
+  },
+  {
+   "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+   "url": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "Sun PhuQuoc Airways ordered up to 20 Boeing 777-9 jets ahead of the expected signing of a U.S.-Vietnam trade agreement.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108569864-1797212673885-gettyimages-2246634448-AFP_84BF2T4.jpeg?v=1797212687&amp;w=1920&amp;h=1080",
+   "age": "2h ago",
+   "published": "2026-12-14T03:13:05+00:00"
+  },
+  {
+   "title": "Trump meets Saudi defense chief in Florida amid Iran blockade, Houthi strikes",
+   "url": "https://www.foxnews.com/politics/trump-meets-saudi-defense-chief-florida-amid-iran-blockade-houthi-strikes",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "President Donald Trump says he hopes Saudi Arabia will soon join the Abraham Accords, warned the Houthis over their attacks and called Iran a failing nation.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/trump-saudi-meeting-florida.png?ve=1&tl=1",
+   "age": "2h ago",
+   "published": "2026-12-14T03:09:24+00:00"
+  },
+  {
+   "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
    "source": "TechCrunch",
    "group": "TechCrunch",
    "topic": "ai",
-   "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-   "image": "https://techcrunch.com/wp-content/uploads/2018/11/GettyImages-168343647.jpeg?resize=1200,900",
-   "age": "11m ago",
-   "published": "2026-12-13T15:00:00+00:00"
+   "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
+   "age": "7h ago",
+   "published": "2026-12-13T21:51:05+00:00"
   },
   {
-   "title": "Chiefs vs Bengals picks and props: Cincinnati moneyline and three props for Sunday",
-   "url": "https://www.foxnews.com/outkick-betting/chiefs-vs-bengals-picks-props-bengals-moneyline-three-props-sunday",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Chiefs vs. Bengals Week 14 picks and props: Bengals moneyline, Ja Marr Chase receiving yards and touchdown, and Joe Burrow passing yards on Sunday.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/joe-burrow-patrick-mahomes-afc-championship-game-fox-news_.jpg?ve=1&tl=1",
-   "age": "12m ago",
-   "published": "2026-12-13T14:59:06+00:00"
+   "title": "The best apps to make new friends right now",
+   "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+   "source": "TechCrunch",
+   "group": "TechCrunch",
+   "topic": "ai",
+   "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
+   "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-596631439.jpg?resize=1200,800",
+   "age": "9h ago",
+   "published": "2026-12-13T20:00:00+00:00"
   },
   {
-   "title": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash for 49ers vs Rams, Seahawks vs Giants",
-   "url": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-claim-1000-fancash-49ers-vs-rams-seahawks-vs-giants",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Fanatics Sportsbook promo code FOXNEWS unlocks up to $1,000 in FanCash, a 100% bet match up to $100 a day for 10 days, for 49ers vs Rams and Seahawks vs Giants.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/524/brock-purdy-49ers-giants-east-rutherford.jpg?ve=1&tl=1",
-   "age": "18m ago",
-   "published": "2026-12-13T14:53:07+00:00"
+   "title": "Claude users’ biggest request is AI safety",
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "source": "TechCrunch",
+   "group": "TechCrunch",
+   "topic": "ai",
+   "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+   "age": "10h ago",
+   "published": "2026-12-13T19:33:17+00:00"
   },
   {
-   "title": "Livvy Dunne had Paul Skenes making TikToks before 'Baywatch' premiere, Tiffani Thiessen's cup of cheer & meat",
-   "url": "https://www.foxnews.com/outkick-sports/livvy-dunne-paul-skenes-tiktoks-baywatch-premiere-tiffani-thiessen-cup-cheer-meat",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Paul Skenes and Livvy Dunne hit the red carpet for the Baywatch premiere in Los Angeles, and she later dragged him into one of her viral TikToks.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/07/931/523/Paul_Skenes_and_Livvy_Dunne_2.jpg?ve=1&tl=1",
-   "age": "23m ago",
-   "published": "2026-12-13T14:47:57+00:00"
-  },
-  {
-   "title": "Betr Promo Code FOXNEWS: Get $200 and 4x Free Picks for Bengals vs Chiefs, 49ers vs Rams, Seahawks vs Giants",
-   "url": "https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-get-200-4x-free-picks-bengals-vs-chiefs-49ers-vs-rams-seahawks-vs-giants",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Betr promo code FOXNEWS unlocks the Betr $200 promo, with $200 in bonuses and four free picks for Bengals vs Chiefs, 49ers vs Rams and Seahawks vs Giants.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/10/931/524/jamarr-chase-bengals-steelers.jpg?ve=1&tl=1",
-   "age": "24m ago",
-   "published": "2026-12-13T14:47:18+00:00"
-  },
-  {
-   "title": "Ex-Wake Forest wide receiver rips Jake Dickert for bolting to Michigan before CFP game: 'No guts'",
-   "url": "https://www.foxnews.com/outkick-sports/ex-wake-forest-wide-receiver-rips-jake-dickert-bolting-michigan-before-cfp-game-no-guts",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Los Angeles Rams receiver Alex Bachman ripped former Wake Forest coach Jake Dickert on X for leaving for Michigan and urged John Currie to bench him.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/alex-bachman-wake-forest-birmingham-bowl.jpg?ve=1&tl=1",
-   "age": "37m ago",
-   "published": "2026-12-13T14:34:08+00:00"
-  },
-  {
-   "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
-   "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108438225-17925170852026-10-20t163544z_1490129806_rc2p1oalm2ym_rtrmadp_0_syria-saudi-aramco.jpeg?v=1792517248&amp;w=1920&amp;h=1080",
-   "age": "1h ago",
-   "published": "2026-12-13T13:40:54+00:00"
-  },
-  {
-   "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
-   "url": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "Heavy days of stock selling and high market volatility have led some investing experts to take a closer look at mass hedge fund moves as a swing factor.",
-   "image": "https://image.cnbcfm.com/api/v1/image/102943099-GettyImages-485090984.jpg?v=1440443032&amp;w=1920&amp;h=1080",
-   "age": "1h ago",
-   "published": "2026-12-13T13:37:55+00:00"
-  },
-  {
-   "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
-   "url": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "Democrats have homed in on Trump and his family's financial dealings, including the president's unprecedented volume of stock trades.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108545248-1794226594022-108545248-1794152106604-gettyimages-2302269863-AFP_D4YU993.jpg?v=1797021073&amp;w=1920&amp;h=1080",
-   "age": "2h ago",
-   "published": "2026-12-13T13:00:01+00:00"
-  },
-  {
-   "title": "AI is changing how shoppers find gifts this holiday season",
-   "url": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "As more consumers shop using artificial intelligence, it's changing the way they're interacting with retailers and their products.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108280998-1774024492275-gettyimages-2218043453-rpmga1a2xrobotd25_rbcpmg041_pt035.jpeg?v=1774024540&amp;w=1920&amp;h=1080",
-   "age": "2h ago",
-   "published": "2026-12-13T13:00:01+00:00"
+   "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+   "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+   "source": "TechCrunch",
+   "group": "TechCrunch",
+   "topic": "ai",
+   "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Varun-Vira-Headshot2026.jpg?resize=1200,903",
+   "age": "11h ago",
+   "published": "2026-12-13T18:46:34+00:00"
   },
   {
    "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
@@ -134,7 +170,7 @@
    "topic": "ai",
    "summary": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308813126-1152x648.jpg",
-   "age": "3h ago",
+   "age": "17h ago",
    "published": "2026-12-13T12:05:14+00:00"
   },
   {
@@ -145,7 +181,7 @@
    "topic": "local",
    "summary": "Superbugs are expected to be the leading cause of death in the world by 2050. Right now, many doctors and health care providers in Indiana and across our country don’t h…",
    "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/1/f5/1f52635e-b815-52af-af6f-aad1be9102ba/68522256c1346.image.jpg",
-   "age": "3h ago",
+   "age": "17h ago",
    "published": "2026-12-13T12:00:00+00:00"
   },
   {
@@ -156,63 +192,8 @@
    "topic": "local",
    "summary": "GEORGE GRENCHIK: Our up-the-road neighbors, the Milwaukee Brewers are World Series champions for the first time ever.",
    "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/3/dd/3dd382ba-e9e2-11ed-9d74-9f64edd54298/6452ab4df14f0.image.jpg?resize=300%2C400",
-   "age": "3h ago",
+   "age": "18h ago",
    "published": "2026-12-13T11:45:00+00:00"
-  },
-  {
-   "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
-   "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
-   "source": "TechCrunch",
-   "group": "TechCrunch",
-   "topic": "ai",
-   "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
-   "image": "https://techcrunch.com/wp-content/uploads/2020/09/palantir-glitch1.jpg?resize=1200,674",
-   "age": "17h ago",
-   "published": "2026-12-12T22:10:44+00:00"
-  },
-  {
-   "title": "Google may have paused its work with data labeling startup Mercor",
-   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-   "source": "TechCrunch",
-   "group": "TechCrunch",
-   "topic": "ai",
-   "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800",
-   "age": "18h ago",
-   "published": "2026-12-12T20:50:56+00:00"
-  },
-  {
-   "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
-   "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108554923-1795068346389-gettyimages-2305268004-AFP_D7XJ9WY.jpeg?v=1796782377&amp;w=1920&amp;h=1080",
-   "age": "18h ago",
-   "published": "2026-12-12T20:28:14+00:00"
-  },
-  {
-   "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-   "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
-   "source": "TechCrunch",
-   "group": "TechCrunch",
-   "topic": "ai",
-   "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
-   "image": "https://techcrunch.com/wp-content/uploads/2019/09/GettyImages-1048258424.jpg?resize=1200,801",
-   "age": "19h ago",
-   "published": "2026-12-12T20:00:00+00:00"
-  },
-  {
-   "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
-   "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
-   "source": "TechCrunch",
-   "group": "TechCrunch",
-   "topic": "ai",
-   "summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/rivian-d2-headlight.jpg?resize=1200,799",
-   "age": "21h ago",
-   "published": "2026-12-12T18:06:17+00:00"
   },
   {
    "title": "Adler Planetarium bringing LEGO space adventure to Chicago in 2027",
@@ -255,7 +236,7 @@
    "topic": "defense",
    "summary": "The vote capped off a dramatic week on Capitol Hill, where a government shutdown seemed unavoidable until Thursday, when Senate Majority Leader John Thune announced that…",
    "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/8097957-scaled-e1797019882804-1024x577.jpg",
-   "age": "1d ago",
+   "age": "2d ago",
    "published": "2026-12-12T02:01:21+00:00"
   },
   {
@@ -266,7 +247,7 @@
    "topic": "defense",
    "summary": "USS George Washington (CVN-73) returned to Yokosuka, Japan, following a nearly seven-month patrol that saw the forward-deployed carrier spend three months in the Middle …",
    "image": "https://news.usni.org/wp-content/uploads/2026/12/10131952-scaled.jpg",
-   "age": "1d ago",
+   "age": "2d ago",
    "published": "2026-12-12T00:01:06+00:00"
   },
   {
@@ -277,19 +258,8 @@
    "topic": "ai",
    "summary": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs.",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2018/09/GettyImages-148302547-1152x648.jpg",
-   "age": "1d ago",
+   "age": "2d ago",
    "published": "2026-12-11T22:44:19+00:00"
-  },
-  {
-   "title": "Discord is ditching Electron for a new Rust-based client",
-   "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
-   "source": "Ars Technica",
-   "group": "Ars Technica",
-   "topic": "ai",
-   "summary": "Discord Phoenix promises faster load times and a smaller memory footprint.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Discord_Welcome_to_Phoenix.png",
-   "age": "1d ago",
-   "published": "2026-12-11T22:24:07+00:00"
   },
   {
    "title": "U.S. Forces Kill 2 in Strike on Suspected Narco Boat in Eastern Pacific",
@@ -299,7 +269,7 @@
    "topic": "defense",
    "summary": "Two people aboard a suspected narco boat were killed in a U.S. strike on Thursday, U.S. Southern Command announced. “Under the direction of #SOUTHCOM, Joint Task Force W…",
    "image": "https://news.usni.org/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-3.37.37-PM.png",
-   "age": "1d ago",
+   "age": "2d ago",
    "published": "2026-12-11T22:12:57+00:00"
   },
   {
@@ -310,7 +280,7 @@
    "topic": "defense",
    "summary": "Having mixed feelings about bunker busters... The post Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week appeared first on TWZ.",
    "image": "https://www.twz.com/wp-content/uploads/2026/12/9575566.jpg?quality=85",
-   "age": "1d ago",
+   "age": "2d ago",
    "published": "2026-12-11T22:05:00+00:00"
   },
   {
@@ -321,7 +291,7 @@
    "topic": "defense",
    "summary": "The consequences of growing adversary drone capabilities are proving worse than previously understood, write two think tank directors.",
    "image": "https://one.sightlinemg.com/wp-content/uploads/2026/08/GettyImages-2147784933.jpg.jpg",
-   "age": "1d ago",
+   "age": "2d ago",
    "published": "2026-12-11T21:01:42+00:00"
   },
   {
@@ -332,7 +302,7 @@
    "topic": "defense",
    "summary": "The Saudis' conflict with the Houthis is hurting Ukraine's ability to obtain critical ammunition. The post Saudi Arabia Is Sweeping Everything Off The Artillery Shell Ma…",
    "image": "https://www.twz.com/wp-content/uploads/2026/12/Ukraine-Artillery-Issues.jpg?quality=85",
-   "age": "1d ago",
+   "age": "2d ago",
    "published": "2026-12-11T20:56:53+00:00"
   },
   {
@@ -343,7 +313,7 @@
    "topic": "defense",
    "summary": "The contract marks the first production award for the Army’s Autonomy Transport Vehicle System, which aims to reduce soldiers’ exposure to threats and ease the manpower …",
    "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/9966429-scaled-e1797011595659-1024x577.jpg",
-   "age": "1d ago",
+   "age": "2d ago",
    "published": "2026-12-11T19:58:00+00:00"
   },
   {
@@ -354,7 +324,7 @@
    "topic": "defense",
    "summary": "The super-hardened shelter design displayed at the Zhuhai Airshow reflects global trends and a worrisome gap with the United States. The post China Showcases Hardened Ai…",
    "image": "https://www.twz.com/wp-content/uploads/2026/12/HZTTo8taAAAOjHt.png?quality=85",
-   "age": "1d ago",
+   "age": "2d ago",
    "published": "2026-12-11T19:27:25+00:00"
   },
   {
@@ -365,7 +335,7 @@
    "topic": "defense",
    "summary": "Lawmakers are poised to finalize the amount of pay increases for service members as the Department of War suffers a setback on an official name change — those and other …",
    "image": "https://cdn.jwplayer.com/videos/1GiT39uu-5ZsksG4j.mp4",
-   "age": "1d ago",
+   "age": "2d ago",
    "published": "2026-12-11T19:16:12+00:00"
   },
   {
@@ -376,7 +346,7 @@
    "topic": "defense",
    "summary": "Join us 12/17 for a live webinar examining how the military and intelligence community are connecting space-based sensing and intelligence collection to operational requ…",
    "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/Breaking-Defense-Webinar-Panelists-RTX-Featured-image-2026-revised-12.11.26-1024x576.png",
-   "age": "1d ago",
+   "age": "2d ago",
    "published": "2026-12-11T19:11:00+00:00"
   },
   {
@@ -387,7 +357,7 @@
    "topic": "defense",
    "summary": "While there aren t hard plans to replace the current TLS Manpack solution, the Army is testing the waters to see what else might exist in industry.",
    "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2024/12/Army-TLS-Manpack-8771417-e1777477078340-1024x574.jpg",
-   "age": "1d ago",
+   "age": "2d ago",
    "published": "2026-12-11T19:00:00+00:00"
   },
   {
@@ -398,8 +368,19 @@
    "topic": "defense",
    "summary": "The following is a summary of major ship movements and exercises in the Western Pacific over the last week. In the Pacific Ocean Aircraft carrier USS George Washington (…",
    "image": "https://news.usni.org/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-1.09.25-PM.png",
-   "age": "1d ago",
+   "age": "2d ago",
    "published": "2026-12-11T18:54:58+00:00"
+  },
+  {
+   "title": "NASCAR All Access With William Byron",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15ZGZPMy1ROU9ROVIwUGJlMEJPLU5GMVNzNVVwUjExRTRPcWZ5eG1tbkxKOGRJQS1oV2JlaTN1dHotRnl5cWUwR09ycFREWEJUY1d3SjF3Qk5DZUNMVk4wcl8xODhURjhzUy0tQzdOQkxnSFJDdVNZ?oc=5",
+   "source": "Sports Illustrated",
+   "group": "Byron & Hendrick",
+   "topic": "nascar",
+   "summary": "",
+   "image": null,
+   "age": "2d ago",
+   "published": "2026-12-11T17:41:19+00:00"
   },
   {
    "title": "Italy weighs sovereignty fallout of Iceye’s bid for Avio; Leonardo to up its stake",
@@ -409,7 +390,7 @@
    "topic": "defense",
    "summary": "Italy’s state-controlled defense giant Leonardo has announced plans to increase its stake in Italian missile fuel and space firm Avio following moves by a Finnish firm t…",
    "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-10T212701Z_1_LYNXMPEMB92FX_RTROPTP_4_FRANCE-AIRSHOW.jpg",
-   "age": "1d ago",
+   "age": "2d ago",
    "published": "2026-12-11T17:16:30+00:00"
   },
   {
@@ -420,7 +401,7 @@
    "topic": "defense",
    "summary": "The creation of the new fleet comes as the Navy waits on delayed Columbia class submarines and E-130J Phoenix II aircraft. The post Ohio Subs, E-6B Jets Move To New Navy…",
    "image": "https://www.twz.com/wp-content/uploads/2024/06/navy-ssbn-doomsday-plane-show-of-force-norway.jpg?quality=85",
-   "age": "1d ago",
+   "age": "2d ago",
    "published": "2026-12-11T16:53:55+00:00"
   },
   {
@@ -431,7 +412,7 @@
    "topic": "defense",
    "summary": "Beijing’s defense industrial base is showcasing its latest developments in ship-killing cruise, hypersonic and ballistic missiles this week at China’s largest air show. …",
    "image": "https://news.usni.org/wp-content/uploads/2026/12/HYg72zgbkAAKZ1I.jpeg",
-   "age": "1d ago",
+   "age": "2d ago",
    "published": "2026-12-11T16:45:35+00:00"
   },
   {
@@ -442,8 +423,19 @@
    "topic": "defense",
    "summary": "Germany’s parliamentary budget committee cleared several military procurement and development proposals this week, led by a purchase of additional Patriot air defense in…",
    "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2280243566.jpg",
-   "age": "1d ago",
+   "age": "2d ago",
    "published": "2026-12-11T16:07:28+00:00"
+  },
+  {
+   "title": "NASCAR: Hendrick Motorsports Driver’s New Crew Chief Revealed",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTkx2WkgxN01nVmhxUHlqdHdtWFNWeXdnc1ZmazFIdTFCWE9PZkFlc0pZeEE3NTVzRkhSc2UwTU9YZ2FwOHFMNThJQXJmcS1FamlxRVJoWmMtUFowSHU3NmRjb2tlalc1QmxOMy1XbkIwSmJVVEg0UUswUXFsdTd4YUhOeDdTREYtY2g1ZVpfR3dORl80NXl3SWMybw?oc=5",
+   "source": "Yahoo Sports",
+   "group": "Byron & Hendrick",
+   "topic": "nascar",
+   "summary": "",
+   "image": null,
+   "age": "3d ago",
+   "published": "2026-12-11T00:47:00+00:00"
   },
   {
    "title": "Need a haircut, facial or pedicure? There's a student-run salon hiding in Porter County",
@@ -455,6 +447,17 @@
    "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/d/4e/d4e8b41d-bbc1-4255-bdde-aa75958c6598/6b186e792159d.image.jpg?resize=300%2C225",
    "age": "3d ago",
    "published": "2026-12-10T14:30:00+00:00"
+  },
+  {
+   "title": "NASCAR paint scheme unveil: William Byron gets new No. 24 Phorm Energy Chevy for 2027!",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOGNQbnAzOHdVaVQ0aGx1R0RkNEhOakhTdEkybGdqMVdvcDE4Y1VuaUZjX3FERjdheG1Mc0lIVHl5Rll0ZEZzd3dpTF9fakFzWV9JdklXY3JPMjN2bUN5elBTTWdsZUNFcU5kOWhzU2FvTjdTRmdaOS1jdEpPSUFfTk5OS3RZTnIzZTdHdXFZZHBfUjR3eWxzdFlxTGh0T0gzSkxIVTFWbkFWV2NHRzNLNndVeUVZdThrYk1wQXZsRENrX3BDdks4NzJmNHBjcmZpbDNQcVNwd0RKaW9YNjlKVA?oc=5",
+   "source": "Hendrick Motorsports",
+   "group": "Byron & Hendrick",
+   "topic": "nascar",
+   "summary": "",
+   "image": null,
+   "age": "3d ago",
+   "published": "2026-12-10T14:00:04+00:00"
   }
  ]
 }
