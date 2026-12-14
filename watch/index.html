@@ -198,7 +198,7 @@
 <div id="roster"></div>
 
 <footer class="foot">
-  Central-office business, finance and HR roles only &middot; read from each district's own website every Sunday.
+  Central-office business, finance and HR roles only &middot; read from each district's own website every Monday.
   <div class="archive">
     <label for="pick">Past weeks</label>
     <select id="pick"></select>
@@ -357,7 +357,7 @@
         load(idx.latest);
       })
       .catch(function () {
-        state('NOT YET RUN', 'The first district watch has not been published yet. It runs early Sunday morning.');
+        state('NOT YET RUN', 'The first district watch has not been published yet. It runs early Monday morning.');
         meta.innerHTML = '<span>&mdash;</span>';
       });
   }

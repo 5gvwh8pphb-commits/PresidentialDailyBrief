@@ -10,7 +10,7 @@ Two briefs live here:
 | Daily news brief | `/` | by 6 AM CT (cron 08:40 UTC) | `.github/workflows/briefing.yml` |
 | My district news | `/district/` | Sundays ~6 PM CT (cron 22:50 UTC) | `.github/workflows/district.yml` |
 | Prospect districts | `/prospects/` | Sundays ~7 PM CT (cron 23:50 UTC) | `.github/workflows/prospects.yml` |
-| District watch | `/watch/` | Sundays by 4 AM CT (cron 08:10 UTC) | `.github/workflows/watch.yml` |
+| District watch | `/watch/` | Mondays ~3 AM CT (cron 08:00 UTC) | `.github/workflows/watch.yml` |
 | Skynet console (hub) | `/skynet/` | — | — |
 
 **Scheduling reality:** GitHub's scheduled runs are best-effort and queue behind

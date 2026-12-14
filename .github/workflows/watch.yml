@@ -2,13 +2,13 @@ name: District watch
 
 on:
   schedule:
-    # 08:10 UTC Sunday = 3:10 AM Central Daylight Time Sunday.
-    # Same overnight usage window as the two weekly briefs (2:20 / 2:50) and the
-    # daily brief (3:40). The watch itself is mostly plain HTTP: Claude is only
-    # called for a page whose admin passage changed since last week, a few short
-    # calls on a normal Sunday.
-    # Note: drifts an hour earlier when CST resumes in November (2:10 AM).
-    - cron: '10 8 * * 0'
+    # 08:00 UTC Monday = 3:00 AM Central Daylight Time Monday.
+    # Moved off Sunday so it no longer shares the weekly briefs' usage window;
+    # it still overlaps the daily brief (3:40). The watch itself is mostly plain
+    # HTTP: Claude is only called for a page whose admin passage changed since
+    # last week, a few short calls on a normal Monday.
+    # Note: drifts an hour earlier when CST resumes in November (2:00 AM).
+    - cron: '0 8 * * 1'
   workflow_dispatch:
 
 permissions:
