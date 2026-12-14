@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-13",
+  "dateLabel": "Sunday, December 13, 2026",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2026-12-14T00:09:38Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~2 days ago",
+      "empty": false,
+      "kicker": "Prior-day market scorecard",
+      "subline": "Friday, December 11, 2026 close — a partial, tech-led rebound from Thursday's rout, though the week still ended lower.",
+      "indices": [
+        { "name": "S&P 500", "close": "7,066.17", "change": "+19.60", "changePct": "+0.28%", "sixMo": "-4.4%" },
+        { "name": "Dow", "close": "48,993.88", "change": "-154.71", "changePct": "-0.31%", "sixMo": "-3.6%" },
+        { "name": "Nasdaq", "close": "23,587.96", "change": "+253.62", "changePct": "+1.09%", "sixMo": "-8.6%" }
+      ],
+      "body": "Chipmakers and megacap tech clawed back some of Thursday's selloff as oil tumbled roughly 6% on easing Mideast tension, but the Dow still slipped and the major indexes closed out the week down nearly 3%. Markets were closed Saturday and Sunday.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "~today",
+      "empty": false,
+      "headline": "World leaders begin arriving in Miami as G20 summit security operation ramps up",
+      "body": "Heads of state and delegations are reaching South Florida ahead of Monday's G20 summit at Trump National Doral, the first time the gathering has been held in Florida, as the Secret Service mounts a National Special Security Event with roughly 100 armored vehicles and 1,000 Miami-Dade deputies on duty; Russia's Vladimir Putin is skipping the summit for the fifth time in a row and Ukraine has not received an invitation.",
+      "source": "WJLA",
+      "url": "https://wjla.com/news/nation-world/secret-service-brings-100-armored-vehicles-for-g20-summit-as-south-florida-braces-for-closures-mar-a-lago-trump-palm-beach-traffic-roads-1000-miami-dade-deputies-dedicated-to-summit-security-preparations-world-leaders"
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "Xi heads to Miami for G20, fourth Trump meeting expected amid trade-truce uncertainty",
+      "body": "China's Foreign Ministry confirmed Xi Jinping will travel to the G20 summit at Trump National Doral from Sunday through Wednesday and is expected to meet Trump on the sidelines for their fourth face-to-face session this year; Beijing declined to confirm Trump's claim that the two sides' trade truce, set to expire January 10, will be extended, a backdrop to the fight in Congress over new chip and AI export controls aimed at China.",
+      "source": "NBC Miami",
+      "url": "https://www.nbcmiami.com/g20-miami/china-confirms-xis-g20-trip-declines-to-say-if-trade-truce-with-u-s-will-be-extended/3899451/"
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Carrier George Washington returns to Japan after seven-month deployment spanning Mideast and Pacific",
+      "body": "The USS George Washington arrived back at its home port in Yokosuka, Japan on Saturday, closing out a deployment that included operations in the Middle East during the Iran standoff before it shifted to the Indo-Pacific; the Theodore Roosevelt and George H.W. Bush carrier strike groups remain deployed in the Arabian Sea.",
+      "source": "U.S. Navy",
+      "url": "https://www.c7f.navy.mil/Media/News/Display/Article/4357000/george-washington-returns-to-yokosuka/"
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "Northrop Grumman completes developmental flight test of new Stand-in Attack Weapon",
+      "body": "Northrop Grumman said its Stand-in Attack Weapon, a new air-launched missile designed to strike enemy air defenses from an F-16, completed a developmental flight test validating guidance, navigation and mission-execution functions as the program moves toward production for the Air Force.",
+      "source": "The Aviationist",
+      "url": "https://theaviationist.com/2026/12/11/siaw-developmental-flight-test/"
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "OpenAI launches GPT-6.3 Astra, claims edge over Claude on coding benchmark",
+      "body": "OpenAI released GPT-6.3 Astra with native audio and video processing and a new persistent mode that lets it work on a single task for up to 24 hours; OpenAI says the model beats Anthropic's Claude Opus 5.5 and Fable 5.2 on the Terminal-Bench 4.1 coding benchmark, though independent tracker Artificial Analysis ranked it a close second overall behind Claude Fable 5.2.",
+      "source": "VentureBeat",
+      "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "Bears weigh moving Joe Thuney to left tackle as Loveland ruled out, Blackwell goes on IR",
+      "body": "Coach Ben Johnson said the Bears are considering eventually shifting left guard Joe Thuney to left tackle, a spot he played in last season's playoffs, while evaluating Ozzy Trapilo there against starter Theo Benedet; tight end Colston Loveland (knee) is out and cornerback Josh Blackwell (ankle) was placed on injured reserve, while running back D'Andre Swift is questionable but expected to play.",
+      "source": "Chicago Sun-Times",
+      "url": "https://chicago.suntimes.com/bears/2026/12/11/bears-practice-report-offensive-line-changes-under-consideration-including-joe-thuney-moving-to-left-tackle"
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The most recent Byron and Hendrick Motorsports items are season-in-review retrospectives and the already-reported 2027 crew-chief shuffle and shared No. 25 car plans; no new, non-spoiler item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The latest byFaith pieces are the AI-and-ministry and donor-advised-fund essays already covered in the prior two briefs; no new PCA-relevant story from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    }
+  ]
+}
