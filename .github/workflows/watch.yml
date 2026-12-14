@@ -37,7 +37,7 @@ jobs:
       - name: Install Claude Code and the PDF reader
         run: |
           npm install -g @anthropic-ai/claude-code
-          pip install pypdf
+          pip install pypdf curl_cffi
 
       - name: Read every admin building and compare with last week
         id: run

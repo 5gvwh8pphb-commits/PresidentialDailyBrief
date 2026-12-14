@@ -30,6 +30,7 @@ import ssl
 import subprocess
 import sys
 import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -77,6 +78,11 @@ def fetch(url):
                 req = urllib.request.Request(url, headers={"User-Agent": UA})
                 with urllib.request.urlopen(req, timeout=TIMEOUT, context=ctx) as r:
                     return r.read().decode("utf-8", "replace"), ("" if verify else "certificate not verified")
+            except urllib.error.HTTPError as e:
+                if e.code in (403, 503) and e.headers.get("cf-mitigated") == "challenge":
+                    return fetch_as_browser(url)
+                last = e
+                break
             except Exception as e:  # noqa: BLE001 - any failure is reported, not raised
                 last = e
                 if verify and "CERTIFICATE_VERIFY_FAILED" in str(e):
@@ -84,6 +90,21 @@ def fetch(url):
                 break
         time.sleep(3)
     raise RuntimeError(short_error(last))
+
+
+def fetch_as_browser(url):
+    """Cloudflare's browser check (Hanover, Michigan City since Dec 2026) turns away
+    plain Python by its TLS handshake, whatever the User-Agent says. curl_cffi makes
+    the same request with Chrome's handshake. If that is refused too, say so plainly
+    so the report shows what broke rather than a bare 403."""
+    try:
+        from curl_cffi import requests as cr
+    except ImportError:
+        raise RuntimeError("Cloudflare challenge (curl_cffi not installed)") from None
+    r = cr.get(url, impersonate="chrome", timeout=TIMEOUT)
+    if r.status_code != 200 or r.headers.get("cf-mitigated") == "challenge":
+        raise RuntimeError(f"Cloudflare challenge (HTTP {r.status_code} even as Chrome)")
+    return r.text, "fetched as Chrome (Cloudflare)"
 
 
 def short_error(e):

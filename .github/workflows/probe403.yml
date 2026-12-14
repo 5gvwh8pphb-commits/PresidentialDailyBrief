@@ -12,5 +12,5 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
-      - run: pip install -q curl_cffi playwright && python -m playwright install --with-deps chromium >/dev/null
+      - run: pip install -q curl_cffi pypdf
       - run: python tools/probe403.py
