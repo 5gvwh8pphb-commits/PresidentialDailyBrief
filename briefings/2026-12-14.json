@@ -3,7 +3,7 @@
   "dateLabel": "Monday, December 14, 2026",
   "slot": "by 6 AM CT",
   "window": "past 24h",
-  "generated": "2026-12-14T18:24:51Z",
+  "generated": "2026-12-15T05:40:07Z",
   "beats": [
     {
       "n": 1,
@@ -12,15 +12,15 @@
       "age": "~3 days ago",
       "empty": false,
       "kicker": "Weekly market scorecard",
-      "subline": "Friday, December 11, 2026 close — a second straight losing week, as a midweek rout outweighed Friday's rebound.",
+      "subline": "Friday, December 11, 2026 close — a second straight losing week, as a midweek selloff overshadowed Friday's rebound.",
       "indices": [
-        { "name": "S&P 500", "close": "7,066.17", "change": "-3.16%", "heroLabel": "week", "sixMo": "-4.4%" },
-        { "name": "Dow", "close": "48,993.88", "change": "-3.48%", "heroLabel": "week", "sixMo": "-3.6%" },
-        { "name": "Nasdaq", "close": "23,587.96", "change": "-2.48%", "heroLabel": "week", "sixMo": "-8.6%" }
+        { "name": "S&P 500", "close": "7,066.17", "change": "-3.16%", "heroLabel": "week", "sixMo": "-4.9%" },
+        { "name": "Dow", "close": "48,993.88", "change": "-3.48%", "heroLabel": "week", "sixMo": "-4.3%" },
+        { "name": "Nasdaq", "close": "23,587.96", "change": "-2.48%", "heroLabel": "week", "sixMo": "-8.9%" }
       ],
-      "body": "A Wednesday selloff, among the sharpest single sessions in years, overshadowed a Friday rebound led by chipmakers, as crude oil tumbled roughly 7% on easing Mideast tensions; energy and utility shares led the week's declines, and all three indexes finished lower for a second straight week.",
-      "source": "Tapeboard",
-      "url": "https://tapeboard.com/blog/weekly-recap-2026-12-11"
+      "body": "Technology was the weakest sector for a second straight week and Communication Services the only sector gainer, while small-cap Russell 2000 fell hardest, down roughly 4.6%; oil declined and the dollar notched a seventh straight weekly gain.",
+      "source": "LPL Research",
+      "url": "https://www.lpl.com/research/blog/weekly-market-performance-december-11-2026.html"
     },
     {
       "n": 2,
@@ -28,54 +28,54 @@
       "group": "security",
       "age": "~today",
       "empty": false,
-      "headline": "G20 summit opens in Miami today without Putin or Zelensky",
-      "body": "Leaders from the world's largest economies gather Monday and Tuesday at Trump National Doral for the G20, with an agenda focused on deregulation, AI and energy; Russia's Putin is skipping for a fifth straight time and Ukraine was not invited, while the White House says it expects no major announcements from the two-day summit.",
-      "source": "Fox19",
-      "url": "https://www.fox19.com/2026/12/11/see-who-is-attending-g20-summit-trump-is-hosting-miami/"
+      "headline": "G20 summit opens in Miami as Trump signs trade deals, Putin joins only by video",
+      "body": "Trump welcomed leaders to his Doral resort for the first day of the G20, signing a trade deal with Vietnam that includes Boeing purchases and near-total tariff removal plus an interim trade agreement with India; Putin took part only by video and denied invading Ukraine, while German Chancellor Friedrich Merz and French President Emmanuel Macron pressed Russia's Sergey Lavrov and Putin directly to end the war.",
+      "source": "The Associated Press",
+      "url": "https://www.news4jax.com/news/politics/2026/12/14/the-latest-trump-will-host-g20-leaders-at-his-resorts-with-some-notable-names-left-off-guest-list/"
     },
     {
       "n": 3,
       "beat": "China watch",
       "group": "security",
-      "age": "~2 days ago",
+      "age": "~today",
       "empty": false,
-      "headline": "Trump to host Xi for private dinner Tuesday as trade-truce talks loom",
-      "body": "Trump plans a small bilateral dinner with Xi Jinping Tuesday evening at the close of the G20 summit in Miami, their fourth meeting this year, with the main topic expected to be extending the US-China trade truce past its January 10 expiration; the White House says it isn't expecting formal announcements, and the meeting comes as Congress weighs new AI-chip export curbs aimed at China in the defense bill.",
-      "source": "Bloomberg Government",
-      "url": "https://news.bgov.com/international-trade/trump-and-xi-to-dine-after-g20-as-us-officials-downplay-tension"
+      "headline": "Xi arrives in Miami for G20, criticizes 'protectionism' ahead of Tuesday dinner with Trump",
+      "body": "Xi Jinping attended the G20's opening day in person, criticizing economic protectionism, and arrived at Trump's Mar-a-Lago dinner Monday evening; a separate private Trump-Xi dinner is set for Tuesday, with the main topic expected to be extending the US-China trade truce past its January 10 expiration amid the ongoing congressional fight over chip and AI export curbs aimed at China.",
+      "source": "The Associated Press",
+      "url": "https://www.news4jax.com/news/politics/2026/12/14/the-latest-trump-will-host-g20-leaders-at-his-resorts-with-some-notable-names-left-off-guest-list/"
     },
     {
       "n": 4,
       "beat": "Military news",
       "group": "security",
-      "age": "~3 days ago",
-      "empty": false,
-      "headline": "US forces kill two in strike on suspected drug boat in Eastern Pacific",
-      "body": "US Southern Command said a strike on a vessel it identified as actively involved in narco-trafficking on a known route killed two people, the latest in a campaign that has killed more than 250 people in the Caribbean and Eastern Pacific since September 2025; relatives of some victims dispute the targets were trafficking drugs and are challenging the strikes in federal court.",
-      "source": "USNI News",
-      "url": "https://news.usni.org/2026/12/11/u-s-forces-kill-2-in-strike-on-suspected-narco-boat-in-eastern-pacific"
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The most recent items — the Dec. 11 Eastern Pacific boat strike and the carrier George Washington's return to Japan — were already covered in the past two briefs and now fall outside the 72-hour window; no new story from a reputable outlet surfaced within that window.",
+      "source": null,
+      "url": null
     },
     {
       "n": 5,
       "beat": "Military technology",
       "group": "security",
-      "age": "n/a",
-      "empty": true,
-      "headline": "No fresh news on this beat right now",
-      "body": "The most recent items — Northrop's Stand-in Attack Weapon flight test and the Space Force's planned 2027 Golden Dome interceptor test — were already covered in the past two briefs, and no new military-technology story from a reputable outlet surfaced within the 72-hour window.",
-      "source": null,
-      "url": null
+      "age": "~today",
+      "empty": false,
+      "headline": "Golden Dome misses out on funding exception in stopgap spending bill",
+      "body": "The federal stopgap budget bill Congress passed Dec. 11 left out the $5 billion exception the White House had sought for Golden Dome, the missile-defense program, keeping most Pentagon accounts at prior-year levels through March; the program's lead, Gen. Mike Guetlein, has said it will stall without new 2027 funding, and analysts say the costliest piece, space-based interceptors, is the least likely element to survive.",
+      "source": "The Gazette",
+      "url": "https://gazette.com/2026/12/14/golden-dome-funding-fails-to-make-stop-gap-budget-bill/"
     },
     {
       "n": 6,
       "beat": "AI news",
       "group": "ai",
-      "age": "~2 days ago",
+      "age": "~today",
       "empty": false,
-      "headline": "OpenAI's enterprise sales ran 42% behind internal Q4 goal in November, WSJ reports",
-      "body": "The Wall Street Journal reported OpenAI's annualized revenue stalled near $50 billion in October and November, with its business product about 42% behind its internal fourth-quarter target and ad revenue nearly 20% short; the premium GPT-6.2 Astra model had a weak start, and OpenRouter spending data cited in the report suggests OpenAI is losing usage share to Google's Gemini 4.",
-      "source": "The Wall Street Journal",
-      "url": "https://stockanalysis.com/news/openai-misses-business-revenue-goal-42-percent/"
+      "headline": "Anthropic says infrastructure, not agent skill, is the main holdup in enterprise AI rollouts",
+      "body": "A new Anthropic field report based on 15 forward-deployed engineers found 14 of 15 enterprise AI agent projects lacked critical infrastructure at kickoff, with data-access setup taking up to five months and production MCP-server setup up to two months in individual cases; a review of nearly a million API tool calls found about half tied to software engineering, which Anthropic attributes to those teams already having code, runtime and testing access that makes agents easier to deploy.",
+      "source": "TokenPost",
+      "url": "https://www.tokenpost.com/news/technology/74597"
     },
     {
       "n": 7,
