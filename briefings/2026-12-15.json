@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-15",
+  "dateLabel": "Tuesday, December 15, 2026",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2026-12-16T04:02:07Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~1 day ago",
+      "empty": false,
+      "kicker": "Prior-day market scorecard",
+      "subline": "Monday, December 14, 2026 close — an early rally reversed as AI-spending worries hit chipmakers and bank stocks ahead of Oracle's earnings.",
+      "indices": [
+        { "name": "S&P 500", "close": "6,984.58", "change": "-81.59", "changePct": "-1.15%", "sixMo": "-6.0%" },
+        { "name": "Dow", "close": "48,499.55", "change": "-494.33", "changePct": "-1.01%", "sixMo": "-5.3%" },
+        { "name": "Nasdaq", "close": "23,308.75", "change": "-279.21", "changePct": "-1.18%", "sixMo": "-10%" }
+      ],
+      "body": "Stocks gave up early gains as renewed worries about AI-related capital spending pulled down chipmakers and bank shares; Oracle reported a 38% jump in quarterly revenue after the closing bell.",
+      "source": "The Associated Press",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "~today",
+      "empty": false,
+      "headline": "G20 summit closes in Miami with a 'Doral Declaration' and Trump's $625 billion investment claim",
+      "body": "Trump closed the two-day G20 summit at his Doral resort saying leaders adopted a joint declaration on deregulation, energy and AI, and claimed partners announced $625 billion in new investment and purchase commitments; every invited country but Brazil signed on, with Brazil's Lula objecting to the omission of climate change.",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-g20-xi-china-ai-russia-ukraine-congress-live-updates-rcna614621"
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "~today",
+      "empty": false,
+      "headline": "Trump and Xi dine privately as G20 closes; no trade-truce extension announced",
+      "body": "Trump hosted Xi Jinping for a private dinner at Doral capping the G20, but neither government announced an extension of the US-China tariff truce set to expire January 10 or any new trade agreement; U.S. Trade Representative Jamieson Greer said an extension didn't need to be announced right after the dinner and tied any longer extension to progress on rare-earth exports.",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-g20-xi-china-ai-russia-ukraine-congress-live-updates-rcna614621"
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The most recent item, the Dec. 11 Eastern Pacific boat strike, now falls outside the 72-hour window and was already covered in prior briefs; no new reputable report on US troops, ships or aircraft operations surfaced within the window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Coverage of the B-21/F-47 programs, Golden Dome and new missile-defense contracts all traces back to reporting more than 72 hours old; no new item from a reputable outlet surfaced within the window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "~today",
+      "empty": false,
+      "headline": "Trump says US will pursue AI guardrails with China only if Beijing joins in, as G20 closes without a deal",
+      "body": "At the close of the G20 in Miami, Trump said AI guardrails 'may be the most important topic' of his dinner with Xi Jinping but added the US would adopt them only if China does too, saying 'without them, we can't'; no agreement was announced, leaving the two countries' AI-safety cooperation unresolved heading into 2027.",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-g20-xi-china-ai-russia-ukraine-congress-live-updates-rcna614621"
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "Bears defense loses LB Devin Bush and S Cam Lewis to injury vs. Dolphins",
+      "body": "Devin Bush was carted off with a right knee injury in the third quarter and was seen in a brace on crutches afterward, with coach Ben Johnson saying only 'we'll see how bad it is'; safety Cam Lewis left with a right ankle injury and was in a walking boot, further thinning a defense already missing CB Josh Blackwell ahead of a four-game stretch against Buffalo, Green Bay, Detroit and Minnesota.",
+      "source": "Chicago Sun-Times",
+      "url": "https://chicago.suntimes.com/bears/2026/12/13/bears-dolphins-defense-loses-lb-devin-bush-s-cam-lewis-to-injury"
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The most recent Byron and Hendrick Motorsports coverage remains season-in-review retrospectives and the already-reported crew-chief change and 2027 outlook; no new, non-spoiler item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "~today",
+      "empty": false,
+      "headline": "byFaith opens a series on PCA churches in Utah with the story of CrossPoint in Park City",
+      "body": "In a Dec. 15 byFaith feature launching a series on PCA congregations in Utah, the least-evangelized state in the US, writer Tess Merrell profiles CrossPoint Presbyterian Church in Park City, planted by Robby and Lory Plemmons in 2009 and particularized as a PCA congregation with four elders in May 2026 after 16 years as a mission church.",
+      "source": "byFaith",
+      "url": "https://byfaithonline.com/taking-root-in-park-city/"
+    }
+  ]
+}
