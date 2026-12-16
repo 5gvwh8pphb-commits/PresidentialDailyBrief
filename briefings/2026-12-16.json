@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-16",
+  "dateLabel": "Wednesday, December 16, 2026",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2026-12-16T19:12:44Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~1 day ago",
+      "empty": false,
+      "kicker": "Prior-day market scorecard",
+      "subline": "Tuesday, December 15, 2026 close — hotter-than-expected wholesale inflation revived Fed rate-hike fears and pulled all three indexes well off their early highs.",
+      "indices": [
+        { "name": "S&P 500", "close": "6,893.46", "change": "-91.12", "changePct": "-1.30%", "sixMo": "-8.7%" },
+        { "name": "Dow", "close": "47,713.51", "change": "-786.04", "changePct": "-1.62%", "sixMo": "-7.7%" },
+        { "name": "Nasdaq", "close": "23,106.43", "change": "-202.32", "changePct": "-0.87%", "sixMo": "-13%" }
+      ],
+      "body": "Futures had rallied on a softer headline producer-price reading, but core PPI rose a hotter-than-forecast 0.4% for the month, reviving bets on a January Fed hike; Nvidia slid to a 2026 low and the Nasdaq-100 flashed a 'death cross' as breadth narrowed, though Oracle jumped roughly 10% on strong earnings and a new AI partnership.",
+      "source": "The Associated Press",
+      "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "~17h ago",
+      "empty": false,
+      "headline": "UK investigates leaked memo saying Trump's 'friendship' with Putin is blocking Ukraine peace",
+      "body": "Britain's ambassador to Washington, Christian Turner, reportedly wrote in a memo to Prime Minister Andy Burnham ahead of the G20 that Trump is more 'angry bird' than 'lame duck' and that his friendship with Putin was obstructing a Ukraine peace deal; the leak, first reported by The Times of London, is now under UK government investigation.",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-g20-xi-china-ai-russia-ukraine-congress-live-updates-rcna614621"
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "China vows to 'safeguard its interests' after new US export curbs on quantum and chip items",
+      "body": "China's Commerce Ministry said Monday it will assess the impact of new US Commerce Department rules adding export-license requirements on quantum-computing and semiconductor items such as cryogenic chip-design software and ultra-stable resonator cavities, accusing Washington of stretching the definition of national security and urging it to 'correct its wrongful practices'; the statement stopped short of announcing retaliation, coming just before the Trump-Xi dinner at the G20.",
+      "source": "Xinhua via The Star",
+      "url": "https://www.thestar.com.my/news/world/2026/12/15/china-vows-to-safeguard-legitimate-rights-interests-amid-new-us-tech-export-controls"
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "~16h ago",
+      "empty": false,
+      "headline": "Pentagon plans to send hundreds of troops to Guantanamo Bay as pressure on Cuba builds",
+      "body": "Three US officials said the Pentagon plans to move potentially hundreds of troops to Naval Station Guantanamo Bay over the coming weeks for training exercises partly meant to show the military could act quickly if ordered against Cuba; officials stressed no military operation against Havana has been ordered.",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-g20-xi-china-ai-russia-ukraine-congress-live-updates-rcna614621"
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The most recent items — Northrop's Stand-in Attack Weapon flight test and Golden Dome's funding setback — now fall outside the 72-hour window and were already covered in prior briefs; no new reputable report on a weapons platform or capability surfaced within the window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "~today",
+      "empty": false,
+      "headline": "Anthropic and Arm open up a standard letting AI agents operate physical hardware",
+      "body": "Anthropic detailed progress on its Model Hardware Standard, built with Arm and HHMI Janelia over the past year, which lets an AI agent control different devices such as robots, sensors and cameras through one interface with per-device safety limits, and which the company plans to open-source; early adopters include Infineon, Universal Robots and AWS's Strands Agents toolkit.",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "~today",
+      "empty": false,
+      "headline": "Bears open three-week practice window for free-agent safety Coby Bryant",
+      "body": "The Bears activated safety Coby Bryant's practice window from injured reserve, letting him practice starting Wednesday with three weeks to be added to the active roster before the Week 18 game at Minnesota; Bryant, the team's top free-agent signing last offseason on a three-year, $40 million deal, has been out since tearing his knee on the first week of training camp and would be playoff-eligible if activated.",
+      "source": "Chicago Sun-Times",
+      "url": "https://chicago.suntimes.com/bears/2026/12/16/bears-open-practice-window-for-injured-s-coby-bryant-with-eye-on-returning-before-playoffs"
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The most recent Byron and Hendrick Motorsports coverage remains the already-reported sponsorship deals and 2027 crew-chief plans; no new, non-spoiler item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "~today",
+      "empty": false,
+      "headline": "byFaith's Utah series profiles two PCA congregations weighing building campaigns",
+      "body": "A Dec. 16 byFaith feature in its series on PCA churches in Utah profiles Jordan Valley Church, which has raised 75% of a $3.5 million goal for a new building under elder Jon Stoddard after most prior leadership departed in 2016, and Grace Church of Utah in Layton, where pastor Tim Trumper is preparing a renovation plan for more youth space; both congregations report significant growth among members with LDS backgrounds.",
+      "source": "byFaith",
+      "url": "https://byfaithonline.com/two-utah-churches-considering-building-campaigns/"
+    }
+  ]
+}
