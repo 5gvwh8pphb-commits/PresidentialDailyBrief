@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-17",
+  "dateLabel": "Thursday, December 17, 2026",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2026-12-17T15:29:01Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~1 day ago",
+      "empty": false,
+      "kicker": "Prior-day market scorecard",
+      "subline": "Wednesday, December 16, 2026 close — chipmakers led a broad rebound from Tuesday's inflation-driven selloff.",
+      "indices": [
+        { "name": "S&P 500", "close": "6,974.08", "change": "+80.62", "changePct": "+1.17%", "sixMo": "-7.2%" },
+        { "name": "Dow", "close": "47,916.42", "change": "+202.91", "changePct": "+0.43%", "sixMo": "-7.9%" },
+        { "name": "Nasdaq", "close": "23,448.50", "change": "+342.07", "changePct": "+1.48%", "sixMo": "-11%" }
+      ],
+      "body": "Semiconductor shares drove the gains after Apple and Micron announced an $8.5 billion deal to make memory chips in the US; Micron jumped about 7.9% and Jabil surged roughly 21% on a raised fiscal 2027 outlook. The S&P 500 remains about 11% below its October 6 record close.",
+      "source": "Reuters",
+      "url": "https://www.stl.news/stock-market-closing-report-december-16-2026/"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "Trump says Zelenskyy and Putin should meet, as G20 closes with no Ukraine breakthrough",
+      "body": "Closing out the G20 summit in Miami, Trump said \"it takes two to tango\" to end the war and urged Volodymyr Zelenskyy — not invited to the summit — to work toward a deal with Vladimir Putin, who addressed G20 leaders remotely; European leaders led by French President Emmanuel Macron pushed back on Moscow, while Zelenskyy said only more pressure on Russia can end the war.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/15/trump-says-zelenskyy-and-putin-should-meet-for-talks-on-ending-ukraine-war"
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Trump and Xi discuss Taiwan and chip cooperation at Doral dinner, but reach no formal deals",
+      "body": "In their roughly two-and-a-half-hour private dinner after the G20, Xi raised Taiwan and called for mutual respect of each side's \"core interests,\" per Chinese state broadcaster CCTV, which also said Trump was willing to export more chips to China — a claim the White House did not confirm; neither side announced an extension of the tariff truce expiring January 10 or any new AI-safety agreement.",
+      "source": "The Associated Press",
+      "url": "https://www.wdbo.com/news/politics/trump-gives-xi-vip/OZVZRBTSG452LLZSWUFAASRQOM/"
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The only item in the window — the Pentagon's plan to move troops to Guantanamo Bay for training exercises — was already covered in yesterday's brief; no new reputable report on US troops, ships, aircraft or space operations surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Coverage of the Stand-In Attack Weapon flight test, B-21/F-47 production updates and Golden Dome's 2028 timeline all trace back to reporting more than 72 hours old; no new item on a weapons platform or capability surfaced within the window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "Anthropic, OpenAI and Meta jointly disrupt a Russian scheme that used Claude to recruit foreign fighters",
+      "body": "Anthropic's threat-intelligence team found Claude being used as the \"back office\" for a Moscow firm, Skala Technologies, that built recruitment software and lured economically vulnerable job seekers across Africa, Asia and South America with fake noncombat job offers meant to enlist them in Russia's war on Ukraine; Claude refused requests to forge supporting documents, and all three companies banned the accounts involved.",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "~3 days ago",
+      "empty": false,
+      "headline": "Bears lose LB Devin Bush and TE Stephen Carlson for the season with torn ACLs",
+      "body": "Coach Ben Johnson confirmed Monday that both players, hurt in Sunday's game against the Dolphins, are out for the rest of 2026; Bush — second on the team in tackles — tore his ACL and meniscus, while Carlson tore his ACL on the Bears' first offensive drive, deepening injury concerns on defense and at tight end ahead of the playoff push.",
+      "source": "Chicago Sun-Times",
+      "url": "https://chicago.suntimes.com/bears/2026/12/14/bears-lb-devin-bush-likely-to-miss-significant-time-with-knee-injury-report"
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Coverage of Byron and Hendrick Motorsports remains limited to already-reported 2027-outlook pieces and contract-extension recaps; no new, non-spoiler item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The most recent PCA coverage — byFaith's ongoing series on churches in Utah — was already reported in the past two briefs; no new, non-duplicate item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    }
+  ]
+}
