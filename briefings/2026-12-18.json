@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-18",
+  "dateLabel": "Friday, December 18, 2026",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2026-12-18T15:24:52Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~1 day ago",
+      "empty": false,
+      "kicker": "Prior-day market scorecard",
+      "subline": "Thursday, December 17, 2026 close — a second straight day of chip-led gains as Nvidia and AMD each surged nearly 12%.",
+      "indices": [
+        { "name": "S&P 500", "close": "7,196.60", "change": "+222.52", "changePct": "+3.19%", "sixMo": "-3.0%" },
+        { "name": "Dow", "close": "48,973.79", "change": "+1,057.37", "changePct": "+2.21%", "sixMo": "-4.9%" },
+        { "name": "Nasdaq", "close": "24,420.18", "change": "+971.68", "changePct": "+4.14%", "sixMo": "-6.2%" }
+      ],
+      "body": "The chip-sector rebound that began Wednesday on reports Trump told Xi the US was open to exporting more chips to China carried into a second day; Nvidia and AMD each jumped nearly 12%, and Broadcom and Intel also gained sharply, pushing the S&P 500's technology sector up more than 5% on the day.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "Israeli artillery strike on UN post in Syria kills Nepalese peacekeepers; US envoy urges restraint",
+      "body": "Israel's military said an artillery shell fired during an operation in southern Syria on Wednesday 'inadvertently' struck a UN position, killing Nepalese peacekeepers — UN officials put the toll at two dead and a dozen wounded, while Israel's own military later said four UN personnel died; Israeli Prime Minister Gadi Eisenkot ordered an investigation, and US special envoy Tom Barrack said he was saddened by the deaths and called for restraint so the incident doesn't undermine US-backed efforts to ease Israel-Syria tensions.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Commerce Secretary Lutnick faces bipartisan Senate grilling over Nvidia and AMD chip exports to China",
+      "body": "In more than three hours of combative Senate Banking Committee testimony, Howard Lutnick was pressed by Democrats and Republicans alike over how advanced Nvidia and AMD chips reached Chinese firms including Megaspeed, with Sen. Elizabeth Warren saying she was 'shocked' he remains in his post; Lutnick said he expects a former Megaspeed executive to be indicted 'very soon' and shifted blame toward other administration officials.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "~today",
+      "empty": false,
+      "headline": "Attacks on commercial ships near the Strait of Hormuz surge as US Navy works to keep the waterway open",
+      "body": "The Joint Maritime Information Center logged at least 12 attacks on commercial vessels near the Strait of Hormuz and the Bab al-Mandeb in one week, including a tanker fire off Djibouti that left four mariners missing, as Iran's Revolutionary Guard vowed to expand efforts to control the strait; US Central Command says more than 4,500 ships have transited under US naval protection in recent months, with roughly 20 Navy warships and 50,000 troops still in the Middle East amid the ongoing war with Iran.",
+      "source": "Stars and Stripes",
+      "url": "https://stripes.com/branches/navy/2026-12-18/iran-attacks-strait-hormuz-us-23796292.html"
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Coverage of B-21/F-47 production timelines and the Space Force's planned 2027 orbital interceptor test all traces back to reporting more than 72 hours old; no new item on a weapons platform or capability surfaced within the window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Anthropic launches 'Claude Conjectures,' an open catalog of AI-found biology discoveries with $100M in grants",
+      "body": "Anthropic says teams of Claude agents spent about two months mining public genomics and protein-structure data, producing tens of thousands of candidate discoveries that researchers curated into several hundred published 'conjectures' — claims backed by strong evidence but not yet confirmed by experiment; the company is offering up to $100 million in cash and Claude credits to academic and nonprofit labs that pursue them.",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/conjectures"
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "Bears DL Austin Booker sidelined with oblique injury ahead of Week 15 trip to Buffalo",
+      "body": "Booker, hurt in Sunday's win over Miami, missed back-to-back practices this week ahead of Saturday's game at the Bills, while safety Coby Bryant (knee) and running back D'Andre Swift (knee) were limited or full participants as the Bears continue working injured players back into the lineup.",
+      "source": "NBC Chicago",
+      "url": "https://www.nbcchicago.com/news/local/bears-injury-report-coby-bryant-on-practice-field-austin-booker-out/4030172/"
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The most recent Byron coverage remains NASCAR.com's Dec. 1 season-in-review retrospective and already-reported 2027 outlook pieces; no new, non-spoiler item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "byFaith's Utah church-planting series profiles All Saints Church, the state's fastest-growing PCA plant",
+      "body": "A Dec. 17 byFaith feature on All Saints Presbyterian Church in St. George, Utah describes a congregation planted by pastor Ben Kappers in 2022 that has grown from about 30 to 95 weekly worshippers — many of them young families — in a city that is roughly 65% Latter-day Saints and where it is the only NAPARC church within 120 miles.",
+      "source": "byFaith",
+      "url": "https://byfaithonline.com/all-saints-church-utahs-fastest-growing-pca-church-plant/"
+    }
+  ]
+}
