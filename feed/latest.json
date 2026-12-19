@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-19T01:48:40+00:00",
+ "generated": "2026-12-19T07:10:54+00:00",
  "count": 40,
- "withImage": 37,
+ "withImage": 40,
  "bearsDay": true,
- "nascarDay": true,
+ "nascarDay": false,
  "sources": [
   "Ars Technica",
   "Breaking Defense",
@@ -12,93 +12,67 @@
   "CNBC",
   "ChicagoBears.com",
   "Defense News",
-  "FanBuzz",
   "Fox News",
-  "NWI Times",
-  "RacingNews.co",
   "TechCrunch",
-  "The Daily Downforce",
   "The War Zone",
   "USNI News",
   "Windy City Gridiron"
  ],
  "items": [
   {
-   "title": "Trump administration ramps up pressure on Cuban regime with new round of sanctions",
-   "url": "https://www.foxnews.com/world/trump-administration-ramps-pressure-cuban-regime-new-round-sanctions",
+   "title": "Federal judge rebukes DOJ prosecutors over handling of Comey grand jury decision",
+   "url": "https://www.foxnews.com/us/federal-judge-rebukes-doj-prosecutors-handling-comey-grand-jury-decision",
    "source": "Fox News",
    "group": "Fox News",
    "topic": "world",
-   "summary": "Secretary of State Marco Rubio sanctioned five individuals and 11 entities in Cuba s financial, manufacturing and energy sectors in a fresh Friday round.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/df4be4f0-rubio-trump-august-2026.jpg?ve=1&tl=1",
-   "age": "7m ago",
-   "published": "2026-12-19T01:41:23+00:00"
+   "summary": "Judge Zia Faruqui rebuked Justice Department prosecutors over irregularities after a Washington, D.C. grand jury declined to indict James Comey.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/09/1200/675/zia-faruqui.jpg?ve=1&tl=1",
+   "age": "34m ago",
+   "published": "2026-12-19T06:36:04+00:00"
   },
   {
-   "title": "Alabama holds off Cincinnati to cap College Football Playoff-less season with Gasparilla Bowl win",
-   "url": "https://www.foxnews.com/outkick-sports/alabama-holds-off-cincinnati-cap-college-football-playoff-less-season-gasparilla-bowl-win",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Keelon Russell threw four TDs and earned MVP honors as Alabama pulled away in the third quarter of the Gasparilla Bowl at Raymond James Stadium.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Alabama-Crimson-Tide-player-Gasparilla-Bowl-1.jpg?ve=1&tl=1",
-   "age": "8m ago",
-   "published": "2026-12-19T01:40:09+00:00"
+   "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+   "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108574505-1797596390656-gettyimages-2160675715-vcg111505643036.jpeg?v=1797596564&amp;w=1920&amp;h=1080",
+   "age": "1h ago",
+   "published": "2026-12-19T06:00:01+00:00"
   },
   {
-   "title": "Man who sold gun to Old Dominion University ROTC terror shooter sentenced after prior crime-scene sales",
-   "url": "https://www.foxnews.com/us/man-sold-gun-old-dominion-university-rotc-terror-shooter-sentenced-prior-crime-scene-sales",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Kenya Mcchell Chapman, who sold the gun used in the Old Dominion University shooting, got nearly 10 years in federal prison for straw purchases.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Kenya-Mcchell-Chapman-ODU-display.jpg?ve=1&tl=1",
-   "age": "13m ago",
-   "published": "2026-12-19T01:35:13+00:00"
-  },
-  {
-   "title": "What Colossal didn’t say about its dire wolves",
-   "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
-   "source": "TechCrunch",
-   "group": "TechCrunch",
-   "topic": "ai",
-   "summary": "The dire wolf story is coming apart.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/04/BenLamm_DW.jpg?resize=1200,903",
-   "age": "38m ago",
-   "published": "2026-12-19T01:10:18+00:00"
-  },
-  {
-   "title": "Bears vs. Bills: How to Watch, Odds, Previews, Milestones and More",
-   "url": "https://www.windycitygridiron.com/chicago-bears-game-information/129983/bears-vs-bills-how-to-watch-odds-previews-milestones-and-more-caleb-williams",
-   "source": "Windy City Gridiron",
-   "group": "Windy City Gridiron",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://platform.windycitygridiron.com/wp-content/uploads/sites/180/2026/12/gettyimages-72342712.jpg?quality=90&#038;strip=all&#038;crop=1.8181824840199,3.0000853295754,94.909087824041,94.272554382955",
-   "age": "48m ago",
-   "published": "2026-12-19T01:00:00+00:00"
-  },
-  {
-   "title": "Bears vs. Bills prediction, odds, pick: Caleb Williams looks to outduel Josh Allen in Saturday night showdown",
-   "url": "https://www.cbssports.com/nfl/news/bears-vs-bills-prediction-odds-pick-caleb-williams-josh-allen/",
+   "title": "NFL Week 15 injury report: Lions' Jahmyr Gibbs back in action, Rams' Myles Garrett questionable",
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-15-injury-report-lions-jahmyr-gibbs-back-rams-myles-garrett-questionable/",
    "source": "CBS Sports NFL",
    "group": "CBS Sports NFL",
    "topic": "bears",
    "summary": "",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/17/b78bea53-7272-49d8-b0ba-c36bc505adb6/bills.jpg",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/19/56cf8799-a73d-4760-97c4-d1668019c562/gettyimages-2308053200.jpg",
    "age": "1h ago",
-   "published": "2026-12-19T00:37:43+00:00"
+   "published": "2026-12-19T05:29:27+00:00"
   },
   {
-   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-   "source": "TechCrunch",
-   "group": "TechCrunch",
-   "topic": "ai",
-   "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-   "image": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800",
+   "title": "Trump threatens to pull US troops from South Korea over trade and military costs",
+   "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "President Donald Trump threatened to pull U.S. troops from South Korea unless Seoul cuts its $90 billion trade deficit and pays more for defense.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/donald-trump-south-korea-troop-withdrawal-1.jpg?ve=1&tl=1",
    "age": "2h ago",
-   "published": "2026-12-18T23:43:27+00:00"
+   "published": "2026-12-19T04:56:30+00:00"
+  },
+  {
+   "title": "BYU fans storm field after wild back-and-forth win over Indiana seals first CFP victory in program history",
+   "url": "https://www.foxnews.com/outkick-sports/byu-fans-storm-field-wild-back-and-forth-win-indiana-seals-first-cfp-victory-program-history",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "Kalani Sitake s BYU Cougars stunned Curt Cignetti s Indiana Hoosiers in frigid Provo, opening the College Football Playoff with a statement win.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/bear-bachmeier_001-1.png?ve=1&tl=1",
+   "age": "2h ago",
+   "published": "2026-12-19T04:53:06+00:00"
   },
   {
    "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
@@ -109,7 +83,95 @@
    "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
    "image": "https://image.cnbcfm.com/api/v1/image/108296877-1777038905299-Prediction_Markets_Explainer-26099732446186-AP.jpg?v=1777038976&amp;w=1920&amp;h=1080",
    "age": "2h ago",
-   "published": "2026-12-18T23:35:23+00:00"
+   "published": "2026-12-19T04:28:46+00:00"
+  },
+  {
+   "title": "Roberto Martínez poised to become US men's national team coach after Mauricio Pochettino's departure: reports",
+   "url": "https://www.foxnews.com/outkick-sports/roberto-martinez-poised-become-us-mens-national-team-coach-after-mauricio-pochettino-departure-reports",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "Sources say the United States Soccer Federation is finalizing a deal for Roberto Martínez to coach the USMNT, though the USSF board must still approve it.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Roberto-Martinez-looks-on.jpg?ve=1&tl=1",
+   "age": "3h ago",
+   "published": "2026-12-19T03:38:04+00:00"
+  },
+  {
+   "title": "Cybersecurity leaders are not alright",
+   "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+   "source": "TechCrunch",
+   "group": "TechCrunch",
+   "topic": "ai",
+   "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. So…",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/office-window-187783642.jpg?resize=1200,819",
+   "age": "4h ago",
+   "published": "2026-12-19T02:45:00+00:00"
+  },
+  {
+   "title": "L3Harris breaks ground on $1B rocket motor campus as defense bill stalls",
+   "url": "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/",
+   "source": "Defense News",
+   "group": "Defense News",
+   "topic": "defense",
+   "summary": "A $1 billion expansion of the L3Harris solid rocket motor campus in Virginia will triple munitions manufacturing to meet the military's growing needs, the company said.",
+   "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/Virginia-VAPF_Dec26_1220.jpg",
+   "age": "4h ago",
+   "published": "2026-12-19T02:14:00+00:00"
+  },
+  {
+   "title": "Are Russian Logistical Movements Into Its Kaliningrad Exclave A Threat?",
+   "url": "https://www.twz.com/air/are-russian-logistical-movements-into-its-kaliningrad-exclave-a-threat",
+   "source": "The War Zone",
+   "group": "The War Zone",
+   "topic": "defense",
+   "summary": "A surge of Russian cargo flights to Kaliningrad and coordinated ominous messaging from Moscow are raising concerns. The post Are Russian Logistical Movements Into Its Ka…",
+   "image": "https://www.twz.com/wp-content/uploads/2026/12/GettyImages-1036674168.jpg?quality=85",
+   "age": "5h ago",
+   "published": "2026-12-19T02:00:03+00:00"
+  },
+  {
+   "title": "What Colossal didn’t say about its dire wolves",
+   "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+   "source": "TechCrunch",
+   "group": "TechCrunch",
+   "topic": "ai",
+   "summary": "The dire wolf story is coming apart.",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/04/BenLamm_DW.jpg?resize=1200,903",
+   "age": "6h ago",
+   "published": "2026-12-19T01:10:18+00:00"
+  },
+  {
+   "title": "Bears vs. Bills: How to Watch, Odds, Previews, Milestones and More",
+   "url": "https://www.windycitygridiron.com/chicago-bears-game-information/129983/bears-vs-bills-how-to-watch-odds-previews-milestones-and-more-caleb-williams",
+   "source": "Windy City Gridiron",
+   "group": "Windy City Gridiron",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://platform.windycitygridiron.com/wp-content/uploads/sites/180/2026/12/gettyimages-72342712.jpg?quality=90&#038;strip=all&#038;crop=1.8181824840199,3.0000853295754,94.909087824041,94.272554382955",
+   "age": "6h ago",
+   "published": "2026-12-19T01:00:00+00:00"
+  },
+  {
+   "title": "Bears vs. Bills prediction, odds, pick: Caleb Williams looks to outduel Josh Allen in Saturday night showdown",
+   "url": "https://www.cbssports.com/nfl/news/bears-vs-bills-prediction-odds-pick-caleb-williams-josh-allen/",
+   "source": "CBS Sports NFL",
+   "group": "CBS Sports NFL",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/17/b78bea53-7272-49d8-b0ba-c36bc505adb6/bills.jpg",
+   "age": "6h ago",
+   "published": "2026-12-19T00:37:43+00:00"
+  },
+  {
+   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "source": "TechCrunch",
+   "group": "TechCrunch",
+   "topic": "ai",
+   "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800",
+   "age": "7h ago",
+   "published": "2026-12-18T23:43:27+00:00"
   },
   {
    "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
@@ -119,7 +181,7 @@
    "topic": "ai",
    "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Guanidine-3D-balls-1100x648.jpg",
-   "age": "2h ago",
+   "age": "7h ago",
    "published": "2026-12-18T23:23:02+00:00"
   },
   {
@@ -130,7 +192,7 @@
    "topic": "defense",
    "summary": "As the AI model how we defend ourselves from the AI model. The post Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week appeared first on TWZ.",
    "image": "https://www.twz.com/wp-content/uploads/2026/12/9379087.jpg?quality=85",
-   "age": "2h ago",
+   "age": "7h ago",
    "published": "2026-12-18T23:20:00+00:00"
   },
   {
@@ -141,7 +203,7 @@
    "topic": "bears",
    "summary": "",
    "image": "https://sportshub.cbsistatic.com/i/2026/12/18/c0016bbb-541a-4711-9617-96a3ae22b4e8/jaxon-smith-njigba-seahawks-5.jpg",
-   "age": "2h ago",
+   "age": "8h ago",
    "published": "2026-12-18T23:00:19+00:00"
   },
   {
@@ -152,7 +214,7 @@
    "topic": "bears",
    "summary": "",
    "image": "https://platform.windycitygridiron.com/wp-content/uploads/sites/180/2026/12/gettyimages-2303547647.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "age": "2h ago",
+   "age": "8h ago",
    "published": "2026-12-18T23:00:00+00:00"
   },
   {
@@ -163,7 +225,7 @@
    "topic": "ai",
    "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg",
-   "age": "2h ago",
+   "age": "8h ago",
    "published": "2026-12-18T22:55:08+00:00"
   },
   {
@@ -174,7 +236,7 @@
    "topic": "defense",
    "summary": "NAVAL SUPPORT ACTIVITY HAMPTON ROADS, Va. — It wasn’t long after Adm. Karl Thomas took charge of U.S. Fleet Forces that things started to get busy – real busy. Less than…",
    "image": "https://news.usni.org/wp-content/uploads/2026/11/10081044-scaled.jpg",
-   "age": "3h ago",
+   "age": "8h ago",
    "published": "2026-12-18T22:43:12+00:00"
   },
   {
@@ -185,7 +247,7 @@
    "topic": "markets",
    "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
    "image": "https://image.cnbcfm.com/api/v1/image/108573189-1797517402833-gettyimages-2310358544-1r5_9380_akedogny.jpeg?v=1797632135&amp;w=1920&amp;h=1080",
-   "age": "3h ago",
+   "age": "8h ago",
    "published": "2026-12-18T22:43:03+00:00"
   },
   {
@@ -196,7 +258,7 @@
    "topic": "ai",
    "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
    "image": "https://techcrunch.com/wp-content/uploads/2024/07/GettyImages-1957635505.jpg?resize=1200,675",
-   "age": "3h ago",
+   "age": "8h ago",
    "published": "2026-12-18T22:30:13+00:00"
   },
   {
@@ -207,7 +269,7 @@
    "topic": "markets",
    "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
    "image": "https://image.cnbcfm.com/api/v1/image/108555352-1797630502350-108555352-17951019042026-11-19t145814z_563319887_rc21roaktnjs_rtrmadp_0_anthropic-ipo-debut.jpeg?v=1797630527&amp;w=1920&amp;h=1080",
-   "age": "3h ago",
+   "age": "8h ago",
    "published": "2026-12-18T22:13:40+00:00"
   },
   {
@@ -218,7 +280,7 @@
    "topic": "ai",
    "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg",
-   "age": "3h ago",
+   "age": "9h ago",
    "published": "2026-12-18T21:59:31+00:00"
   },
   {
@@ -229,7 +291,7 @@
    "topic": "defense",
    "summary": "Epirus' Leonidas high-power microwave counter-drone system is finally making its operational stateside debut. The post Swarm-Zapping High-Power Microwave Weapon To Make …",
    "image": "https://www.twz.com/wp-content/uploads/2026/12/Epirus-Leonidas-deployment.jpg?quality=85",
-   "age": "4h ago",
+   "age": "9h ago",
    "published": "2026-12-18T21:39:15+00:00"
   },
   {
@@ -240,7 +302,7 @@
    "topic": "bears",
    "summary": "",
    "image": "https://sportshub.cbsistatic.com/i/2026/10/03/c86e4819-999a-432c-84ec-5606457cec16/jonathan-taylor-indianapolis-colts-imagn-images.jpg",
-   "age": "4h ago",
+   "age": "9h ago",
    "published": "2026-12-18T21:24:08+00:00"
   },
   {
@@ -251,7 +313,7 @@
    "topic": "bears",
    "summary": "",
    "image": "https://platform.windycitygridiron.com/wp-content/uploads/sites/180/2026/12/gettyimages-2309798482.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "age": "4h ago",
+   "age": "10h ago",
    "published": "2026-12-18T21:00:00+00:00"
   },
   {
@@ -262,7 +324,7 @@
    "topic": "defense",
    "summary": "The deal comes amid Germany's latest $22.16B defense initiative as the nation continues its push to become Europe’s strongest military by 2039.",
    "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/Patriot-Germany.jpg",
-   "age": "5h ago",
+   "age": "10h ago",
    "published": "2026-12-18T20:13:53+00:00"
   },
   {
@@ -273,7 +335,7 @@
    "topic": "defense",
    "summary": "The Army had an eventful 2026, marked by leadership shakeups, efforts to modernize Arctic warfare and develop lower-cost munitions, and a strategic shift toward more cen…",
    "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/05/9620068-scaled-e1787768503338-1024x577.jpg",
-   "age": "5h ago",
+   "age": "11h ago",
    "published": "2026-12-18T20:00:00+00:00"
   },
   {
@@ -284,7 +346,7 @@
    "topic": "defense",
    "summary": "The U.S. Army will oversee a Medium Unmanned Surface Vessel for a 90-day maritime logistics test between ports in the Caribbean, the service announced this week. Saronic…",
    "image": "https://news.usni.org/wp-content/uploads/2026/12/10157892-scaled.jpg",
-   "age": "5h ago",
+   "age": "11h ago",
    "published": "2026-12-18T19:50:53+00:00"
   },
   {
@@ -295,19 +357,8 @@
    "topic": "defense",
    "summary": "[Sponsored] With cooling technology derived from the high performance computing infrastructure industry, battlefield processing is rethought.",
    "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/Icepiercer-1.png",
-   "age": "6h ago",
+   "age": "11h ago",
    "published": "2026-12-18T19:44:00+00:00"
-  },
-  {
-   "title": "Kyle Larson, William Byron reveal 2027 Valvoline paint schemes",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV3FrbDc4V213T01xZ0paQ0RnZ0hCUWJ3bWVGZExUMmZEUWNzeDJ4amN6U0drU3FPTGF5bkpnc1otUVR5Q0JRZGdfRHZtcGFnbnJKdU5KUTYxSTZfYV9QS1hoNF80c1YydldFek1ZTFEyT0s1dkZUWFlsOHE4RXE4b1RRZXJNOXQ5MDlDNS1jdlNXTHdrWDlvc2VFZw?oc=5",
-   "source": "RacingNews.co",
-   "group": "Byron & Hendrick",
-   "topic": "nascar",
-   "summary": "",
-   "image": null,
-   "age": "6h ago",
-   "published": "2026-12-18T19:21:23+00:00"
   },
   {
    "title": "German Bid To Sell The U.S. Navy New Frigates Expands With Tampa Shipyard Plan",
@@ -317,7 +368,7 @@
    "topic": "defense",
    "summary": "The German-designed GMF140 would be more heavily armed than the canceled Constellation class and far more so than the new FF(X). The post German Bid To Sell The U.S. Nav…",
    "image": "https://www.twz.com/wp-content/uploads/2026/12/gmf140-shipyard-us-shipyard-tampa-Rheinmetall.jpg?quality=85",
-   "age": "6h ago",
+   "age": "12h ago",
    "published": "2026-12-18T18:59:12+00:00"
   },
   {
@@ -328,7 +379,7 @@
    "topic": "defense",
    "summary": "The future USS Arkansas (SSN-800) delivered to the U.S. Navy on Friday, three years behind its original delivery schedule, according to Navy documents. HII’s Newport New…",
    "image": "https://news.usni.org/wp-content/uploads/2026/12/DCS_26_262_83_cc4d21f042.jpeg",
-   "age": "7h ago",
+   "age": "12h ago",
    "published": "2026-12-18T18:46:45+00:00"
   },
   {
@@ -339,7 +390,7 @@
    "topic": "defense",
    "summary": "A weapons project backed by Ukraine’s Ministry of Defense unveiled a new smart sighting system this week.",
    "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/Brave1-Smart-Sight-cover.jpg",
-   "age": "7h ago",
+   "age": "13h ago",
    "published": "2026-12-18T17:57:06+00:00"
   },
   {
@@ -350,30 +401,8 @@
    "topic": "defense",
    "summary": "Outgoing Sen. Thom Tillis, R-N.C., upbraids President Trump for offering Russian President Vladimir Putin anything but ‘disdain’ for the invasion of Ukraine.",
    "image": "https://cdn.jwplayer.com/videos/FWNFaz5j-5ZsksG4j.mp4",
-   "age": "8h ago",
+   "age": "13h ago",
    "published": "2026-12-18T17:36:40+00:00"
-  },
-  {
-   "title": "Valvoline Drops New Schemes for Kyle Larson and William Byron",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc19TdHNSRk9hc2VUcDh0N1J4MVpXZ3VXNEtOcjkxME8yRU8xZmZoUXM0azJ6dnVUVXNkcFdOWnljaHVUelA1ZHdLNFlKTVNCQldyZVlRVmszNFV1dUs4RXkteUdETDhXek14TzJiblp3X01OUFVyTm1ROXFJdHZxMVB0ZUZxU1NldmNxT29JZ181d3VLbU85aUR5TTVuWWxiaVZneEtNRVhidUs5UXpPNmJ3?oc=5",
-   "source": "FanBuzz",
-   "group": "Byron & Hendrick",
-   "topic": "nascar",
-   "summary": "",
-   "image": null,
-   "age": "8h ago",
-   "published": "2026-12-18T17:24:41+00:00"
-  },
-  {
-   "title": "Every 2027 Hendrick Motorsports Paint Scheme",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JR2NaU2Z5dHZ6dzRWcFJHX29uMWdMRlcwenNCUjBzek1MaTQxOTExRnluYWJiell3ZEkxeW0wNWg0UW9mb09KbWJhSkkydVJNbktLNnVMNXEyNEk0QXVlLWU1WUNQZ1d0Q3Y4amlXbzRXWXhSZ3V0NTlGdWc?oc=5",
-   "source": "The Daily Downforce",
-   "group": "Byron & Hendrick",
-   "topic": "nascar",
-   "summary": "",
-   "image": null,
-   "age": "8h ago",
-   "published": "2026-12-18T17:14:29+00:00"
   },
   {
    "title": "GM Defense to make Tomahawk missile parts in new deal with Raytheon",
@@ -383,7 +412,7 @@
    "topic": "defense",
    "summary": "GM Defense will produce “precision-engineered components essential to Tomahawk s long-range strike capabilities,” Raytheon’s parent company RTX stated in a news release.",
    "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2024/11/241115_DVIDS_tomahawk_8198875-scaled-e1731684014664-1024x577.jpg",
-   "age": "9h ago",
+   "age": "14h ago",
    "published": "2026-12-18T16:35:00+00:00"
   },
   {
@@ -394,30 +423,8 @@
    "topic": "bears",
    "summary": "",
    "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/jdykudcdkomwoufszrol.jpg",
-   "age": "9h ago",
+   "age": "14h ago",
    "published": "2026-12-18T16:33:00+00:00"
-  },
-  {
-   "title": "What’s the most misunderstood thing about living in Northwest Indiana? | Davich",
-   "url": "https://nwitimes.com/opinion/columnists/jerry-davich/article_112e60a9-d180-41bb-81b0-a14660b48c07.html",
-   "source": "NWI Times",
-   "group": "NWI Times",
-   "topic": "local",
-   "summary": "Northwest Indiana residents share what outsiders misunderstand about living in the Region, from its connection to Chicago and Lake Michigan to its geography, culture, id…",
-   "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/2/25/2252b6ba-8ff8-427b-888b-4cb1d378fb03/6b246156aa5bb.image.jpg?resize=300%2C225",
-   "age": "10h ago",
-   "published": "2026-12-18T15:30:00+00:00"
-  },
-  {
-   "title": "NWI Food Council wins $1M challenge to fight hunger across Northwest Indiana",
-   "url": "https://nwitimes.com/opinion/columnists/jerry-davich/article_77a143d0-0107-4159-bef9-f45ff7462e04.html",
-   "source": "NWI Times",
-   "group": "NWI Times",
-   "topic": "local",
-   "summary": "The historic award culminates an eight-month competition involving 150 organizations and 15 finalists, with the goal of creating sustainable solutions to community needs.",
-   "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/2/af/2af51fce-8459-4625-b273-9af3f679820c/6b2314016a09a.image.jpg?resize=300%2C225",
-   "age": "12h ago",
-   "published": "2026-12-18T13:30:00+00:00"
   },
   {
    "title": "Chicago Bears up-to-date playoff scenarios",
@@ -427,7 +434,7 @@
    "topic": "bears",
    "summary": "",
    "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/gbkd1vtd5c0gb68qyu1q.jpg",
-   "age": "21h ago",
+   "age": "1d ago",
    "published": "2026-12-18T04:34:00+00:00"
   },
   {
@@ -440,17 +447,6 @@
    "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/sqfbxwxj5s59xt9k74f7.jpg",
    "age": "1d ago",
    "published": "2026-12-17T20:41:31+00:00"
-  },
-  {
-   "title": "You don't have to be rich to give: Micro-giving movement connects Region neighbors",
-   "url": "https://nwitimes.com/opinion/columnists/jerry-davich/article_388c134a-9166-41d9-94c4-b98df2d16c73.html",
-   "source": "NWI Times",
-   "group": "NWI Times",
-   "topic": "local",
-   "summary": "The movement has grown to more than 2,200 members in its first year, connecting Region residents through Blessing Bins, holiday gifts and countless everyday acts of kind…",
-   "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/c/69/c69ae2c0-7de1-4383-a746-3f3819db3fd1/6b2304b6da705.image.jpg?resize=300%2C208",
-   "age": "1d ago",
-   "published": "2026-12-17T13:15:00+00:00"
   },
   {
    "title": "Coby Bryant has INT on first day as Bears open his 21-day practice window to return from IR",
