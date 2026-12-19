@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-19",
+  "dateLabel": "Saturday, December 19, 2026",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2026-12-19T14:39:28Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~1 day ago",
+      "empty": false,
+      "kicker": "Prior-day market scorecard",
+      "subline": "Friday, December 18, 2026 close — a third straight day of gains as consumer sentiment hit a 10-month high and Anthropic shares hit a record.",
+      "indices": [
+        { "name": "S&P 500", "close": "7,301.33", "change": "+104.73", "changePct": "+1.46%", "sixMo": "-2.7%" },
+        { "name": "Dow", "close": "49,574.63", "change": "+600.84", "changePct": "+1.23%", "sixMo": "-3.9%" },
+        { "name": "Nasdaq", "close": "24,888.18", "change": "+468.00", "changePct": "+1.92%", "sixMo": "-6.1%" }
+      ],
+      "body": "Wall Street extended its rally for a third straight session, carried mostly by momentum rather than a single catalyst; Anthropic shares closed at a record $155.07, up almost 12% and above a $2 trillion market cap, while Micron fell about 6% on guidance that disappointed despite revenue up 360% year over year.",
+      "source": "CEO Economy",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "~3 days ago",
+      "empty": false,
+      "headline": "Canada's spy chief says Toronto shootings at a US consulate and synagogues bear Iran's 'hallmarks'",
+      "body": "CSIS Director Dan Rogers said in Canada's annual national security address that gunfire at the US consulate in Toronto and attacks on synagogues and Jewish-owned businesses bear the hallmarks of Iranian tradecraft using criminal proxies; Prime Minister Mark Carney warned Iran to 'cease and desist,' and Canadian authorities are working with the FBI to identify who commissioned the attacks.",
+      "source": "The Boston Globe",
+      "url": "https://www.bostonglobe.com/2026/12/16/world/canada-spy-chief-iran-us-consulate-synagogues-shootings/"
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "House committee urges faster Taiwan arms deliveries and a permanent US Army training presence",
+      "body": "The House Select Committee on the Strategic Competition with the Chinese Communist Party's report, 'Ten Recommendations for Taiwan: Operationalizing Deterrence,' flags a $31.72 billion US arms-sales backlog to Taiwan and calls for splitting deliveries into smaller shipments, a permanent Army rotational training presence, joint drone development with Japan and Ukraine, and a western Pacific shipping-protection coalition modeled on lessons from the Strait of Hormuz crisis.",
+      "source": "Taipei Times",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/19/2003869727"
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "~today",
+      "empty": false,
+      "headline": "Iran claims mines hit two more tankers near Strait of Hormuz as UK monitor logs a surge in attacks",
+      "body": "Iran's Revolutionary Guard navy said two more oil tankers caught fire Saturday after striking mines near the Strait of Hormuz, extending claimed strikes on vessels it accuses of illicit ship-to-ship transfers; the claims are unverified independently, but the UK Maritime Trade Operations agency logged eight separate attack notices in the strait over just two days this week, and US Central Command says it has escorted roughly 4,500 vessels through the waterway in recent months without adding further military support.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "Lockheed Martin to build a unified battle-management 'brain' for Guam's air and missile defenses",
+      "body": "The Army's Guam Defense System Joint Program Office awarded Lockheed Martin an Other Transaction Agreement worth $34 million in year one, with a potential $135 million over five years, to prototype a Battle Manager Suite linking 22 separate Army, Navy, Air Force, Space Force and Missile Defense Agency systems — including Aegis Guam, THAAD and IBCS — into one command-and-control backbone meant to speed decisions against missile threats in the Pacific.",
+      "source": "Lockheed Martin",
+      "url": "https://news.lockheedmartin.com/2026-12-17-Lockheed-Martin-Awarded-Contract-for-Guam-Defense-System-Battle-Management-Suite-Prototype"
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Anthropic to block Claude from helping with AI pretraining research, delays its next big training run",
+      "body": "Anthropic said Friday its next Opus model will refuse requests involving pretraining — training data, tokenizers, architectures, optimizers and scaling — to slow the spread of 'compute multiplier' techniques that let others train powerful models with less hardware; the company has also pushed back its next major pretraining run by at least six weeks and is testing a 14-day wait before using any new model to help build its successor.",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077"
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "Bears rule out four, including TE Colston Loveland, for Saturday's game at Buffalo",
+      "body": "Chicago ruled out tight end Colston Loveland (knee), offensive tackle Ozzy Trapilo (foot), safety Cam Lewis (ankle) and cornerback Clark Phillips III (knee), while DE Austin Booker, S Coby Bryant and TE Hayden Large are questionable and RB D'Andre Swift carries no designation after a full week of practice.",
+      "source": "Chicago Bears",
+      "url": "https://www.chicagobears.com/news/injury-update-4-players-out-for-saturday-night-s-game-in-buffalo"
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Hendrick Motorsports reveals William Byron's 2027 Valvoline paint scheme with new crew chief",
+      "body": "The No. 24 Chevrolet's new look adds neon yellow numbers — a color Hendrick is using across its whole 2027 Cup lineup — to Byron's familiar red-white-and-blue Valvoline scheme, which will serve as primary sponsor for six Cup races next season, double its previous count; the reveal comes alongside Byron's previously announced pairing with new crew chief Adam Wall after Rudy Fugle moved to Alex Bowman's team.",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nascar/articles/william-byron-2027-valvoline-chevy-231000372.html"
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "byFaith previews Milwaukee as host of the PCA's 2027 General Assembly",
+      "body": "A Dec. 18 byFaith feature notes Milwaukee will host the PCA General Assembly June 14-18, 2027 — its first time hosting the gathering — and highlights Wisconsin Presbytery's culture of church planting and developing native pastors in a region where PCA and other Reformed churches make up under 1% of the population against a Catholic and Lutheran backdrop.",
+      "source": "byFaith",
+      "url": "https://byfaithonline.com/8-facts-about-milwaukee/"
+    }
+  ]
+}
