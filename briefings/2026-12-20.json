@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-20",
+  "dateLabel": "Sunday, December 20, 2026",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2026-12-20T14:55:19Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~2 days ago",
+      "empty": false,
+      "kicker": "Prior-day market scorecard",
+      "subline": "Friday, December 18, 2026 close — a third straight day of gains capped Wall Street's best week since late October.",
+      "indices": [
+        { "name": "S&P 500", "close": "7,301.33", "change": "+104.73", "changePct": "+1.46%", "sixMo": "-2.7%" },
+        { "name": "Dow", "close": "49,574.63", "change": "+600.84", "changePct": "+1.23%", "sixMo": "-3.9%" },
+        { "name": "Nasdaq", "close": "24,888.18", "change": "+468.00", "changePct": "+1.92%", "sixMo": "-6.1%" }
+      ],
+      "body": "For the week the S&P 500 rose about 3% and the Nasdaq roughly 5%, moving the index back out of correction territory, while the VIX closed at its lowest level since October 29; Anthropic shares finished the week at a record $155.07, above a $2 trillion market cap, and Micron fell about 6% on guidance that disappointed despite revenue up 360% year over year.",
+      "source": "The Associated Press",
+      "url": "https://www.thestar.com.my/news/world/2026/12/19/us-stocks-close-higher-extending-rebound-for-3rd-session"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "~3 days ago",
+      "empty": false,
+      "headline": "Trump fires deputy UN ambassador Tammy Bruce amid turmoil at the US mission",
+      "body": "Trump dismissed Bruce as deputy US ambassador to the UN after she accused Ambassador Mike Waltz of retaliating against her when she raised concerns about conduct at the mission, including allegations of verbal abuse and mismanagement; Waltz is set to become White House press secretary in the new year, leaving Trump to arrange interim oversight of the mission while he picks a permanent ambassador.",
+      "source": "The Boston Globe",
+      "url": "https://www.bostonglobe.com/2026/12/17/nation/trump-fires-tammy-bruce-deputy-un-ambassador/"
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "Taiwan logs PLA aircraft, navy and coast guard activity around the island",
+      "body": "Taiwan's Ministry of National Defense said it detected three PLA aircraft sorties, six PLA Navy vessels and one China Coast Guard ship operating around the island in the 24 hours to Friday morning local time, part of the steady day-to-day military pressure Taipei tracks even as Beijing and Washington avoid a new flashpoint.",
+      "source": "Taiwan Ministry of National Defense",
+      "url": "https://www.defconlevel.com/alert/2026-12-18-3-sorties-of-pla-aircraft-6-plan-vessels-and-1-official-ship-operating-around-taiwan-detected-up-until-6-a-m-utc-8-today"
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "Cuba says it has updated plans for a possible US air strike as Washington's pressure campaign mounts",
+      "body": "Addressing Cuba's National Assembly, Gen. Roberto Legra Sotolongo, first deputy defense minister, said Havana has revised contingency plans for potential limited US air strikes and measures to relocate people near possible targets, citing a rise in US reconnaissance flights near the island since February; the Pentagon has separately said no military operation against Cuba has been ordered, even as it prepares to send additional troops to Guantanamo Bay for training exercises.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts"
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "~3 days ago",
+      "empty": false,
+      "headline": "Pentagon expands Hermeus contract to $1.15 billion for hypersonic aircraft testing",
+      "body": "The Defense Innovation Unit added roughly $921 million to its contract with Hermeus, raising its ceiling to about $1.15 billion through 2030, to continue developing and testing the company's Quarterhorse high-speed drone and lay groundwork for its planned hypersonic Darkhorse aircraft, including releasing payloads at high speed and maturing autonomous flight.",
+      "source": "AIN Online",
+      "url": "https://www.ainonline.com/aviation-news/defense/2026-12-17/pentagon-expands-hermeus-work-high-speed-aircraft"
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The most substantive Anthropic news in the window — Friday's move to block Claude from helping with AI pretraining research — was already covered in yesterday's brief; no new, non-duplicate item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Chicago's injury report for Saturday night's game at Buffalo was already covered in yesterday's brief; no new roster, injury or front-office news from an allowlisted outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Coverage remains limited to the already-reported 2027 Valvoline paint scheme and crew-chief change; no new, non-spoiler item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The recent byFaith features on Milwaukee's 2027 General Assembly and Utah church plants were already reported in the past two briefs; no new, non-duplicate item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    }
+  ]
+}
