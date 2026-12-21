@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-21T17:03:57+00:00",
+ "generated": "2026-12-21T23:42:38+00:00",
  "count": 40,
- "withImage": 36,
+ "withImage": 37,
  "bearsDay": false,
  "nascarDay": true,
  "sources": [
@@ -12,14 +12,342 @@
   "Fox News",
   "Heavy.com",
   "Hendrick Motorsports",
-  "NWI Times",
   "RacingNews.co",
   "TechCrunch",
   "The War Zone",
-  "USNI News",
-  "Yahoo Sports"
+  "USNI News"
  ],
  "items": [
+  {
+   "title": "Suspected illegal aliens storm wealthy beach town amid wave of smuggling busts off coast",
+   "url": "https://www.foxnews.com/us/suspected-illegal-aliens-storm-wealthy-beach-town-amid-wave-smuggling-busts-coast",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "Eyewitness video shows a suspected smuggling panga speeding through surfers before slamming sideways onto the sand at Cardiff-by-the-Sea, California.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/cbp-ca-smuggling-boat-bust.jpg?ve=1&tl=1",
+   "age": "just now",
+   "published": "2026-12-22T13:00:15+00:00"
+  },
+  {
+   "title": "Michigan’s Bryce Underwood disaster proves even the fattest NIL checks can’t buy a franchise quarterback",
+   "url": "https://www.foxnews.com/outkick-sports/michigans-bryce-underwood-disaster-proves-even-fattest-nil-checks-cant-buy-franchise-quarterback",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "Bryce Underwood s costly NIL gamble in Ann Arbor fizzled after 17 TDs and 16 picks over two seasons, and Michigan now has money for the portal.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/1200/675/bryce-underwood-michigan-oklahoma-football.jpg?ve=1&tl=1",
+   "age": "9m ago",
+   "published": "2026-12-21T23:33:24+00:00"
+  },
+  {
+   "title": "Nike ends lifetime deal with Kevin Durant",
+   "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108575804-1797890285749-gettyimages-2309979451-kdr_2307_knk4eblg.jpeg?v=1797890321&amp;w=1920&amp;h=1080",
+   "age": "28m ago",
+   "published": "2026-12-21T23:13:58+00:00"
+  },
+  {
+   "title": "Skillman Sworn in as Vice Chief of Naval Operations",
+   "url": "https://news.usni.org/2026/12/21/skillman-sworn-in-as-vice-chief-of-naval-operations",
+   "source": "USNI News",
+   "group": "USNI News",
+   "topic": "defense",
+   "summary": "Adm. Brad Skillman was sworn in as the Navy s second-highest-ranking officer in a ceremony on Sunday. Skillman was confirmed by the Senate in an early Sunday morning vot…",
+   "image": "https://news.usni.org/wp-content/uploads/2026/12/10170860-scaled.jpg",
+   "age": "34m ago",
+   "published": "2026-12-21T23:08:16+00:00"
+  },
+  {
+   "title": "Dramatic dashcam shows off-duty sergeant rush to extinguish fire, saving family home and dog",
+   "url": "https://www.foxnews.com/us/dramatic-dashcam-shows-off-duty-sergeant-rush-extinguish-fire-saving-family-home-dog",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "Dashcam video captures Tennessee Sgt. Domenico Buffa dousing flames from a wood-burning furnace, saving a house and dog days before Christmas.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/tennessee-police-sergeant-domenico-buffa-house-fire-1.png?ve=1&tl=1",
+   "age": "55m ago",
+   "published": "2026-12-21T22:47:22+00:00"
+  },
+  {
+   "title": "Illinois school district defied dad's request over daughter's name, told staff to ignore him: lawsuit",
+   "url": "https://www.foxnews.com/media/illinois-school-district-defied-dads-request-daughters-name-told-staff-ignore-him-lawsuit",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "An Illinois father alleges a school district ignored his request to use only his daughter s given name and socially transitioned her without parental consent.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Joseph-Lumsden-1.jpg?ve=1&tl=1",
+   "age": "58m ago",
+   "published": "2026-12-21T22:44:31+00:00"
+  },
+  {
+   "title": "Nike terminates NBA Legend Kevin Durant's lifetime partnership in shocking move",
+   "url": "https://www.foxnews.com/outkick-sports/nike-terminates-nba-legend-kevin-durant-lifetime-partnership-shocking-move-report",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "Nike allegedly cut ties with NBA superstar Kevin Durant over his investment in Futures League, a direct competitor of Nike s youth basketball leagues",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/01/1200/675/kevin-durant-nba-houston-rockets.jpg?ve=1&tl=1",
+   "age": "1h ago",
+   "published": "2026-12-21T22:39:49+00:00"
+  },
+  {
+   "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+   "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+   "source": "Ars Technica",
+   "group": "Ars Technica",
+   "topic": "ai",
+   "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-1152x648.png",
+   "age": "1h ago",
+   "published": "2026-12-21T22:11:56+00:00"
+  },
+  {
+   "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108550584-1794519112118-gettyimages-2297269641-TRUMP_TECH_AI.jpeg?v=1797890874&amp;w=1920&amp;h=1080",
+   "age": "1h ago",
+   "published": "2026-12-21T22:08:11+00:00"
+  },
+  {
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "source": "TechCrunch",
+   "group": "TechCrunch",
+   "topic": "ai",
+   "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own mak…",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/02/GettyImages-1930518491.jpg?resize=1200,800",
+   "age": "1h ago",
+   "published": "2026-12-21T21:55:48+00:00"
+  },
+  {
+   "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+   "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+   "source": "TechCrunch",
+   "group": "TechCrunch",
+   "topic": "ai",
+   "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_5360.jpeg?resize=1200,900",
+   "age": "1h ago",
+   "published": "2026-12-21T21:46:02+00:00"
+  },
+  {
+   "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+   "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+   "source": "Ars Technica",
+   "group": "Ars Technica",
+   "topic": "ai",
+   "summary": "Developers are turning free data export into shareable cards.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg",
+   "age": "1h ago",
+   "published": "2026-12-21T21:44:38+00:00"
+  },
+  {
+   "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+   "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+   "source": "TechCrunch",
+   "group": "TechCrunch",
+   "topic": "ai",
+   "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth…",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Relaxed-Lounge-Chair-Break.jpeg?w=1080",
+   "age": "2h ago",
+   "published": "2026-12-21T21:41:00+00:00"
+  },
+  {
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "source": "TechCrunch",
+   "group": "TechCrunch",
+   "topic": "ai",
+   "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Wschod_slonca_nad_Kanalem_Laczanskim_w_Brzeznicy_20211009_0711_3152.jpg?resize=1200,801",
+   "age": "2h ago",
+   "published": "2026-12-21T21:35:40+00:00"
+  },
+  {
+   "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+   "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+   "source": "TechCrunch",
+   "group": "TechCrunch",
+   "topic": "ai",
+   "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern veh…",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/05/slate-auto-suv.jpg?resize=1200,800",
+   "age": "2h ago",
+   "published": "2026-12-21T21:31:09+00:00"
+  },
+  {
+   "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+   "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+   "source": "Ars Technica",
+   "group": "Ars Technica",
+   "topic": "ai",
+   "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/doctordoom19-1152x648-1797796817.jpg",
+   "age": "2h ago",
+   "published": "2026-12-21T21:31:05+00:00"
+  },
+  {
+   "title": "Carrier Tracker December 21, 2026: USS George H.W. Bush’s Middle East Combat Deployment Extended",
+   "url": "https://www.twz.com/sea/carrier-tracker-december-21-2026-uss-george-h-w-bushs-middle-east-combat-deployment-extended",
+   "source": "The War Zone",
+   "group": "The War Zone",
+   "topic": "defense",
+   "summary": "The third extension puts the carrier on pace to potentially break the 326-day deployment record set by USS Gerald R. Ford in May. The post Carrier Tracker December 21, 2…",
+   "image": "https://www.twz.com/wp-content/uploads/2026/12/TWZ-Aircraft-Carrier-Fleet-Tracker-As-Of-December-21-2026.png?quality=85",
+   "age": "2h ago",
+   "published": "2026-12-21T21:10:18+00:00"
+  },
+  {
+   "title": "When AI can outthink us, what still makes humans special?",
+   "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+   "source": "Ars Technica",
+   "group": "Ars Technica",
+   "topic": "ai",
+   "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Candid_Meghan-Sullivan-1152x648.jpg",
+   "age": "2h ago",
+   "published": "2026-12-21T21:08:03+00:00"
+  },
+  {
+   "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+   "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108572265-17974387882026-12-16t163033z_1207300322_rc219pay2uiv_rtrmadp_0_usa-stocks.jpeg?v=1797438849&amp;w=1920&amp;h=1080",
+   "age": "2h ago",
+   "published": "2026-12-21T21:07:17+00:00"
+  },
+  {
+   "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+   "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108551965-1794838276373-gettyimages-2305307388-vcg111682496861.jpeg?v=1794838318&amp;w=1920&amp;h=1080",
+   "age": "2h ago",
+   "published": "2026-12-21T21:04:44+00:00"
+  },
+  {
+   "title": "US House adopts ban on prediction markets for war and terrorism",
+   "url": "https://www.defensenews.com/congress/2026/12/21/us-house-adopts-ban-on-prediction-markets-for-war-and-terrorism/",
+   "source": "Defense News",
+   "group": "Defense News",
+   "topic": "defense",
+   "summary": "If signed into law, the legislation would impose blanket prohibitions on some of the most controversial prediction markets without addressing markets for sports.",
+   "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-21T201913Z_2_LYNXMPEMBK1LM_RTROPTP_4_USA-CONGRESS-DEATH-BETS.jpg",
+   "age": "2h ago",
+   "published": "2026-12-21T20:53:35+00:00"
+  },
+  {
+   "title": "Robots build solar farms as US solar power growth faces labor shortage",
+   "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+   "source": "Ars Technica",
+   "group": "Ars Technica",
+   "topic": "ai",
+   "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg",
+   "age": "3h ago",
+   "published": "2026-12-21T20:29:59+00:00"
+  },
+  {
+   "title": "Cyber operations take a higher-profile role as Pentagon pursues bigger outcomes: 2026 in review",
+   "url": "https://breakingdefense.com/2026/12/cyber-operations-take-a-higher-profile-role-as-pentagon-pursues-bigger-outcomes-2026-in-review/",
+   "source": "Breaking Defense",
+   "group": "Breaking Defense",
+   "topic": "defense",
+   "summary": "Top Pentagon officials went out of their way to highlight advances in cyber coordination and cyber s role in operations over the last year.",
+   "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2024/10/241017_DVIDS_soldier_computers_7758907-scaled-e1729191253630-1024x577.jpg",
+   "age": "3h ago",
+   "published": "2026-12-21T20:00:00+00:00"
+  },
+  {
+   "title": "Ukraine Has Kamikaze Drones With Warheads Designed Specifically To Sever The Kerch Bridge",
+   "url": "https://www.twz.com/news-features/ukraine-has-kamikaze-drones-with-warheads-designed-specifically-to-sever-the-kerch-bridge",
+   "source": "The War Zone",
+   "group": "The War Zone",
+   "topic": "defense",
+   "summary": "Ukraine's Fire Point tested drones with the new warheads against full-scale targets built using actual Kerch Bridge design documents. The post Ukraine Has Kamikaze Drone…",
+   "image": "https://www.twz.com/wp-content/uploads/2026/12/drones-with-special-warheads-kerch-bridge-strikes.jpg?quality=85",
+   "age": "3h ago",
+   "published": "2026-12-21T19:56:33+00:00"
+  },
+  {
+   "title": "Chinese Carrier Liaoning Wraps Record-Breaking Patrol",
+   "url": "https://news.usni.org/2026/12/21/chinese-carrier-liaoning-wraps-record-breaking-patrol",
+   "source": "USNI News",
+   "group": "USNI News",
+   "topic": "defense",
+   "summary": "The People’s Liberation Army Navy (PLAN) Liaoning Carrier Strike Group (CSG) returned to its homeport of Qingdao, China on Monday after conducting a record-breaking two-…",
+   "image": "https://news.usni.org/wp-content/uploads/2026/12/liaononing_.jpeg",
+   "age": "4h ago",
+   "published": "2026-12-21T18:47:47+00:00"
+  },
+  {
+   "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
+   "url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "Timothée Chalamet pushed for AI guardrails during his final moments guest hosting 'SNL.' Democrats took the moment to speak out.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108109123-1740757749271-gettyimages-2201402825-AFP_36YN7YR.jpeg?v=1797878315&amp;w=1920&amp;h=1080",
+   "age": "4h ago",
+   "published": "2026-12-21T18:45:08+00:00"
+  },
+  {
+   "title": "B-21 Raider A “Medium-Range Bomber” According To Ex-Secretary Of Air Force Frank Kendall",
+   "url": "https://www.twz.com/air/b-21-raider-a-medium-range-bomber-according-to-ex-secretary-of-air-force-frank-kendall",
+   "source": "The War Zone",
+   "group": "The War Zone",
+   "topic": "defense",
+   "summary": "The ex-SECAF who had a direct hand in the B-21's development says we should be buying more than the 100 planned. The post B-21 Raider A Medium-Range Bomber According To …",
+   "image": "https://www.twz.com/wp-content/uploads/2026/12/B21-refueling-copy.jpg?quality=85",
+   "age": "5h ago",
+   "published": "2026-12-21T18:15:01+00:00"
+  },
+  {
+   "title": "US Navy’s MQ-25A Stingray flies nearly 900 miles nonstop for first ferry flight",
+   "url": "https://www.defensenews.com/industry/techwatch/2026/12/21/us-navys-mq-25a-stingray-flies-nearly-900-miles-nonstop-for-first-ferry-flight/",
+   "source": "Defense News",
+   "group": "Defense News",
+   "topic": "defense",
+   "summary": "The U.S. Navy’s MQ-25A Stingray has notched another milestone, completing its first ferry flight on Dec. 20, the sea service announced.",
+   "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/10171797.jpg",
+   "age": "5h ago",
+   "published": "2026-12-21T18:02:39+00:00"
+  },
+  {
+   "title": "USNI News Fleet and Marine Tracker: Dec. 21, 2026",
+   "url": "https://news.usni.org/2026/12/21/usni-news-fleet-and-marine-tracker-dec-21-2026",
+   "source": "USNI News",
+   "group": "USNI News",
+   "topic": "defense",
+   "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Dec. 21, 2026, based on Navy…",
+   "image": "https://news.usni.org/wp-content/uploads/2026/12/FT_12_21_26.jpg",
+   "age": "5h ago",
+   "published": "2026-12-21T18:00:43+00:00"
+  },
+  {
+   "title": "US troops on frontline with China step up training to repair runways under fire",
+   "url": "https://www.defensenews.com/global/asia-pacific/2026/12/21/us-troops-on-frontline-with-china-step-up-training-to-repair-runways-under-fire/",
+   "source": "Defense News",
+   "group": "Defense News",
+   "topic": "defense",
+   "summary": "U.S. airmen and their allies trained to rapidly repair runways during drills across Japan in October, practicing the skills needed to revive airfields after attacks by C…",
+   "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/10051365.jpg",
+   "age": "6h ago",
+   "published": "2026-12-21T17:29:28+00:00"
+  },
   {
    "title": "Sabotage, drones and Europe’s changing defense posture: 2026 in review",
    "url": "https://breakingdefense.com/2026/12/sabotage-drones-and-europes-changing-defense-posture-2026-in-review/",
@@ -28,52 +356,8 @@
    "topic": "defense",
    "summary": "The Beastie Boys, an American hip-hop group, likely didn t realize their 1994 song Sabotage would become one of Europe s defining themes 32 years later.",
    "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/10/EU-flag-e1790968111975.png",
-   "age": "3m ago",
+   "age": "6h ago",
    "published": "2026-12-21T17:00:00+00:00"
-  },
-  {
-   "title": "Earendil releases Pi Roam, an open-source agentic operating system",
-   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-   "source": "TechCrunch",
-   "group": "TechCrunch",
-   "topic": "ai",
-   "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650",
-   "age": "3m ago",
-   "published": "2026-12-21T17:00:00+00:00"
-  },
-  {
-   "title": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
-   "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108572265-17974387882026-12-16t163033z_1207300322_rc219pay2uiv_rtrmadp_0_usa-stocks.jpeg?v=1797438849&amp;w=1920&amp;h=1080",
-   "age": "8m ago",
-   "published": "2026-12-21T16:55:44+00:00"
-  },
-  {
-   "title": "We may have spotted a cluster of the Universe's first stars",
-   "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
-   "source": "Ars Technica",
-   "group": "Ars Technica",
-   "topic": "ai",
-   "summary": "The earliest stars were built with little beyond hydrogen and helium.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/image-1-1152x648-1797870471.jpeg",
-   "age": "9m ago",
-   "published": "2026-12-21T16:54:31+00:00"
-  },
-  {
-   "title": "Reporter's Notebook: How Republican rebellions defined Mike Johnson’s speakership",
-   "url": "https://www.foxnews.com/politics/reporters-notebook-how-republican-rebellions-defined-mike-johnsons-speakership",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "House Speaker Mike Johnson has lost 12 rule votes in three-plus years as rank-and-file Republicans feel emboldened to challenge leadership on the floor.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/07/1200/675/Mike-Johnson-July-conference.jpg?ve=1&tl=1",
-   "age": "13m ago",
-   "published": "2026-12-21T16:50:12+00:00"
   },
   {
    "title": "US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
@@ -83,184 +367,19 @@
    "topic": "defense",
    "summary": "Among the first actions Sen. Chris Coons plans as the new chair of the U.S. Senate Foreign Relations Committee is a hard look at the U.S. war with Iran.",
    "image": "https://one.sightlinemg.com/wp-content/uploads/2026/10/2026-10-08T190932Z_264696183_RC27ZNAFGLST_RTRMADP_3_USA-MILITARY-CONDITIONS-USS-LINCOLN.JPG.jpg",
-   "age": "13m ago",
+   "age": "6h ago",
    "published": "2026-12-21T16:50:03+00:00"
   },
   {
-   "title": "Mom’s insanity verdict sparks Lindsay Clancy comparison from her defense lawyer",
-   "url": "https://www.foxnews.com/us/moms-insanity-verdict-sparks-lindsay-clancy-comparison-defense-lawyer",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Andrea Faust s attorney says her Durham insanity verdict is eerily similar to Lindsay Clancy s case and hopes Clancy wins the same outcome in 2027.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/Lindsay-Clancy-Andrea-Faust.jpg?ve=1&tl=1",
-   "age": "15m ago",
-   "published": "2026-12-21T16:48:07+00:00"
-  },
-  {
-   "title": "Defense bill stalls in Senate, leaving it for Democratic-controlled Congress",
-   "url": "https://www.defensenews.com/congress/budget/2026/12/21/defense-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress/",
-   "source": "Defense News",
-   "group": "Defense News",
-   "topic": "defense",
-   "summary": "Congress appears poised to break its 65-year streak of passing an annual defense policy bill that sets military pay raises and allocates funds for weapons development.",
-   "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-21T111517Z_3_LYNXMPEMBJ04P_RTROPTP_4_USA-CONGRESS.jpg",
-   "age": "16m ago",
-   "published": "2026-12-21T16:47:55+00:00"
-  },
-  {
-   "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
-   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-   "source": "TechCrunch",
-   "group": "TechCrunch",
-   "topic": "ai",
-   "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human …",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2170386424.jpg?w=1024",
-   "age": "21m ago",
-   "published": "2026-12-21T16:42:11+00:00"
-  },
-  {
-   "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-   "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108551964-1794838272958-gettyimages-2305307386-vcg111682496860.jpeg?v=1794838318&amp;w=1920&amp;h=1080",
-   "age": "29m ago",
-   "published": "2026-12-21T16:34:10+00:00"
-  },
-  {
-   "title": "Idaho student massacre survivor scores legal victory in fight to keep face hidden in police video",
-   "url": "https://www.foxnews.com/us/idaho-student-massacre-survivor-scores-legal-victory-fight-keep-face-hidden-police-video",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Dylan Mortensen, who saw a masked man during the University of Idaho murders, joined a public records lawsuit as a judge weighs police video releases.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/07/1200/675/Bryan-Kohberger-True-Crime.jpg?ve=1&tl=1",
-   "age": "31m ago",
-   "published": "2026-12-21T16:32:11+00:00"
-  },
-  {
-   "title": "WWE star Jade Cargill sends direct warning to critics who come after her family",
-   "url": "https://www.foxnews.com/outkick-sports/wwe-star-jade-cargill-sends-direct-warning-critics-come-after-her-family",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "WWE star Jade Cargill says she will sue fans who attack her family, warning on X that criticism of her on-screen character has crossed a serious line.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/jade-cargill-smackdown-corpus-christi-1.jpg?ve=1&tl=1",
-   "age": "38m ago",
-   "published": "2026-12-21T16:24:58+00:00"
-  },
-  {
-   "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-   "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108567448-17968383262026-12-09t174350z_1464355583_rc2g4pabqaul_rtrmadp_0_usa-rubio.jpeg?v=1796838368&amp;w=1920&amp;h=1080",
-   "age": "1h ago",
-   "published": "2026-12-21T16:02:38+00:00"
-  },
-  {
-   "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
-   "url": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
-   "source": "Ars Technica",
-   "group": "Ars Technica",
-   "topic": "ai",
-   "summary": "600 kW fast-charging, axial flux motors, active aero, and F1 battery tech.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/MAS21034-1152x648.jpg",
-   "age": "1h ago",
-   "published": "2026-12-21T16:00:33+00:00"
-  },
-  {
-   "title": "American Rheinmetall, Port Tampa Bay unveil frigate shipyard partnership",
+   "title": "American Rheinmetall, Turkish firm Desan offer competing frigate shipyard plans",
    "url": "https://breakingdefense.com/2026/12/american-rheinmetall-port-tampa-bay-unveil-frigate-shipyard-partnership/",
    "source": "Breaking Defense",
    "group": "Breaking Defense",
    "topic": "defense",
    "summary": "Rheinmetall unveiled the design for the frigate in August for a “procurement project” in North America.",
    "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/08/Capture-decran-le-2026-08-03-a-16.54.25-1024x565.png",
-   "age": "1h ago",
+   "age": "8h ago",
    "published": "2026-12-21T15:38:03+00:00"
-  },
-  {
-   "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
-   "url": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/",
-   "source": "Ars Technica",
-   "group": "Ars Technica",
-   "topic": "ai",
-   "summary": "A grueling race of almost 5,000 miles is just the thing to forget F1 misery.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMR-Dreadnought-1-1152x648.jpg",
-   "age": "1h ago",
-   "published": "2026-12-21T15:19:10+00:00"
-  },
-  {
-   "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
-   "url": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "A trader who made $300 million timing the stock-market low in March is now sizing up another monster trade for a potential billion-dollar payoff.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108575469-1797865272594-gettyimages-2310363950-AFP_E36E697.jpeg?v=1797865326&amp;w=1920&amp;h=1080",
-   "age": "1h ago",
-   "published": "2026-12-21T15:09:00+00:00"
-  },
-  {
-   "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
-   "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
-   "source": "TechCrunch",
-   "group": "TechCrunch",
-   "topic": "ai",
-   "summary": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT T data breaches in 2024.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/att-building-549322663.jpg?resize=1200,799",
-   "age": "2h ago",
-   "published": "2026-12-21T14:56:40+00:00"
-  },
-  {
-   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-   "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-   "source": "TechCrunch",
-   "group": "TechCrunch",
-   "topic": "ai",
-   "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/lifestyle-01.jpg?resize=1200,675",
-   "age": "2h ago",
-   "published": "2026-12-21T14:52:36+00:00"
-  },
-  {
-   "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
-   "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/",
-   "source": "Ars Technica",
-   "group": "Ars Technica",
-   "topic": "ai",
-   "summary": "New guidelines place greater emphasis on preventing cardiovascular disease throughout life.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193239681-1152x648.jpg",
-   "age": "2h ago",
-   "published": "2026-12-21T14:41:07+00:00"
-  },
-  {
-   "title": "Republican senator on what scuttled a top Army nomination: ‘Congress is tired of the Pete Hegseth show’",
-   "url": "https://www.defensenews.com/video/2026/12/21/republican-senator-on-what-scuttled-a-top-army-nomination-congress-is-tired-of-the-pete-hegseth-show/",
-   "source": "Defense News",
-   "group": "Defense News",
-   "topic": "defense",
-   "summary": "Sen. Thom Tillis, R-N.C., says an Army nominee was blocked to thwart Pete Hegseth’s priorities, and weighs in on whether Democrats should impeach the defense secretary.",
-   "image": "https://cdn.jwplayer.com/videos/KwQpyZlA-5ZsksG4j.mp4",
-   "age": "2h ago",
-   "published": "2026-12-21T14:36:40+00:00"
-  },
-  {
-   "title": "Pentagon investigates housing concerns | MOAA Headlines",
-   "url": "https://www.defensenews.com/video/2026/12/21/pentagon-investigates-housing-concerns-moaa-headlines/",
-   "source": "Defense News",
-   "group": "Defense News",
-   "topic": "defense",
-   "summary": "An investigation and lawsuit put the spotlight on maintenance at military housing locations, and holiday scams lurk in the seasonal rush in this week’s MOAA headlines.",
-   "image": "https://cdn.jwplayer.com/videos/QwRLIfcQ-5ZsksG4j.mp4",
-   "age": "2h ago",
-   "published": "2026-12-21T14:36:29+00:00"
   },
   {
    "title": "Senate clears top defense nominees, including Navy No. 2 and first ever International Armaments boss",
@@ -270,19 +389,8 @@
    "topic": "defense",
    "summary": "Nominees for the Army Chief of Staff, NORTHCOM and Navy Secretary were not included in the large vote.",
    "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261217_DVIDS_zimmerman_helo_9399576-scaled-e1797528453881-1024x576.jpg",
-   "age": "2h ago",
+   "age": "9h ago",
    "published": "2026-12-21T14:15:09+00:00"
-  },
-  {
-   "title": "Five stories that shaped naval discourse: 2026 in review",
-   "url": "https://breakingdefense.com/2026/12/five-stories-that-shaped-naval-discourse-2026-in-review/",
-   "source": "Breaking Defense",
-   "group": "Breaking Defense",
-   "topic": "defense",
-   "summary": "These are the stories published this year that represent broader themes shaping naval warfare right now, and will continue to remain key issues in the new year.",
-   "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/05/9595353-scaled-e1778620056383-1024x577.jpg",
-   "age": "3h ago",
-   "published": "2026-12-21T14:00:00+00:00"
   },
   {
    "title": "Is This Our First Glimpse Of A New Single-Engine Chinese Fighter? (Updated)",
@@ -292,7 +400,7 @@
    "topic": "defense",
    "summary": "Much is unknown about what appears to be a mysterious new tactical jet, but there are some clear possibilities as to its intended use case. The post Is This Our First Gl…",
    "image": "https://www.twz.com/wp-content/uploads/2026/12/new-chinese-single-engine-fighter.jpg?quality=85",
-   "age": "22h ago",
+   "age": "1d ago",
    "published": "2026-12-20T18:54:33+00:00"
   },
   {
@@ -307,83 +415,6 @@
    "published": "2026-12-20T16:29:04+00:00"
   },
   {
-   "title": "Who’s the real ‘radical’ in this Northwest Indiana religious debate?",
-   "url": "https://nwitimes.com/opinion/columnists/jerry-davich/article_dbabe591-f500-4428-97f1-28ae2c03c748.html",
-   "source": "NWI Times",
-   "group": "NWI Times",
-   "topic": "local",
-   "summary": "Indiana Lt. Gov. Micah Beckwith's harsh rhetoric about Islam sparks a cordial but divisive debate with Northwest Indiana Islamic Center leader Ferass Safadi.",
-   "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/8/9d/89d28486-8b6d-5d4c-9dd9-839341459f4b/6b1ac53e177db.image.jpg?resize=300%2C196",
-   "age": "1d ago",
-   "published": "2026-12-20T14:00:00+00:00"
-  },
-  {
-   "title": "The 12 ways of Christmas in Northwest Indiana: Hometown Holiday Heroes takeaways",
-   "url": "https://nwitimes.com/opinion/columnists/jerry-davich/article_dcbd4c93-e9e0-4a52-9da6-37a8205a2373.html",
-   "source": "NWI Times",
-   "group": "NWI Times",
-   "topic": "local",
-   "summary": "Some of the most meaningful holiday traditions in Northwest Indiana aren't created by major businesses, big organizations or government programs. They're created by ordi…",
-   "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/c/4c/c4c1de0f-5cc1-439a-8dee-06f4f995a41a/6b26d5e9703c3.image.jpg?resize=300%2C310",
-   "age": "1d ago",
-   "published": "2026-12-20T13:15:00+00:00"
-  },
-  {
-   "title": "RICHARD FELDMAN | Cutting anti-tobacco programs is senseless",
-   "url": "https://nwitimes.com/opinion/article_ec380c46-6e3b-45a2-af0b-09a5c9046e6a.html",
-   "source": "NWI Times",
-   "group": "NWI Times",
-   "topic": "local",
-   "summary": "Reducing tobacco use and tobacco-related disease and death is one of America’s greatest public health achievements.",
-   "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/6/69/66924712-0d43-5536-b0d2-284c2890e92b/6462ecd4cd42f.image.jpg?resize=300%2C451",
-   "age": "1d ago",
-   "published": "2026-12-20T12:00:00+00:00"
-  },
-  {
-   "title": "GEORGE GRENCHIK | What's Christmas all about?",
-   "url": "https://nwitimes.com/news/article_5f980eaa-7d11-4d68-8dec-7c838db16d12.html",
-   "source": "NWI Times",
-   "group": "NWI Times",
-   "topic": "local",
-   "summary": "The New Testament of the Bible is devoted to Jesus Christ whose birth is the reason for the Christian holy day of Christmas.",
-   "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/3/dd/3dd382ba-e9e2-11ed-9d74-9f64edd54298/6452ab4df14f0.image.jpg?resize=300%2C400",
-   "age": "1d ago",
-   "published": "2026-12-20T11:45:00+00:00"
-  },
-  {
-   "title": "Sentinel ICBM In The Crosshairs Of Incoming House Armed Services Committee Chair",
-   "url": "https://www.twz.com/nuclear/sentinel-icbm-surging-costs-in-the-crosshairs-of-incoming-house-armed-services-committee-chair",
-   "source": "The War Zone",
-   "group": "The War Zone",
-   "topic": "defense",
-   "summary": "The Pentagon needs to \"take a hard look at what will have to be cut\" to continue with Sentinel, Rep. Adam Smith has warned. The post Sentinel ICBM In The Crosshairs Of I…",
-   "image": "https://www.twz.com/wp-content/uploads/2026/12/sentinel-program-congress-cost-fight-on-the-horizon.jpg?quality=85",
-   "age": "1d ago",
-   "published": "2026-12-19T18:04:16+00:00"
-  },
-  {
-   "title": "Are Russian Logistical Movements Into Its Kaliningrad Exclave A Threat?",
-   "url": "https://www.twz.com/air/are-russian-logistical-movements-into-its-kaliningrad-exclave-a-threat",
-   "source": "The War Zone",
-   "group": "The War Zone",
-   "topic": "defense",
-   "summary": "A surge of Russian cargo flights to Kaliningrad and coordinated ominous messaging from Moscow are raising concerns. The post Are Russian Logistical Movements Into Its Ka…",
-   "image": "https://www.twz.com/wp-content/uploads/2026/12/GettyImages-1036674168.jpg?quality=85",
-   "age": "2d ago",
-   "published": "2026-12-19T02:00:03+00:00"
-  },
-  {
-   "title": "Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week",
-   "url": "https://www.twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-220",
-   "source": "The War Zone",
-   "group": "The War Zone",
-   "topic": "defense",
-   "summary": "As the AI model how we defend ourselves from the AI model. The post Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week appeared first on TWZ.",
-   "image": "https://www.twz.com/wp-content/uploads/2026/12/9379087.jpg?quality=85",
-   "age": "2d ago",
-   "published": "2026-12-18T23:20:00+00:00"
-  },
-  {
    "title": "‘Fulfill the Demands of Our Country’",
    "url": "https://news.usni.org/2026/12/18/fulfill-the-demands-of-our-country",
    "source": "USNI News",
@@ -391,7 +422,7 @@
    "topic": "defense",
    "summary": "NAVAL SUPPORT ACTIVITY HAMPTON ROADS, Va. — It wasn’t long after Adm. Karl Thomas took charge of U.S. Fleet Forces that things started to get busy – real busy. Less than…",
    "image": "https://news.usni.org/wp-content/uploads/2026/11/10081044-scaled.jpg",
-   "age": "2d ago",
+   "age": "3d ago",
    "published": "2026-12-18T22:43:12+00:00"
   },
   {
@@ -402,7 +433,7 @@
    "topic": "defense",
    "summary": "The U.S. Army will oversee a Medium Unmanned Surface Vessel for a 90-day maritime logistics test between ports in the Caribbean, the service announced this week. Saronic…",
    "image": "https://news.usni.org/wp-content/uploads/2026/12/10157892-scaled.jpg",
-   "age": "2d ago",
+   "age": "3d ago",
    "published": "2026-12-18T19:50:53+00:00"
   },
   {
@@ -413,30 +444,8 @@
    "topic": "nascar",
    "summary": "",
    "image": null,
-   "age": "2d ago",
+   "age": "3d ago",
    "published": "2026-12-18T19:21:23+00:00"
-  },
-  {
-   "title": "Attack Boat Arkansas Delivers to Navy, Amphib Harrisburg Completes Acceptance Trails",
-   "url": "https://news.usni.org/2026/12/18/attack-boat-arkansas-delivers-to-the-u-s-navy",
-   "source": "USNI News",
-   "group": "USNI News",
-   "topic": "defense",
-   "summary": "The future USS Arkansas (SSN-800) delivered to the U.S. Navy on Friday, three years behind its original delivery schedule, according to Navy documents. HII’s Newport New…",
-   "image": "https://news.usni.org/wp-content/uploads/2026/12/DCS_26_262_83_cc4d21f042.jpeg",
-   "age": "2d ago",
-   "published": "2026-12-18T18:46:45+00:00"
-  },
-  {
-   "title": "USNI News Western Pacific Pulse: Dec. 18, 2026",
-   "url": "https://news.usni.org/2026/12/18/usni-news-western-pacific-pulse-dec-18-2026",
-   "source": "USNI News",
-   "group": "USNI News",
-   "topic": "defense",
-   "summary": "The following is a summary of major ship movements and exercises in the Western Pacific over the last week. In Yokosuka, Japan U.S. Navy ships returned to their homeport…",
-   "image": "https://news.usni.org/wp-content/uploads/2026/12/10167033-scaled.jpg",
-   "age": "2d ago",
-   "published": "2026-12-18T17:33:02+00:00"
   },
   {
    "title": "2027 NASCAR paint scheme unveil: Check out William Byron's No. 24 Valvoline Chevy from all angles",
@@ -448,17 +457,6 @@
    "image": null,
    "age": "3d ago",
    "published": "2026-12-18T11:26:33+00:00"
-  },
-  {
-   "title": "Hendrick Motorsports Adds a Supercars Name Off the Track—and He Grew Up in Indianapolis",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcENNc0dfSWpxeF84RmlVZ3hkdHVuX0xMRXo5Nkx1Sml0LXFSXzFXcGkyM0J3YzNDTEMxUVU2Q0lrTWwtMnJTQ1VveEU4U0c5bm9iYkhjRnZSUHVKRUVROTVkQ3pZck5idk1fZXdUeGcxT2VPMmRpamFTRnctNnZCVF9FZlgwUWRPYjEyTGlPUnIxamhXNlVyaVdLc3c?oc=5",
-   "source": "Yahoo Sports",
-   "group": "Byron & Hendrick",
-   "topic": "nascar",
-   "summary": "",
-   "image": null,
-   "age": "3d ago",
-   "published": "2026-12-17T20:55:00+00:00"
   }
  ]
 }
