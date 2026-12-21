@@ -1,41 +1,112 @@
 {
- "generated": "2026-12-21T01:24:24+00:00",
+ "generated": "2026-12-21T07:29:20+00:00",
  "count": 40,
- "withImage": 40,
+ "withImage": 36,
  "bearsDay": false,
- "nascarDay": false,
+ "nascarDay": true,
  "sources": [
   "Ars Technica",
   "Breaking Defense",
   "CNBC",
   "Defense News",
+  "EssentiallySports",
   "Fox News",
+  "Heavy.com",
+  "Hendrick Motorsports",
+  "NWI Times",
   "TechCrunch",
   "The War Zone",
-  "USNI News"
+  "USNI News",
+  "Yahoo Sports"
  ],
  "items": [
   {
-   "title": "OpenAI shuts down experimental model after it creates an AI 'daughter,' organizes a wedding",
-   "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+   "title": "War, upsets and upheaval: Defining geopolitical moments of 2026",
+   "url": "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
    "source": "CNBC",
    "group": "CNBC",
    "topic": "markets",
-   "summary": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108360206-1788935108315-gettyimages-2271060387-boivin-notitle260416_npYv5.jpeg?v=1788935125&amp;w=1920&amp;h=1080",
-   "age": "3m ago",
-   "published": "2026-12-21T01:20:40+00:00"
+   "summary": "From the war in Iran to electoral results around the world, here's a look back at the events that have transpired over 2026.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108569854-1797210219577-gettyimages-2305542874-wh_briefing_250_112026.jpeg?v=1797210358&amp;w=1920&amp;h=1080",
+   "age": "6m ago",
+   "published": "2026-12-21T07:22:50+00:00"
   },
   {
-   "title": "C.J. Stroud takes the blame while DeMeco Ryans spreads it, and Texans players notice amid season's struggles",
-   "url": "https://www.foxnews.com/outkick-sports/cj-stroud-takes-blame-demeco-ryans-spreads-texans-players-notice-season-struggles",
+   "title": "Investors are betting on a bond bounce in 2027. Here's why",
+   "url": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "Bond managers say higher yields could boost income in 2027. Two favor five- to seven-year bonds, and easing inflation could lift prices.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108369147-1790647542264-gettyimages-2157278032-dscf6129.jpeg?v=1790647584&amp;w=1920&amp;h=1080",
+   "age": "1h ago",
+   "published": "2026-12-21T06:00:01+00:00"
+  },
+  {
+   "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+   "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108567448-17968383262026-12-09t174350z_1464355583_rc2g4pabqaul_rtrmadp_0_usa-rubio.jpeg?v=1796838368&amp;w=1920&amp;h=1080",
+   "age": "2h ago",
+   "published": "2026-12-21T05:04:04+00:00"
+  },
+  {
+   "title": "Frankie Valli, Four Seasons singer who inspired Jersey Boys, dies at 92",
+   "url": "https://www.foxnews.com/entertainment/frankie-valli-four-seasons-singer-who-inspired-jersey-boys-dies-92",
    "source": "Fox News",
    "group": "Fox News",
    "topic": "world",
-   "summary": "DeMeco Ryans is losing his grip on the Houston Texans as accountability shifts to collective blame, with Bill Belichick speculation looming in Houston.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/demeco-ryans-houston-texans-reliant-stadium.jpg?ve=1&tl=1",
-   "age": "21m ago",
-   "published": "2026-12-21T01:03:20+00:00"
+   "summary": "Frankie Valli battled otosclerosis that left him nearly deaf by the late 1970s, singing live from muscle memory until 1980 surgeries restored his hearing.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/frankie-valli.jpg?ve=1&tl=1",
+   "age": "2h ago",
+   "published": "2026-12-21T04:40:43+00:00"
+  },
+  {
+   "title": "Detroit Lions outlast Minnesota Vikings in battle to stay alive atop competitive NFC North",
+   "url": "https://www.foxnews.com/outkick-sports/detroit-lions-outlast-minnesota-vikings-battle-stay-alive-atop-competitive-nfc-north",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "Jahmyr Gibbs ran for 134 yards and a 53-yard touchdown as the Detroit Lions cracked Brian Flores defense, with seven sacks harassing Kirk Cousins.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/kirk-cousins-dj-wonnum-vikings-lions-fox-news_-1.jpg?ve=1&tl=1",
+   "age": "2h ago",
+   "published": "2026-12-21T04:33:01+00:00"
+  },
+  {
+   "title": "Dan Quinn belongs on the hot seat after Commanders blow another game they had no business losing",
+   "url": "https://www.foxnews.com/outkick-sports/dan-quinn-belongs-hot-seat-commanders-blow-another-game-no-business-losing",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "Is it asking too much of a defensive-minded head coach to protect a seven-point lead at home against Andy Dalton with just over two minutes left?",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/dan-quinn-washington-commanders-fox-news_-1.jpg?ve=1&tl=1",
+   "age": "3h ago",
+   "published": "2026-12-21T03:43:57+00:00"
+  },
+  {
+   "title": "Micah Parsons asked if Caleb Williams is best QB he's faced, gives blunt answer that'll fuel Bears vs Packers",
+   "url": "https://www.foxnews.com/outkick-sports/micah-parsons-asked-if-caleb-williams-best-qb-hes-faced-gives-blunt-answer-fuel-bears-vs-packers",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "Micah Parsons refused to call Caleb Williams the best QB he s faced this year, pointing instead to Josh Allen and the Packers recent loss to the Bills.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/Micah-Parsons-Packers-Lambeau-Field.jpg?ve=1&tl=1",
+   "age": "3h ago",
+   "published": "2026-12-21T03:40:50+00:00"
+  },
+  {
+   "title": "Nvidia customer Megaspeed could face further action in Singapore",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108557352-1795441644995-gettyimages-2304467664-boivin-illustra261113_npoNv.jpeg?v=1795441697&amp;w=1920&amp;h=1080",
+   "age": "3h ago",
+   "published": "2026-12-21T03:38:01+00:00"
   },
   {
    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
@@ -45,74 +116,19 @@
    "topic": "ai",
    "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800",
-   "age": "24m ago",
+   "age": "6h ago",
    "published": "2026-12-21T01:00:00+00:00"
   },
   {
-   "title": "Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops",
-   "url": "https://www.foxnews.com/world/iran-threatens-us-navy-fleet-stark-warning-after-releasing-chilling-gulf-mine-video",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Iranian commander Mostafa Izadi claims U.S. warships are highly vulnerable as drone strikes hit tankers near Basra and mine-laying video airs.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/1200/675/hormuz-irgc-navy-iran.jpg?ve=1&tl=1",
-   "age": "48m ago",
-   "published": "2026-12-21T00:35:48+00:00"
-  },
-  {
-   "title": "Fernando Mendoza's 'miracle' touchdown run should give Raiders fans faith in the team's future",
-   "url": "https://www.foxnews.com/outkick-sports/fernando-mendoza-miracle-touchdown-run-should-give-raiders-fans-faith-teams-future",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Fernando Mendoza broke three tackles on a 56-yard touchdown run against the Denver Broncos, and CBS broadcaster Andrew Catalon had the perfect call.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/fernando-mendoza-touchdown-celebration-raiders-broncos-1.jpg?ve=1&tl=1",
-   "age": "57m ago",
-   "published": "2026-12-21T00:26:48+00:00"
-  },
-  {
-   "title": "NORAD puts Santa Claus on its radar as beloved Christmas Eve military tradition enters its 71st year",
-   "url": "https://www.foxnews.com/us/norad-puts-santa-claus-its-radar-beloved-christmas-eve-military-tradition-enters-its-71st-year",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "NORAD marks its 71st year tracking Santa Claus on Christmas Eve with radar, satellites and fighter aircraft, plus a pointed message about his reindeer.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/norad-santa-tracker-christmas-eve-new-york.png?ve=1&tl=1",
-   "age": "1h ago",
-   "published": "2026-12-21T00:21:51+00:00"
-  },
-  {
-   "title": "Arizona prosecutors seek death penalty after they say first date ended in shallow desert grave",
-   "url": "https://www.foxnews.com/us/arizona-prosecutors-seek-death-penalty-after-say-first-date-ended-shallow-desert-grave",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Domonic Rodolico, accused of killing Arianna Bailey Jones after a date found on social media, could face the death penalty ahead of his October 2028 trial.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/07/1200/675/AZ_desert_murder.png?ve=1&tl=1",
-   "age": "1h ago",
-   "published": "2026-12-21T00:19:15+00:00"
-  },
-  {
-   "title": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
-   "url": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "There are meaningless technical indicators, and there are meaningful ones.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108549236-1794422029821-CNBC_INVSTNG_CLB_BB_110626_0338.JPG?v=1794423061&amp;w=1920&amp;h=1080",
-   "age": "1h ago",
-   "published": "2026-12-20T23:45:53+00:00"
-  },
-  {
-   "title": "SpaceX aborts Starship test flight due to fuel leak",
-   "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108551595-17946921552026-11-14t212643z_1486324575_rc2xnoaitehx_rtrmadp_0_space-spacex-starship.jpeg?v=1794692167&amp;w=1920&amp;h=1080",
-   "age": "2h ago",
-   "published": "2026-12-20T22:39:30+00:00"
+   "title": "“Jeff Gordon Is Not Going Through That Tunnel” – Hendrick Motorsports Star Recalls Texas Security Guard’s Strict Rule",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNLTV1ZzlDdnhSU1kwS0Fzdmt0TXYxWENyUnJVQ1J6VXpQSlludDRNZlo1d1R4bThCRWF6SnpiMF9RT3l2ZjdLR0d2c29NcXJ5dmRZREtmUVZ0dUZrbGc2a1M3RzlkZWN6YlhCNVlLbXIwbG5EU1JEdnM4VFg4SDlaalQwV2ViN2ZjMmstNlhUa1FxQk9OUEctNVhBb0RhLWVJRGZYandpdGg4cmJTR21JYVhPa05HYVVrT0xGY1p2QUVoQTlOYmRVT1ZiZGRQbGFMaEE4UE9kX2JqZ2Job29scTZtd0hfQXhyR0lINFBnUzc?oc=5",
+   "source": "EssentiallySports",
+   "group": "Byron & Hendrick",
+   "topic": "nascar",
+   "summary": "",
+   "image": null,
+   "age": "7h ago",
+   "published": "2026-12-20T23:45:00+00:00"
   },
   {
    "title": "‘Dune’ director says ‘there’s no AI in the film’",
@@ -122,7 +138,7 @@
    "topic": "ai",
    "summary": "\"If it replaces human creativity, then there's a problem.\"",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/dune-part-3.jpg?resize=1200,800",
-   "age": "3h ago",
+   "age": "9h ago",
    "published": "2026-12-20T21:48:42+00:00"
   },
   {
@@ -133,30 +149,8 @@
    "topic": "ai",
    "summary": "The House could take up the bill on Monday.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800",
-   "age": "4h ago",
+   "age": "10h ago",
    "published": "2026-12-20T21:05:06+00:00"
-  },
-  {
-   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-   "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
-   "image": "https://image.cnbcfm.com/api/v1/image/108573833-17975416462026-12-17t210639z_249033300_rc2w9paovus2_rtrmadp_0_usa-trump-epstein.jpeg?v=1797541697&amp;w=1920&amp;h=1080",
-   "age": "5h ago",
-   "published": "2026-12-20T20:06:14+00:00"
-  },
-  {
-   "title": "Anthropic to block Claude from being used to pretrain new AI models",
-   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&amp;w=1920&amp;h=1080",
-   "age": "5h ago",
-   "published": "2026-12-20T19:30:58+00:00"
   },
   {
    "title": "Is This Our First Glimpse Of A New Single-Engine Chinese Fighter? (Updated)",
@@ -166,7 +160,7 @@
    "topic": "defense",
    "summary": "Much is unknown about what appears to be a mysterious new tactical jet, but there are some clear possibilities as to its intended use case. The post Is This Our First Gl…",
    "image": "https://www.twz.com/wp-content/uploads/2026/12/new-chinese-single-engine-fighter.jpg?quality=85",
-   "age": "6h ago",
+   "age": "12h ago",
    "published": "2026-12-20T18:54:33+00:00"
   },
   {
@@ -177,19 +171,41 @@
    "topic": "ai",
    "summary": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_5289.jpeg?resize=1200,900",
-   "age": "6h ago",
+   "age": "12h ago",
    "published": "2026-12-20T18:34:00+00:00"
   },
   {
-   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-   "source": "TechCrunch",
-   "group": "TechCrunch",
-   "topic": "ai",
-   "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/chalamet-screenshot.jpg?resize=1200,597",
-   "age": "7h ago",
-   "published": "2026-12-20T17:26:34+00:00"
+   "title": "NASCAR Legend Kevin Harvick Isn’t Sold on Rising Star’s Hendrick Motorsports Future",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTTh5RGNqMzFqQmxGRTI0MEtrcUJUdEJURGxIQnY3OFRIQ2hFeFhPN3FFVU0yNEVHamdEbVN3MjZicDRXTnFiTmdsSTk3N2NPSkdZdlRXekxYb3JqRVJSYlVkYUVqdFgyZkM1anozVmdvdWN0UUU2MkJpemV1ZnQxUjZXV0tGTnh1dzlWLV9ybzlYeG5hSHhxb0FrVTJPOVJ5Q3Vjc2FvOGc1aFgxZ013X3liZTU?oc=5",
+   "source": "Heavy.com",
+   "group": "Byron & Hendrick",
+   "topic": "nascar",
+   "summary": "",
+   "image": null,
+   "age": "15h ago",
+   "published": "2026-12-20T16:29:04+00:00"
+  },
+  {
+   "title": "Who’s the real ‘radical’ in this Northwest Indiana religious debate?",
+   "url": "https://nwitimes.com/opinion/columnists/jerry-davich/article_dbabe591-f500-4428-97f1-28ae2c03c748.html",
+   "source": "NWI Times",
+   "group": "NWI Times",
+   "topic": "local",
+   "summary": "Indiana Lt. Gov. Micah Beckwith's harsh rhetoric about Islam sparks a cordial but divisive debate with Northwest Indiana Islamic Center leader Ferass Safadi.",
+   "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/8/9d/89d28486-8b6d-5d4c-9dd9-839341459f4b/6b1ac53e177db.image.jpg?resize=300%2C196",
+   "age": "17h ago",
+   "published": "2026-12-20T14:00:00+00:00"
+  },
+  {
+   "title": "The 12 ways of Christmas in Northwest Indiana: Hometown Holiday Heroes takeaways",
+   "url": "https://nwitimes.com/opinion/columnists/jerry-davich/article_dcbd4c93-e9e0-4a52-9da6-37a8205a2373.html",
+   "source": "NWI Times",
+   "group": "NWI Times",
+   "topic": "local",
+   "summary": "Some of the most meaningful holiday traditions in Northwest Indiana aren't created by major businesses, big organizations or government programs. They're created by ordi…",
+   "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/c/4c/c4c1de0f-5cc1-439a-8dee-06f4f995a41a/6b26d5e9703c3.image.jpg?resize=300%2C310",
+   "age": "18h ago",
+   "published": "2026-12-20T13:15:00+00:00"
   },
   {
    "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
@@ -199,8 +215,30 @@
    "topic": "ai",
    "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-1152x648.jpg",
-   "age": "13h ago",
+   "age": "19h ago",
    "published": "2026-12-20T12:05:36+00:00"
+  },
+  {
+   "title": "RICHARD FELDMAN | Cutting anti-tobacco programs is senseless",
+   "url": "https://nwitimes.com/opinion/article_ec380c46-6e3b-45a2-af0b-09a5c9046e6a.html",
+   "source": "NWI Times",
+   "group": "NWI Times",
+   "topic": "local",
+   "summary": "Reducing tobacco use and tobacco-related disease and death is one of America’s greatest public health achievements.",
+   "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/6/69/66924712-0d43-5536-b0d2-284c2890e92b/6462ecd4cd42f.image.jpg?resize=300%2C451",
+   "age": "19h ago",
+   "published": "2026-12-20T12:00:00+00:00"
+  },
+  {
+   "title": "GEORGE GRENCHIK | What's Christmas all about?",
+   "url": "https://nwitimes.com/news/article_5f980eaa-7d11-4d68-8dec-7c838db16d12.html",
+   "source": "NWI Times",
+   "group": "NWI Times",
+   "topic": "local",
+   "summary": "The New Testament of the Bible is devoted to Jesus Christ whose birth is the reason for the Christian holy day of Christmas.",
+   "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/3/dd/3dd382ba-e9e2-11ed-9d74-9f64edd54298/6452ab4df14f0.image.jpg?resize=300%2C400",
+   "age": "19h ago",
+   "published": "2026-12-20T11:45:00+00:00"
   },
   {
    "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
@@ -243,7 +281,7 @@
    "topic": "defense",
    "summary": "A $1 billion expansion of the L3Harris solid rocket motor campus in Virginia will triple munitions manufacturing to meet the military's growing needs, the company said.",
    "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/Virginia-VAPF_Dec26_1220.jpg",
-   "age": "1d ago",
+   "age": "2d ago",
    "published": "2026-12-19T02:14:00+00:00"
   },
   {
@@ -254,7 +292,7 @@
    "topic": "defense",
    "summary": "A surge of Russian cargo flights to Kaliningrad and coordinated ominous messaging from Moscow are raising concerns. The post Are Russian Logistical Movements Into Its Ka…",
    "image": "https://www.twz.com/wp-content/uploads/2026/12/GettyImages-1036674168.jpg?quality=85",
-   "age": "1d ago",
+   "age": "2d ago",
    "published": "2026-12-19T02:00:03+00:00"
   },
   {
@@ -280,17 +318,6 @@
    "published": "2026-12-18T23:20:00+00:00"
   },
   {
-   "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-   "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-   "source": "Ars Technica",
-   "group": "Ars Technica",
-   "topic": "ai",
-   "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg",
-   "age": "2d ago",
-   "published": "2026-12-18T22:55:08+00:00"
-  },
-  {
    "title": "‘Fulfill the Demands of Our Country’",
    "url": "https://news.usni.org/2026/12/18/fulfill-the-demands-of-our-country",
    "source": "USNI News",
@@ -300,17 +327,6 @@
    "image": "https://news.usni.org/wp-content/uploads/2026/11/10081044-scaled.jpg",
    "age": "2d ago",
    "published": "2026-12-18T22:43:12+00:00"
-  },
-  {
-   "title": "Swarm-Zapping High-Power Microwave Weapon To Make First U.S. Base Deployment",
-   "url": "https://www.twz.com/news-features/swarm-zapping-high-power-microwave-weapon-to-make-first-u-s-base-deployment",
-   "source": "The War Zone",
-   "group": "The War Zone",
-   "topic": "defense",
-   "summary": "Epirus' Leonidas high-power microwave counter-drone system is finally making its operational stateside debut. The post Swarm-Zapping High-Power Microwave Weapon To Make …",
-   "image": "https://www.twz.com/wp-content/uploads/2026/12/Epirus-Leonidas-deployment.jpg?quality=85",
-   "age": "2d ago",
-   "published": "2026-12-18T21:39:15+00:00"
   },
   {
    "title": "Germany, RTX’s Raytheon ink $1.9 billion deal for Patriot fire units",
@@ -412,17 +428,6 @@
    "published": "2026-12-18T16:35:00+00:00"
   },
   {
-   "title": "Fincantieri tapped to build spy ships for Italy, landing vessels for the US Navy",
-   "url": "https://www.defensenews.com/global/europe/2026/12/18/fincantieri-tapped-to-build-spy-ships-for-italy-landing-vessels-for-the-us-navy/",
-   "source": "Defense News",
-   "group": "Defense News",
-   "topic": "defense",
-   "summary": "Italian shipyard Fincantieri and defense firm Leonardo will team to design and build up to two new spy ships for the Italian navy in a deal worth an estimated €1.1 billi…",
-   "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2302911860.jpg",
-   "age": "2d ago",
-   "published": "2026-12-18T16:31:25+00:00"
-  },
-  {
    "title": "Finland’s Navy picks Israeli ATMOS artillery to replace fixed coastal guns",
    "url": "https://breakingdefense.com/2026/12/finlands-navy-picks-israeli-atmos-artillery-to-replace-fixed-coastal-guns/",
    "source": "Breaking Defense",
@@ -434,26 +439,26 @@
    "published": "2026-12-18T15:51:34+00:00"
   },
   {
-   "title": "To build drones for the front lines, you have to go to the front lines",
-   "url": "https://breakingdefense.com/2026/12/to-build-drones-for-the-front-lines-you-have-to-go-to-the-front-lines/",
-   "source": "Breaking Defense",
-   "group": "Breaking Defense",
-   "topic": "defense",
-   "summary": "[Sponsored] “The Ukrainians were laughing at us and saying, ‘You guys are waiting for GPS and it doesn t exist here.’”",
-   "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/Red-Cat-GSG-1-1024x768.jpg",
+   "title": "2027 NASCAR paint scheme unveil: Check out William Byron's No. 24 Valvoline Chevy from all angles",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcC1hSFNPMTEyMnN4WGgzdUplaGlnazE2TWdfemZScTJkVFRCQlVqMk1kV09obm13RGdidzhhUTFZNTE1OG8tU0ZTa1VrUl9EbjU4eDN1UW4xNXFrdDZfS1hFME5tbDVyMV9SaVJqTzBhd3otRTVTa0hHSUxRT2pZeTZrZ2ZIV2tobUVoYVlUSGwwdmdSTTdnSjVhNTFaVXZkNnIybWc1eUVva1ZoZFFKRjRzaEtKaWhkU0R1R0EycFhkeE91d3p3cGxKQjMtRWV0dXExNDhtSWVVUGl5RFdseTNSYWl4czdlQW5zQW81UQ?oc=5",
+   "source": "Hendrick Motorsports",
+   "group": "Byron & Hendrick",
+   "topic": "nascar",
+   "summary": "",
+   "image": null,
    "age": "2d ago",
-   "published": "2026-12-18T15:39:00+00:00"
+   "published": "2026-12-18T11:26:33+00:00"
   },
   {
-   "title": "Fincantieri Marine Group Awarded 4 Landing Ship Mediums in $1.2B Deal",
-   "url": "https://news.usni.org/2026/12/18/fincantieri-marine-group-awarded-4-landing-ship-mediums-in-1-2b-deal",
-   "source": "USNI News",
-   "group": "USNI News",
-   "topic": "defense",
-   "summary": "Fincantieri Marine Group will build four McClung-class Landing Ship Mediums as part of a $1.2 billion deal with vessel construction manager TOTE Services, both companies…",
-   "image": "https://news.usni.org/wp-content/uploads/2026/10/Landing-Ship-Transport-LST-100-1536x1024-1.jpg",
-   "age": "2d ago",
-   "published": "2026-12-18T13:26:08+00:00"
+   "title": "Hendrick Motorsports Adds a Supercars Name Off the Track—and He Grew Up in Indianapolis",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcENNc0dfSWpxeF84RmlVZ3hkdHVuX0xMRXo5Nkx1Sml0LXFSXzFXcGkyM0J3YzNDTEMxUVU2Q0lrTWwtMnJTQ1VveEU4U0c5bm9iYkhjRnZSUHVKRUVROTVkQ3pZck5idk1fZXdUeGcxT2VPMmRpamFTRnctNnZCVF9FZlgwUWRPYjEyTGlPUnIxamhXNlVyaVdLc3c?oc=5",
+   "source": "Yahoo Sports",
+   "group": "Byron & Hendrick",
+   "topic": "nascar",
+   "summary": "",
+   "image": null,
+   "age": "3d ago",
+   "published": "2026-12-17T20:55:00+00:00"
   }
  ]
 }
