@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-21",
+  "dateLabel": "Monday, December 21, 2026",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2026-12-21T11:30:00Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~3 days ago",
+      "empty": false,
+      "kicker": "Weekly market scorecard",
+      "subline": "Friday, December 18, 2026 close — stocks closed out their best week since climbing out of a 10% correction, led by a chip- and AI-stock rally.",
+      "indices": [
+        { "name": "S&P 500", "close": "7,301.33", "change": "+3.3%", "heroLabel": "week", "sixMo": "-2.7%" },
+        { "name": "Dow", "close": "49,574.63", "change": "+1.2%", "heroLabel": "week", "sixMo": "-3.9%" },
+        { "name": "Nasdaq", "close": "24,888.18", "change": "+5.5%", "heroLabel": "week", "sixMo": "-6.1%" }
+      ],
+      "body": "Wall Street's third straight day of gains Friday capped its best week since the S&P 500 fell into a 10% correction earlier in the week; Anthropic shares closed at a record $155.07 above a $2 trillion market cap, the VIX fell to its lowest close since October 29, and Micron slid about 6% on disappointing guidance despite revenue up 360% year over year.",
+      "source": "The Associated Press",
+      "url": "https://www.wral.com/news/ap/d4b68-how-major-us-stock-indexes-fared-friday-12-18-2026/"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "~3 days ago",
+      "empty": false,
+      "headline": "Zelensky pushes to merge holiday truces with Russia into one continuous 16-day ceasefire",
+      "body": "Ukrainian President Volodymyr Zelensky said he raised with U.S. envoy Steve Witkoff a single uninterrupted ceasefire from Dec. 24 to Jan. 8 — covering all of Ukraine's territory and the Black Sea — in place of Russia's proposal for three separate shorter pauses around Christmas, New Year's and Orthodox Christmas, and said he discussed extending it further with President Trump.",
+      "source": "Kyiv Independent",
+      "url": "https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/"
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Taiwan's routine daily counts of PLA aircraft and vessels, the Philippines-China patrol dispute, and last week's Senate testimony on Nvidia chip diversion all trace back to reporting more than 72 hours old; no new item on China-US security tension surfaced within the window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "~today",
+      "empty": false,
+      "headline": "Rubio says US is no closer to ending Iran war as Hormuz tanker attacks continue",
+      "body": "Secretary of State Marco Rubio said in an interview aired Saturday that the U.S. is not closer to resolving the Iran war, though shipping through the Strait of Hormuz has been restored \"to a great extent\" for everyone but Iranian oil; Iran's Revolutionary Guard said two more tankers hit mines and caught fire Sunday, and the UK's maritime monitor logged further attacks on a bulk carrier and a tanker Monday even as U.S.-facilitated transits topped 100 vessels over the prior 72 hours.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html"
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Recent platform news — Golden Dome's first operational site, the Space Development Agency's missile-tracking satellite awards, and new Navy destroyer commissionings — all traces to reporting from weeks or months ago; no new capability or contract announcement from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "~today",
+      "empty": false,
+      "headline": "Anthropic joins the Nasdaq-100 today, setting up billions in index-fund buying",
+      "body": "Anthropic enters the Nasdaq-100 before Monday's open under the index's fast-entry rule for newly listed companies, about six weeks after its IPO; the addition is expected to force an estimated $12.7 billion in buying from the more than 200 funds that track the index, alongside fellow new entrants General Motors, Hilton and Kimberly-Clark.",
+      "source": "Bloomberg",
+      "url": "https://www.fa-mag.com/news/anthropic-to-join-nasdaq-100--paving-way-for-passive-fund-buying-89451.html"
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Chicago's injury report and practice-squad moves around last week's trip to Buffalo were already covered in prior briefs; no new roster, injury or front-office item from an allowlisted outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Coverage remains limited to the already-reported 2027 Valvoline paint scheme and Hendrick crew-chief change; no new, non-spoiler item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "byFaith's recent features on the 2027 Milwaukee General Assembly and a Utah church plant were already reported in prior briefs; no new, non-duplicate PCA item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    }
+  ]
+}
