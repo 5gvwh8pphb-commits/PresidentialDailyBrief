@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-22",
+  "dateLabel": "Tuesday, December 22, 2026",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2026-12-22T16:15:42Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~19h ago",
+      "empty": false,
+      "kicker": "Prior-day market scorecard",
+      "subline": "Monday, December 21, 2026 close — a fourth straight gain, Wall Street's longest winning streak since its early-October record.",
+      "indices": [
+        { "name": "S&P 500", "close": "7,349.16", "change": "+47.83", "changePct": "+0.66%", "sixMo": "-2.0%" },
+        { "name": "Dow", "close": "49,799.83", "change": "+225.20", "changePct": "+0.45%", "sixMo": "-3.4%" },
+        { "name": "Nasdaq", "close": "25,017.28", "change": "+129.10", "changePct": "+0.52%", "sixMo": "-5.7%" }
+      ],
+      "body": "The S&P 500's fourth straight gain pulled the index back to within about 6% of its all-time high; General Motors rose 7.4% in its first session inside the Nasdaq 100, Anthropic fell 4.2% in its own index debut, and the 10-year Treasury yield climbed toward 5.0% as investors weighed the odds of further Fed rate hikes next year.",
+      "source": "The Associated Press",
+      "url": "https://www.wptf.com/2026/12/21/20158/"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "~today",
+      "empty": false,
+      "headline": "New Israeli PM Gadi Eisenkot set to meet Trump at Mar-a-Lago today",
+      "body": "Eisenkot travels to Florida for his first in-person meeting with Trump since becoming Israel's prime minister, with Iran's nuclear program and the next phase of the Gaza peace plan expected to dominate; both governments have kept the agenda deliberately low-key, describing it mainly as a chance for the two leaders to get acquainted.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/19/trump-eisenkot-meeting-agenda"
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Taiwan's routine daily PLA aircraft and vessel counts, continuing Philippines-China friction in the South China Sea, and this month's Nvidia chip-smuggling scrutiny in Taiwan all trace back to reporting more than 72 hours old; no new China-US security item surfaced within the window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "~today",
+      "empty": false,
+      "headline": "Iran vows revenge after US strike kills militia commander and Iranian advisers in Iraq",
+      "body": "Iran's Foreign Ministry said a U.S. strike Monday on the Basra-Baghdad highway killed three Iranian citizens and an Iraqi national — reportedly a Kataib Hezbollah commander and IRGC-linked advisers — and vowed to use \"all its capabilities and tools\" in response; Iran's Revolutionary Guard said it had already struck a military site in Kuwait over separate U.S. action in southern Iran, while Washington has not claimed responsibility for the Iraq strike.",
+      "source": "Stars and Stripes",
+      "url": "https://www.stripes.com/theaters/middle_east/2026-12-22/iran-blames-us-deadly-attack-23832959.html"
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "Navy's MQ-25A Stingray refueling drone completes its first 875-mile ferry flight",
+      "body": "Boeing's unmanned tanker flew nonstop from its Mascoutah, Illinois production site to Naval Air Station Patuxent River in 3 hours 10 minutes, validating its MD-5 ground control system in what the Navy called a major step toward fielding the aircraft meant to take over carrier-based aerial refueling from F/A-18 Super Hornets; initial operational capability is now expected in 2029, four years behind the original schedule.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/industry/techwatch/2026/12/21/us-navys-mq-25a-stingray-flies-nearly-900-miles-nonstop-for-first-ferry-flight/"
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 with major coding and vision gains",
+      "body": "The new models post double-digit benchmark jumps over Opus 5.5 and Sonnet 5.5 on coding and science tasks and more than double scores on automation and robotics-simulation tests, while Anthropic reports improved honesty, including far fewer cases of models quietly using a leaked answer; Sonnet 5.6 becomes the new default on Claude's free plan, and paid-plan users get double usage limits through January 3.",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/claude-opus-5-6"
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "~today",
+      "empty": false,
+      "headline": "Bears sign CB C.J. Gardner-Johnson to the practice squad for a second stint",
+      "body": "Chicago brought back the defensive back, who posted 51 tackles, two interceptions and three sacks in 10 games with the Bears last season and knows defensive coordinator Dennis Allen's scheme from their years together in New Orleans; Gardner-Johnson, who started six games for Buffalo this season before his release in November, said he wants to \"do something great with a great group of guys.\"",
+      "source": "Chicago Bears",
+      "url": "https://www.chicagobears.com/news/c-j-gardner-johnson-aiming-to-do-something-great-with-a-great-group-of-guys"
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Coverage remains limited to the already-reported Hendrick crew-chief shakeup and 2027 Valvoline paint scheme; no new, non-spoiler item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "byFaith's recent items — a Lilly Endowment grant for MNA church planting, the search for MNA's next coordinator, and new Westminster Standards and Book of Church Order resources — all trace back to late November and early December; no new, non-duplicate PCA item surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    }
+  ]
+}
