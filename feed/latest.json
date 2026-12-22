@@ -1,21 +1,24 @@
 {
- "generated": "2026-12-22T04:47:27+00:00",
+ "generated": "2026-12-22T12:18:02+00:00",
  "count": 40,
- "withImage": 36,
- "bearsDay": false,
+ "withImage": 38,
+ "bearsDay": true,
  "nascarDay": true,
  "sources": [
   "Ars Technica",
   "Breaking Defense",
+  "CBS Sports NFL",
+  "CHGO Bears",
   "CNBC",
+  "ChicagoBears.com",
   "Defense News",
   "Fox News",
-  "Heavy.com",
-  "Hendrick Motorsports",
+  "NWI Times",
   "RacingNews.co",
   "TechCrunch",
   "The War Zone",
   "USNI News",
+  "Windy City Gridiron",
   "Yahoo Sports"
  ],
  "items": [
@@ -31,92 +34,136 @@
    "published": "2026-12-22T13:00:15+00:00"
   },
   {
-   "title": "Pro-life group sets 'modest' bar on abortion for 2028 GOP field with Iowa pledge",
-   "url": "https://www.foxnews.com/politics/pro-life-group-sets-modest-bar-abortion-2028-gop-field-iowa-pledge",
+   "title": "Six lessons from Week 15: Dan Campbell's Lions are everything the Steelers aren't under Mike McCarthy",
+   "url": "https://www.cbssports.com/nfl/news/six-lessons-nfl-week-15-dan-campbells-lions-steelers/",
+   "source": "CBS Sports NFL",
+   "group": "CBS Sports NFL",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/22/781747c9-034d-433c-91b6-d485a9cc5ce0/dan-campbell-lions-2.jpg",
+   "age": "15m ago",
+   "published": "2026-12-22T12:02:19+00:00"
+  },
+  {
+   "title": "Man living with stage 4 breast cancer warns others not to ignore one ‘weird’ symptom",
+   "url": "https://www.foxnews.com/health/man-living-stage-4-breast-cancer-warns-others-ignore-weird-symptom",
    "source": "Fox News",
    "group": "Fox News",
    "topic": "world",
-   "summary": "Susan B. Anthony Pro-Life America launched an Iowa voter pledge demanding 2028 GOP hopefuls back abortion restrictions to reach the White House.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/931/523/marjorie-dannenfelser.jpg?ve=1&tl=1",
-   "age": "26m ago",
-   "published": "2026-12-22T04:20:55+00:00"
+   "summary": "Jake Messier, who lives with stage 4 metastatic breast cancer, urges men who feel a lump to get checked out, saying embarrassment too often delays care.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/jake-messier-with-wife-in-hospital.jpg?ve=1&tl=1",
+   "age": "17m ago",
+   "published": "2026-12-22T12:00:03+00:00"
   },
   {
-   "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-   "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+   "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+   "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
    "source": "CNBC",
    "group": "CNBC",
    "topic": "markets",
-   "summary": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108544604-1794070382463-gettyimages-2303241126-nikoubazl-antitrum261105_npznO.jpeg?v=1794070406&amp;w=1920&amp;h=1080",
-   "age": "43m ago",
-   "published": "2026-12-22T04:04:18+00:00"
+   "summary": "Following a barrage of cyber scares late in the year, the two leading AI model companies stepped up their pace of model releases.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108267178-1771489879337-gettyimages-2261854815-AFP_984W8YD.jpeg?v=1782487838&amp;w=1920&amp;h=1080",
+   "age": "18m ago",
+   "published": "2026-12-22T12:00:01+00:00"
   },
   {
-   "title": "Seattle's only downtown hardware store to close before Christmas after 'growing concern' for safety",
-   "url": "https://www.foxnews.com/media/seattles-downtown-hardware-store-close-christmas-growing-concern-safety",
+   "title": "My Christmas in a war zone, and the lesson we can all bring home",
+   "url": "https://www.foxnews.com/opinion/christmas-war-zone-lesson-bring-home",
    "source": "Fox News",
    "group": "Fox News",
    "topic": "world",
-   "summary": "Hero Ace Hardware, downtown Seattle s last hardware store, will close Dec. 23 as owner Tyler Myers cites high operational costs and employee safety concerns.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/524/hero-ace-hardware.jpg?ve=1&tl=1",
-   "age": "1h ago",
-   "published": "2026-12-22T03:33:24+00:00"
+   "summary": "An Army chaplain recalls an Iraqi Christian who walked into his Christmas Eve chapel service near Baghdad, seeking the safest place to worship.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/1200/675/us-troops-iraq-kirkuk.jpg?ve=1&tl=1",
+   "age": "27m ago",
+   "published": "2026-12-22T11:50:59+00:00"
   },
   {
-   "title": "CEO touts SpaceX shares landing in kids’ Trump accounts as ‘Capitalism 2.0’",
-   "url": "https://www.foxnews.com/media/ceo-touts-spacex-shares-landing-kids-trump-accounts-capitalism-2-0",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Altimeter Capital CEO Brad Gerstner calls setup of nearly 70 million Trump accounts, SpaceX investment historic",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/brad-gerstner-trump-accounts-summit-scaled.jpg?ve=1&tl=1",
-   "age": "1h ago",
-   "published": "2026-12-22T03:24:31+00:00"
-  },
-  {
-   "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
-   "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+   "title": "Chip stocks fall after House passes bill tightening AI export controls",
+   "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
    "source": "CNBC",
    "group": "CNBC",
    "topic": "markets",
-   "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108575804-1797890285749-gettyimages-2309979451-kdr_2307_knk4eblg.jpeg?v=1797899898&amp;w=1920&amp;h=1080",
+   "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108149105-1747878898420-Thumbnail_5.jpg?v=1747881259&amp;w=1920&amp;h=1080",
    "age": "1h ago",
-   "published": "2026-12-22T03:10:35+00:00"
+   "published": "2026-12-22T11:09:38+00:00"
   },
   {
-   "title": "ESPN, Caitlin Clark ignored the Stephanie White firing during Monday Night Football pregame show",
-   "url": "https://www.foxnews.com/outkick-sports/espn-caitlin-clark-ignored-stephanie-white-firing-monday-night-football-pregame-show",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Caitlin Clark joined ESPN s Monday Night Football pregame in a Santa-themed Nike Sea of Red shoe bit, but no one asked about Stephanie White s firing.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/caitlin-clark-steph-white-featured.jpg?ve=1&tl=1",
+   "title": "Bears QB Caleb Williams ‘excited’ to face Packers after missing first meeting of season due to injury",
+   "url": "https://allchgo.com/bears/bears-caleb-williams-excited-packers-missing-injury/",
+   "source": "CHGO Bears",
+   "group": "CHGO Bears",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://cdn.allcitynetwork.com/wp-content/uploads/sites/7/2026/12/22030606/2025-12-14T200439Z_1031972466_MT1USATODAY27815469_RTRMADP_3_NFL-CHICAGO-BEARS-AT-GREEN-BAY-PACKERS-1-1024x576.jpg",
    "age": "1h ago",
-   "published": "2026-12-22T03:07:53+00:00"
+   "published": "2026-12-22T11:00:00+00:00"
   },
   {
-   "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-   "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+   "title": "Chicago Bears News: Green Bay Packers week features Christmas game",
+   "url": "https://www.windycitygridiron.com/chicago-bears-news/130373/chicago-bears-news-green-bay-packers-week-features-christmas-game",
+   "source": "Windy City Gridiron",
+   "group": "Windy City Gridiron",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://platform.windycitygridiron.com/wp-content/uploads/sites/180/2026/12/gettyimages-2252587356.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "age": "1h ago",
+   "published": "2026-12-22T11:00:00+00:00"
+  },
+  {
+   "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
+   "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
    "source": "CNBC",
    "group": "CNBC",
    "topic": "markets",
-   "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108072563-1733499230878-gettyimages-2188546807-14.jpeg?v=1735836712&amp;w=1920&amp;h=1080",
-   "age": "1h ago",
-   "published": "2026-12-22T02:48:32+00:00"
+   "summary": "Cyberattacks and sabotage push NATO allies to study the Nordic “total defense” model, based on cooperation, resilience, and long-term preparation.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108575457-1797863540628-gettyimages-2212010457-AFP_43VN24T.jpeg?v=1797863741&amp;w=1920&amp;h=1080",
+   "age": "2h ago",
+   "published": "2026-12-22T09:23:27+00:00"
   },
   {
-   "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-   "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108575209-1797770073987-gettyimages-2296852658-AA_27092026_2969624.jpeg?v=1797770094&amp;w=1920&amp;h=1080",
+   "title": "Prisco's NFL Week 16 Power Rankings: Lions could make noise in playoffs thanks to improved defense",
+   "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-16-power-rankings-lions-defense-playoffs/",
+   "source": "CBS Sports NFL",
+   "group": "CBS Sports NFL",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://sportshub.cbsistatic.com/i/2025/01/07/ffc8ca57-97a7-44f8-b7e5-5a227409d6f4/power-rankings-lions.jpg",
    "age": "3h ago",
-   "published": "2026-12-22T01:14:14+00:00"
+   "published": "2026-12-22T09:00:20+00:00"
+  },
+  {
+   "title": "Chicago Bears sign C.J. Gardner-Johnson and Caleb Williams is fired up!",
+   "url": "https://www.windycitygridiron.com/chicago-bears-news/130434/chicago-bears-c-j-gardner-johnson-signed-caleb-williams-fired-up",
+   "source": "Windy City Gridiron",
+   "group": "Windy City Gridiron",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://platform.windycitygridiron.com/wp-content/uploads/sites/180/2026/12/reuters-tagreuters.com2025newsml_MT1USATODAY277691931512122802.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "age": "6h ago",
+   "published": "2026-12-22T05:37:18+00:00"
+  },
+  {
+   "title": "2027 NFL Draft order after Week 15: Dolphins-Chargers game in Week 16 could decide No. 1 overall pick",
+   "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-week-15-order-dolphins-chargers-top-pick/",
+   "source": "CBS Sports NFL",
+   "group": "CBS Sports NFL",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/21/bd1c865b-3334-4794-a221-753f61bd7baa/fins.jpg",
+   "age": "7h ago",
+   "published": "2026-12-22T04:55:28+00:00"
+  },
+  {
+   "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+   "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+   "source": "Ars Technica",
+   "group": "Ars Technica",
+   "topic": "ai",
+   "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293-1152x648.jpg",
+   "age": "8h ago",
+   "published": "2026-12-22T03:49:39+00:00"
   },
   {
    "title": "MQ-25 Stingray’s 875 Mile Non-Stop Ferry Flight Is Just A Peek At What’s To Come",
@@ -126,7 +173,7 @@
    "topic": "defense",
    "summary": "The MQ-25 has now been delivered to Patuxent River for testing, where its extreme endurance potential will surely be explored. The post MQ-25 Stingray s 875 Mile Non-Sto…",
    "image": "https://www.twz.com/wp-content/uploads/2026/12/stingray-makes-milestone-ferry-flight-operational-reach.jpg?quality=85",
-   "age": "4h ago",
+   "age": "11h ago",
    "published": "2026-12-22T00:20:15+00:00"
   },
   {
@@ -137,8 +184,19 @@
    "topic": "defense",
    "summary": "Adm. Brad Skillman was sworn in as the Navy s second-highest-ranking officer in a ceremony on Sunday. Skillman was confirmed by the Senate in an early Sunday morning vot…",
    "image": "https://news.usni.org/wp-content/uploads/2026/12/10170860-scaled.jpg",
-   "age": "5h ago",
+   "age": "13h ago",
    "published": "2026-12-21T23:08:16+00:00"
+  },
+  {
+   "title": "Ben Johnson was asked about Garrett Bradbury again",
+   "url": "https://www.windycitygridiron.com/chicago-bears-news/130382/chicago-bears-ben-johnson-was-asked-about-garrett-bradbury-again-logan-jones",
+   "source": "Windy City Gridiron",
+   "group": "Windy City Gridiron",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://platform.windycitygridiron.com/wp-content/uploads/sites/180/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30426896188856836.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "age": "13h ago",
+   "published": "2026-12-21T22:45:00+00:00"
   },
   {
    "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
@@ -148,19 +206,8 @@
    "topic": "ai",
    "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-1152x648.png",
-   "age": "6h ago",
+   "age": "14h ago",
    "published": "2026-12-21T22:11:56+00:00"
-  },
-  {
-   "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108550584-1794519112118-gettyimages-2297269641-TRUMP_TECH_AI.jpeg?v=1797890874&amp;w=1920&amp;h=1080",
-   "age": "6h ago",
-   "published": "2026-12-21T22:08:11+00:00"
   },
   {
    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
@@ -170,7 +217,7 @@
    "topic": "ai",
    "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own mak…",
    "image": "https://techcrunch.com/wp-content/uploads/2024/02/GettyImages-1930518491.jpg?resize=1200,800",
-   "age": "6h ago",
+   "age": "14h ago",
    "published": "2026-12-21T21:55:48+00:00"
   },
   {
@@ -181,7 +228,7 @@
    "topic": "ai",
    "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_5360.jpeg?resize=1200,900",
-   "age": "7h ago",
+   "age": "14h ago",
    "published": "2026-12-21T21:46:02+00:00"
   },
   {
@@ -192,7 +239,7 @@
    "topic": "ai",
    "summary": "Developers are turning free data export into shareable cards.",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg",
-   "age": "7h ago",
+   "age": "14h ago",
    "published": "2026-12-21T21:44:38+00:00"
   },
   {
@@ -203,30 +250,8 @@
    "topic": "ai",
    "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth…",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Relaxed-Lounge-Chair-Break.jpeg?w=1080",
-   "age": "7h ago",
+   "age": "14h ago",
    "published": "2026-12-21T21:41:00+00:00"
-  },
-  {
-   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-   "source": "TechCrunch",
-   "group": "TechCrunch",
-   "topic": "ai",
-   "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Wschod_slonca_nad_Kanalem_Laczanskim_w_Brzeznicy_20211009_0711_3152.jpg?resize=1200,801",
-   "age": "7h ago",
-   "published": "2026-12-21T21:35:40+00:00"
-  },
-  {
-   "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
-   "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
-   "source": "Ars Technica",
-   "group": "Ars Technica",
-   "topic": "ai",
-   "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/doctordoom19-1152x648-1797796817.jpg",
-   "age": "7h ago",
-   "published": "2026-12-21T21:31:05+00:00"
   },
   {
    "title": "Carrier Tracker December 21, 2026: USS George H.W. Bush’s Middle East Combat Deployment Extended",
@@ -236,19 +261,19 @@
    "topic": "defense",
    "summary": "The third extension puts the carrier on pace to potentially break the 326-day deployment record set by USS Gerald R. Ford in May. The post Carrier Tracker December 21, 2…",
    "image": "https://www.twz.com/wp-content/uploads/2026/12/TWZ-Aircraft-Carrier-Fleet-Tracker-As-Of-December-21-2026.png?quality=85",
-   "age": "7h ago",
+   "age": "15h ago",
    "published": "2026-12-21T21:10:18+00:00"
   },
   {
-   "title": "When AI can outthink us, what still makes humans special?",
-   "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
-   "source": "Ars Technica",
-   "group": "Ars Technica",
-   "topic": "ai",
-   "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Candid_Meghan-Sullivan-1152x648.jpg",
-   "age": "7h ago",
-   "published": "2026-12-21T21:08:03+00:00"
+   "title": "Roster Move: Bears sign C.J. Gardner-Johnson to practice squad",
+   "url": "https://www.chicagobears.com/news/roster-move-bears-sign-c-j-gardner-johnson-to-practice-squad",
+   "source": "ChicagoBears.com",
+   "group": "ChicagoBears.com",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/aymjdvq0jptploj9k57l.jpg",
+   "age": "15h ago",
+   "published": "2026-12-21T21:05:19+00:00"
   },
   {
    "title": "US House adopts ban on prediction markets for war and terrorism",
@@ -258,7 +283,7 @@
    "topic": "defense",
    "summary": "If signed into law, the legislation would impose blanket prohibitions on some of the most controversial prediction markets without addressing markets for sports.",
    "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-21T201913Z_2_LYNXMPEMBK1LM_RTROPTP_4_USA-CONGRESS-DEATH-BETS.jpg",
-   "age": "7h ago",
+   "age": "15h ago",
    "published": "2026-12-21T20:53:35+00:00"
   },
   {
@@ -269,7 +294,18 @@
    "topic": "defense",
    "summary": "Top Pentagon officials went out of their way to highlight advances in cyber coordination and cyber s role in operations over the last year.",
    "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2024/10/241017_DVIDS_soldier_computers_7758907-scaled-e1729191253630-1024x577.jpg",
-   "age": "8h ago",
+   "age": "16h ago",
+   "published": "2026-12-21T20:00:00+00:00"
+  },
+  {
+   "title": "Chicago Bears name Chicago HOPES for Kids 2026 Community All-Pros grant recipient",
+   "url": "https://www.chicagobears.com/news/chicago-bears-name-chicago-hopes-for-kids-2026-community-all-pros-grant-recipient",
+   "source": "ChicagoBears.com",
+   "group": "ChicagoBears.com",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/lbrw84dmd3brooq5eehk.jpg",
+   "age": "16h ago",
    "published": "2026-12-21T20:00:00+00:00"
   },
   {
@@ -280,7 +316,7 @@
    "topic": "defense",
    "summary": "Ukraine's Fire Point tested drones with the new warheads against full-scale targets built using actual Kerch Bridge design documents. The post Ukraine Has Kamikaze Drone…",
    "image": "https://www.twz.com/wp-content/uploads/2026/12/drones-with-special-warheads-kerch-bridge-strikes.jpg?quality=85",
-   "age": "8h ago",
+   "age": "16h ago",
    "published": "2026-12-21T19:56:33+00:00"
   },
   {
@@ -291,19 +327,8 @@
    "topic": "defense",
    "summary": "The People’s Liberation Army Navy (PLAN) Liaoning Carrier Strike Group (CSG) returned to its homeport of Qingdao, China on Monday after conducting a record-breaking two-…",
    "image": "https://news.usni.org/wp-content/uploads/2026/12/liaononing_.jpeg",
-   "age": "9h ago",
+   "age": "17h ago",
    "published": "2026-12-21T18:47:47+00:00"
-  },
-  {
-   "title": "B-21 Raider A “Medium-Range Bomber” According To Ex-Secretary Of Air Force Frank Kendall",
-   "url": "https://www.twz.com/air/b-21-raider-a-medium-range-bomber-according-to-ex-secretary-of-air-force-frank-kendall",
-   "source": "The War Zone",
-   "group": "The War Zone",
-   "topic": "defense",
-   "summary": "The ex-SECAF who had a direct hand in the B-21's development says we should be buying more than the 100 planned. The post B-21 Raider A Medium-Range Bomber According To …",
-   "image": "https://www.twz.com/wp-content/uploads/2026/12/B21-refueling-copy.jpg?quality=85",
-   "age": "10h ago",
-   "published": "2026-12-21T18:15:01+00:00"
   },
   {
    "title": "US Navy’s MQ-25A Stingray flies nearly 900 miles nonstop for first ferry flight",
@@ -313,7 +338,7 @@
    "topic": "defense",
    "summary": "The U.S. Navy’s MQ-25A Stingray has notched another milestone, completing its first ferry flight on Dec. 20, the sea service announced.",
    "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/10171797.jpg",
-   "age": "10h ago",
+   "age": "18h ago",
    "published": "2026-12-21T18:02:39+00:00"
   },
   {
@@ -324,7 +349,7 @@
    "topic": "defense",
    "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Dec. 21, 2026, based on Navy…",
    "image": "https://news.usni.org/wp-content/uploads/2026/12/FT_12_21_26.jpg",
-   "age": "10h ago",
+   "age": "18h ago",
    "published": "2026-12-21T18:00:43+00:00"
   },
   {
@@ -335,7 +360,7 @@
    "topic": "defense",
    "summary": "U.S. airmen and their allies trained to rapidly repair runways during drills across Japan in October, practicing the skills needed to revive airfields after attacks by C…",
    "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/10051365.jpg",
-   "age": "11h ago",
+   "age": "18h ago",
    "published": "2026-12-21T17:29:28+00:00"
   },
   {
@@ -346,19 +371,8 @@
    "topic": "defense",
    "summary": "The Beastie Boys, an American hip-hop group, likely didn t realize their 1994 song Sabotage would become one of Europe s defining themes 32 years later.",
    "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/10/EU-flag-e1790968111975.png",
-   "age": "11h ago",
+   "age": "19h ago",
    "published": "2026-12-21T17:00:00+00:00"
-  },
-  {
-   "title": "US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
-   "url": "https://www.defensenews.com/news/2026/12/21/us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says/",
-   "source": "Defense News",
-   "group": "Defense News",
-   "topic": "defense",
-   "summary": "Among the first actions Sen. Chris Coons plans as the new chair of the U.S. Senate Foreign Relations Committee is a hard look at the U.S. war with Iran.",
-   "image": "https://one.sightlinemg.com/wp-content/uploads/2026/10/2026-10-08T190932Z_264696183_RC27ZNAFGLST_RTRMADP_3_USA-MILITARY-CONDITIONS-USS-LINCOLN.JPG.jpg",
-   "age": "11h ago",
-   "published": "2026-12-21T16:50:03+00:00"
   },
   {
    "title": "American Rheinmetall, Turkish firm Desan offer competing frigate shipyard plans",
@@ -368,74 +382,74 @@
    "topic": "defense",
    "summary": "Rheinmetall unveiled the design for the frigate in August for a “procurement project” in North America.",
    "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/08/Capture-decran-le-2026-08-03-a-16.54.25-1024x565.png",
-   "age": "13h ago",
+   "age": "20h ago",
    "published": "2026-12-21T15:38:03+00:00"
   },
   {
-   "title": "Senate clears top defense nominees, including Navy No. 2 and first ever International Armaments boss",
-   "url": "https://breakingdefense.com/2026/12/senate-clears-top-defense-nominees-including-navy-no-2-and-first-ever-international-armaments-boss/",
-   "source": "Breaking Defense",
-   "group": "Breaking Defense",
-   "topic": "defense",
-   "summary": "Nominees for the Army Chief of Staff, NORTHCOM and Navy Secretary were not included in the large vote.",
-   "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261217_DVIDS_zimmerman_helo_9399576-scaled-e1797528453881-1024x576.jpg",
-   "age": "14h ago",
-   "published": "2026-12-21T14:15:09+00:00"
-  },
-  {
-   "title": "Is This Our First Glimpse Of A New Single-Engine Chinese Fighter? (Updated)",
-   "url": "https://www.twz.com/news-features/is-this-our-first-glimpse-of-a-new-single-engine-chinese-fighter",
-   "source": "The War Zone",
-   "group": "The War Zone",
-   "topic": "defense",
-   "summary": "Much is unknown about what appears to be a mysterious new tactical jet, but there are some clear possibilities as to its intended use case. The post Is This Our First Gl…",
-   "image": "https://www.twz.com/wp-content/uploads/2026/12/new-chinese-single-engine-fighter.jpg?quality=85",
+   "title": "Chicago Bears up-to-date playoff scenarios",
+   "url": "https://www.chicagobears.com/news/chicago-bears-playoff-scenarios-standings-2026-wild-card-nfc-north-division",
+   "source": "ChicagoBears.com",
+   "group": "ChicagoBears.com",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/gbkd1vtd5c0gb68qyu1q.jpg",
    "age": "1d ago",
-   "published": "2026-12-20T18:54:33+00:00"
+   "published": "2026-12-20T21:26:00+00:00"
   },
   {
    "title": "NASCAR Legend Kevin Harvick Isn’t Sold on Rising Star’s Hendrick Motorsports Future",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTTh5RGNqMzFqQmxGRTI0MEtrcUJUdEJURGxIQnY3OFRIQ2hFeFhPN3FFVU0yNEVHamdEbVN3MjZicDRXTnFiTmdsSTk3N2NPSkdZdlRXekxYb3JqRVJSYlVkYUVqdFgyZkM1anozVmdvdWN0UUU2MkJpemV1ZnQxUjZXV0tGTnh1dzlWLV9ybzlYeG5hSHhxb0FrVTJPOVJ5Q3Vjc2FvOGc1aFgxZ013X3liZTU?oc=5",
-   "source": "Heavy.com",
-   "group": "Byron & Hendrick",
-   "topic": "nascar",
-   "summary": "",
-   "image": null,
-   "age": "1d ago",
-   "published": "2026-12-20T16:29:04+00:00"
-  },
-  {
-   "title": "William Byron’s 2027 Valvoline Chevy Keeps Its Colors but Changes One Big Thing",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ2dUYWo4U1NUckYtenRGU252d2c0eE5mWjgwV2dSUk10VWVlUkpRc25HT2VHUTRyWW55UmhuM0Y1VzRIOFJsWGtTNm5fRVFWeHJNclBrdjhXckhENVk0ZEpoUVRGcHpNbmZMZ0d1YW1fRFRCaDFJVXBjbTdIa3VBQzRqSFVjN3RWTjZIb0FLNWJxUDk5?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWVdwLTFtZmlZalh3V3FIcXdpalhvSXRIa1FSS2RJT1lkRkJWSVV6MEdWekY4UFBlbldtbjlZM3BqSkR2QXBsOGZHT3RoU2d1ZFg2a3QxbDcwM2NqN1RvZGZoOWdkZHN0RzlaTkU3aW50U0llajV5YUVQV2hTU1Jja01RV0lMR01jTDB6NzU4bGM?oc=5",
    "source": "Yahoo Sports",
    "group": "Byron & Hendrick",
    "topic": "nascar",
    "summary": "",
    "image": null,
-   "age": "3d ago",
-   "published": "2026-12-18T23:10:00+00:00"
+   "age": "1d ago",
+   "published": "2026-12-20T19:29:04+00:00"
   },
   {
-   "title": "‘Fulfill the Demands of Our Country’",
-   "url": "https://news.usni.org/2026/12/18/fulfill-the-demands-of-our-country",
-   "source": "USNI News",
-   "group": "USNI News",
-   "topic": "defense",
-   "summary": "NAVAL SUPPORT ACTIVITY HAMPTON ROADS, Va. — It wasn’t long after Adm. Karl Thomas took charge of U.S. Fleet Forces that things started to get busy – real busy. Less than…",
-   "image": "https://news.usni.org/wp-content/uploads/2026/11/10081044-scaled.jpg",
-   "age": "3d ago",
-   "published": "2026-12-18T22:43:12+00:00"
+   "title": "Who’s the real ‘radical’ in this Northwest Indiana religious debate?",
+   "url": "https://nwitimes.com/opinion/columnists/jerry-davich/article_dbabe591-f500-4428-97f1-28ae2c03c748.html",
+   "source": "NWI Times",
+   "group": "NWI Times",
+   "topic": "local",
+   "summary": "Indiana Lt. Gov. Micah Beckwith's harsh rhetoric about Islam sparks a cordial but divisive debate with Northwest Indiana Islamic Center leader Ferass Safadi.",
+   "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/8/9d/89d28486-8b6d-5d4c-9dd9-839341459f4b/6b1ac53e177db.image.jpg?resize=300%2C196",
+   "age": "1d ago",
+   "published": "2026-12-20T14:00:00+00:00"
   },
   {
-   "title": "U.S. Army Deploys Saronic Marauder USV for Maritime Logistics Test",
-   "url": "https://news.usni.org/2026/12/18/u-s-army-deploys-saronic-marauder-usv-for-maritime-logistics-test",
-   "source": "USNI News",
-   "group": "USNI News",
-   "topic": "defense",
-   "summary": "The U.S. Army will oversee a Medium Unmanned Surface Vessel for a 90-day maritime logistics test between ports in the Caribbean, the service announced this week. Saronic…",
-   "image": "https://news.usni.org/wp-content/uploads/2026/12/10157892-scaled.jpg",
-   "age": "3d ago",
-   "published": "2026-12-18T19:50:53+00:00"
+   "title": "The 12 ways of Christmas in Northwest Indiana: Hometown Holiday Heroes takeaways",
+   "url": "https://nwitimes.com/opinion/columnists/jerry-davich/article_dcbd4c93-e9e0-4a52-9da6-37a8205a2373.html",
+   "source": "NWI Times",
+   "group": "NWI Times",
+   "topic": "local",
+   "summary": "Some of the most meaningful holiday traditions in Northwest Indiana aren't created by major businesses, big organizations or government programs. They're created by ordi…",
+   "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/c/4c/c4c1de0f-5cc1-439a-8dee-06f4f995a41a/6b26d5e9703c3.image.jpg?resize=300%2C310",
+   "age": "1d ago",
+   "published": "2026-12-20T13:15:00+00:00"
+  },
+  {
+   "title": "Bills 34, Bears 28: Caleb Williams, Josh Allen go back and forth in potential Super Bowl matchup",
+   "url": "https://allchgo.com/bears/bills-34-bears-28-caleb-williams-josh-allen-back-forth/",
+   "source": "CHGO Bears",
+   "group": "CHGO Bears",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://cdn.allcitynetwork.com/wp-content/uploads/sites/7/2026/12/19230139/2026-12-20T031210Z_254640782_MT1USATODAY30631651_RTRMADP_3_NFL-CHICAGO-BEARS-AT-BUFFALO-BILLS-1-1024x683.jpg",
+   "age": "2d ago",
+   "published": "2026-12-20T05:02:57+00:00"
+  },
+  {
+   "title": "Bears at Bills Predictions: Caleb Williams, Josh Allen square off in possible Super Bowl preview",
+   "url": "https://allchgo.com/bears/bears-bills-predictions-caleb-williams-josh-allen/",
+   "source": "CHGO Bears",
+   "group": "CHGO Bears",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://cdn.allcitynetwork.com/wp-content/uploads/sites/7/2026/12/19002157/2026-12-13T182703Z_702875662_MT1USATODAY30581778_RTRMADP_3_NFL-CHICAGO-BEARS-AT-MIAMI-DOLPHINS-1-1024x576.jpg",
+   "age": "2d ago",
+   "published": "2026-12-19T18:00:00+00:00"
   },
   {
    "title": "Kyle Larson, William Byron reveal 2027 Valvoline paint schemes",
@@ -447,17 +461,6 @@
    "image": null,
    "age": "3d ago",
    "published": "2026-12-18T19:21:23+00:00"
-  },
-  {
-   "title": "2027 NASCAR paint scheme unveil: Check out William Byron's No. 24 Valvoline Chevy from all angles",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcC1hSFNPMTEyMnN4WGgzdUplaGlnazE2TWdfemZScTJkVFRCQlVqMk1kV09obm13RGdidzhhUTFZNTE1OG8tU0ZTa1VrUl9EbjU4eDN1UW4xNXFrdDZfS1hFME5tbDVyMV9SaVJqTzBhd3otRTVTa0hHSUxRT2pZeTZrZ2ZIV2tobUVoYVlUSGwwdmdSTTdnSjVhNTFaVXZkNnIybWc1eUVva1ZoZFFKRjRzaEtKaWhkU0R1R0EycFhkeE91d3p3cGxKQjMtRWV0dXExNDhtSWVVUGl5RFdseTNSYWl4czdlQW5zQW81UQ?oc=5",
-   "source": "Hendrick Motorsports",
-   "group": "Byron & Hendrick",
-   "topic": "nascar",
-   "summary": "",
-   "image": null,
-   "age": "3d ago",
-   "published": "2026-12-18T11:26:33+00:00"
   }
  ]
 }
