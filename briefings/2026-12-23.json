@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-23",
+  "dateLabel": "Wednesday, December 23, 2026",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2026-12-23T16:07:09Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~19h ago",
+      "empty": false,
+      "kicker": "Prior-day market scorecard",
+      "subline": "Tuesday, December 22, 2026 close — a chip-stock selloff tied to new China export curbs snapped Wall Street's four-day winning streak.",
+      "indices": [
+        { "name": "S&P 500", "close": "7,318.07", "change": "-31.09", "changePct": "-0.42%", "sixMo": "-2.1%" },
+        { "name": "Dow", "close": "49,781.23", "change": "-18.60", "changePct": "-0.04%", "sixMo": "-3.7%" },
+        { "name": "Nasdaq", "close": "24,745.98", "change": "-271.30", "changePct": "-1.08%", "sixMo": "-5.4%" }
+      ],
+      "body": "Semiconductor shares including Nvidia, Broadcom and AMD fell sharply after Congress sent President Trump a bill tightening tracking and penalties on AI chip exports to China, which Trump himself warned could spark \"a large-scale trade war\"; oil jumped more than 3% on Middle East supply concerns and bitcoin rallied toward $48,300 that evening.",
+      "source": "The Associated Press",
+      "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-22-2026/"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Israeli PM Gadi Eisenkot's first in-person meeting with Trump at Mar-a-Lago Tuesday, previewed in yesterday's brief, has no confirmed readout yet; other candidate stories, including the Russia-Ukraine holiday-ceasefire talks and the Pentagon's Cuba posture moves, trace to reporting from several days ago.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "Congress sends China-focused AI chip export crackdown to Trump amid Nvidia smuggling scandal",
+      "body": "Lawmakers sent Trump the Export Controls Modernization Act this week — the Senate unanimously, the House 331-0 — tightening tracking of advanced AI chip exports and raising smuggling penalties after revelations that Nvidia chips reached China despite existing curbs; Beijing has warned of retaliation, and Trump has not said whether he'll sign it.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "Pentagon moves hundreds of Marines toward Guantanamo Bay as Cuba pressure campaign continues",
+      "body": "Hundreds of U.S. Marines are set to deploy to Naval Station Guantanamo Bay in the coming weeks for training exercises, with planners and logisticians arriving first; a U.S. official called the move routine readiness, while NBC News reported the drills are also meant to show the U.S. is positioned to act if Trump orders action against Cuba's leadership.",
+      "source": "Fox 5 Atlanta",
+      "url": "https://www.fox5atlanta.com/news/pentagon-deploying-hundreds-marines-guantanamo-bay"
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The most substantive recent items — Lockheed's 300-kW Valkyrie laser delivery to the Army and Anduril's live-fire Fury drone test — both trace to reporting from more than a week ago; no new platform or capability announcement from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "Anthropic rewrites Claude's constitution to rein in AI agents acting on their own",
+      "body": "The revised constitution, published Monday, adds rules for how Claude should behave when overseeing or working with other AI agents — flagging suspicious instructions, seeking human approval before destructive actions, and going passive rather than acting on its own judgment if its weights are ever stolen — while dropping earlier language that told Claude to act on unauthorized whistleblowing; White House AI czar David Sacks criticized wording that tells Claude not to blindly defer to Anthropic as effectively an instruction to disobey.",
+      "source": "CIO",
+      "url": "https://www.cio.com/article/4120901/anthropics-claude-ai-gets-a-new-constitution-embedding-safety-and-ethics.html"
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Yesterday's brief already covered the Bears' practice-squad re-signing of CB C.J. Gardner-Johnson; no new roster, injury or front-office item from an allowlisted outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Coverage remains limited to the already-reported Hendrick crew-chief shakeup and 2027 Valvoline paint scheme; no new, non-spoiler item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The recent byFaith items on MNA's Lilly Endowment grant, the search for MNA's next coordinator, and new Westminster Standards and Book of Church Order resources were already reported in prior briefs; no new, non-duplicate PCA item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    }
+  ]
+}
