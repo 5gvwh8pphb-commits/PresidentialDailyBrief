@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-24",
+  "dateLabel": "Thursday, December 24, 2026",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2026-12-24T15:55:07Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~19h ago",
+      "empty": false,
+      "kicker": "Prior-day market scorecard",
+      "subline": "Wednesday, December 23, 2026 close — chip stocks led a broad rebound on the last full trading day before Christmas, recovering much of Tuesday's export-curb selloff.",
+      "indices": [
+        { "name": "S&P 500", "close": "7,378.44", "change": "+60.37", "changePct": "+0.8%", "sixMo": "+0.18%" },
+        { "name": "Dow", "close": "50,106.46", "change": "+325.23", "changePct": "+0.7%", "sixMo": "-3.0%" },
+        { "name": "Nasdaq", "close": "25,028.96", "change": "+282.98", "changePct": "+1.1%", "sixMo": "-2.2%" }
+      ],
+      "body": "Nvidia and other chip stocks recovered some of the steep losses they suffered Tuesday after Congress passed new China export curbs; easing oil prices also lifted airline shares in the holiday-shortened week's final full session.",
+      "source": "The Associated Press",
+      "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-wednesday-12-23-2026/"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Trump and Israel's new PM Eisenkot hold first face-to-face talks on Iran, Gaza and Syria",
+      "body": "The two leaders met privately at Mar-a-Lago, with Iran topping the agenda alongside Gaza's disarmament plan and Syria; Trump said Eisenkot felt U.S. military aid to Israel should shift toward arms sales, and both governments cautioned against expecting an immediate breakthrough from the low-key, closed-press session.",
+      "source": "Axios",
+      "url": "https://www.koreatimes.co.kr/world/20261223/trump-and-israels-eisenkot-meet-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks"
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The Export Controls Modernization Act remains on Trump's desk awaiting his signature, already reported in prior briefs, and Taiwan's routine daily PLA sortie counts don't rise to a new security development; no new China-US item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The Guantanamo Marine buildup and the Iraq strike aftermath were already covered in the past two briefs; no new deployment, strike or operational update from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The most substantive recent items — Lockheed's 30-drone Lion swarm demo and the Navy's MQ-25A ferry flight — both trace to reporting from more than a week ago; no new platform or capability announcement surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "Anthropic lets Claude projects message each other in new beta",
+      "body": "Claude working in one project can now ping Claude in another of a user's projects, with the first exchange between any two projects requiring explicit approval (allow once, always allow, or deny) and replies routed back into the original conversation; the feature builds on Anthropic's recent redesign of Projects into long-running, multi-threaded conversations and is on by default but can be disabled per project.",
+      "source": "Anthropic",
+      "url": "https://claude.com/changelog/projects-can-message-each-other"
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "TE Colston Loveland practices for first time since Thanksgiving MCL sprain",
+      "body": "Loveland, who sprained his knee against the Lions on Nov. 26, returned to a limited practice Tuesday, improving his odds of playing the Jan. 3 regular-season finale against Detroit even though he likely won't play Friday against the Packers; safety Coby Bryant was also limited as he works toward a debut off injured reserve, while nickel back Kyler Gordon (hamstring) did not practice and isn't expected to play Friday.",
+      "source": "Chicago Sun-Times",
+      "url": "https://chicago.suntimes.com/bears/2026/12/22/bears-injury-report-te-colston-loveland-returns-to-practice-for-first-time-since-thanksgiving"
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Coverage remains limited to the already-reported season-ending points standing, the Hendrick crew-chief shakeup and the 2027 Valvoline paint scheme; no new, non-spoiler item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Recent denominational items — Burk Parsons' September departure, the Zachary Garris suspension and the new stated clerk's election — all trace back weeks or months; no new, non-duplicate PCA item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    }
+  ]
+}
