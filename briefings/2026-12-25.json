@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-25",
+  "dateLabel": "Friday, December 25, 2026",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2026-12-25T15:59:33Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~22h ago",
+      "empty": false,
+      "kicker": "Prior-day market scorecard",
+      "subline": "Thursday, December 24, 2026 close — a quiet, holiday-shortened session extended Wall Street's winning streak before markets closed for Christmas.",
+      "indices": [
+        { "name": "S&P 500", "close": "7,430.93", "change": "+52.49", "changePct": "+0.7%", "sixMo": "+0.99%" },
+        { "name": "Dow", "close": "50,539.15", "change": "+432.69", "changePct": "+0.9%", "sixMo": "-2.5%" },
+        { "name": "Nasdaq", "close": "25,187.15", "change": "+158.19", "changePct": "+0.6%", "sixMo": "-1.1%" }
+      ],
+      "body": "Thursday's abbreviated Christmas Eve session added modest gains across the board, leaving the S&P 500 back within about 5% of its all-time high; Treasury yields held steady and oil eased as trading stayed quiet worldwide, capping a second straight winning week before the Christmas Day closure.",
+      "source": "The Associated Press",
+      "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-thursday-12-24-2026/"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Trump-brokered Christmas ceasefire between Russia and Ukraine takes effect",
+      "body": "The 48-hour truce took hold at 9:01 pm Kyiv time Wednesday after separate Trump calls with Putin and Zelensky, covering Christmas Eve and Christmas Day with no reported violations so far; it is the first of three holiday pauses Trump helped broker, with further ceasefires planned around New Year's and Orthodox Christmas alongside a large prisoner exchange.",
+      "source": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/russia-ukraine-war/christmas-ceasefire-between-russia-ukraine-goes-into-effect/4169217"
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Trump remains publicly noncommittal on the unanimously passed Export Controls Modernization Act curbing AI chip exports to China, a status already reported and unchanged this week, and Taiwan's routine daily PLA sortie counts don't rise to a new security development; no new China-US item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The Guantanamo Marine buildup and the Iraq strike aftermath were already reported in prior briefs, and a Caribbean drug-boat strike this week falls right at the edge of the recency window with its exact timing unconfirmed; no new deployment, strike or operational update clearly within 72 hours surfaced from a reputable outlet.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Coverage of the B-21 Raider and F-47 programs still traces to an August schedule update, and the Navy's MQ-25A ferry flight was already reported; no new platform or capability announcement from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Anthropic's Claude Opus 5.6 and Sonnet 5.6 launch and its holiday usage-limit boost were already reported in prior briefs; no new Anthropic or other AI development from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "Bears get mostly good injury news at Wednesday's practice ahead of Packers' Christmas Day visit",
+      "body": "TE Colston Loveland, RG Jonah Jackson, DE Austin Booker and S Cam Lewis all returned to full practice Wednesday, while rookie safety Dillon Thieneman practiced fully but has not yet cleared the concussion protocol; CB Kyler Gordon, CB Clark Phillips III, LB Buddy Johnson and S Elijah Hicks sat out for a second straight day, with coach Ben Johnson saying Gordon and Hicks aren't expected to play.",
+      "source": "Fox 32 Chicago",
+      "url": "https://www.fox32chicago.com/sports/bears-injury-report-colston-loveland-is-line-return-vs-green-bay-dillon-thieneman-practices"
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Coverage remains limited to the already-reported 2026 season-ending points standing and Hendrick teammate outlook; no new, non-spoiler item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Recent byFaith items on Saint Andrew's Chapel's withdrawal, the new stated clerk's election and MNA's church-planting grant all trace back weeks or months; no new, non-duplicate PCA item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    }
+  ]
+}
