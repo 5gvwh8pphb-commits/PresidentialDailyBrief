@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-26",
+  "dateLabel": "Saturday, December 26, 2026",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2026-12-26T15:14:26Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~45h ago",
+      "empty": false,
+      "kicker": "Prior-day market scorecard",
+      "subline": "Thursday, December 24, 2026 close — markets have been shut since for the Christmas holiday weekend, so the shortened Christmas Eve session remains the most recent trade until Monday's reopen.",
+      "indices": [
+        { "name": "S&P 500", "close": "7,430.93", "change": "+52.49", "changePct": "+0.7%", "sixMo": "+0.99%" },
+        { "name": "Dow", "close": "50,539.15", "change": "+432.69", "changePct": "+0.9%", "sixMo": "-2.5%" },
+        { "name": "Nasdaq", "close": "25,187.15", "change": "+158.19", "changePct": "+0.6%", "sixMo": "-1.1%" }
+      ],
+      "body": "Thursday's half-day session extended the rally with advancers outpacing decliners roughly 7-to-1, leaving the S&P 500 within about 5% of its October 6 record and capping a second straight winning week; markets stayed closed Friday for Christmas and Saturday, with trading set to resume Monday.",
+      "source": "The Associated Press",
+      "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-thursday-12-24-2026/"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The Christmas ceasefire between Russia and Ukraine and the Trump-Eisenkot Mar-a-Lago meeting were both already reported in the past two briefs, and no new development in either track, or any other US-related international story, surfaced from a reputable outlet within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Congress's unanimously passed Export Controls Modernization Act remains unsigned, with Trump having only said he intends to sign it, a status already reported and unchanged this week, and Taiwan's routine daily PLA sortie counts don't rise to a new security development; no new China-US item surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The most recent SOUTHCOM Caribbean drug-boat strike falls outside the 72-hour window, and the Guantanamo Marine buildup and Iraq strike aftermath remain already-reported stories; no new deployment, strike or operational update surfaced from a reputable outlet within the window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Recent coverage of counter-drone systems, hypersonics and new interceptors all traces to reporting from more than a week ago; no new platform or capability announcement from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Anthropic's Claude Opus 5.6 and Sonnet 5.6 launch, released December 21, was already reported in a prior brief; no new Anthropic or other AI development from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "This week's injury designations ahead of Thursday's Packers game were already reported in the prior brief, and no new, non-duplicate Bears item from an allowlisted outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Coverage remains limited to the already-reported season-ending points standing and Hendrick teammate outlook; no new, non-spoiler item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Recent byFaith items on Saint Andrew's Chapel's withdrawal, the new stated clerk's election and MNA's church-planting grant all trace back weeks or months; no new, non-duplicate PCA item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    }
+  ]
+}
