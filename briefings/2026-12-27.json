@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-27",
+  "dateLabel": "Sunday, December 27, 2026",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2026-12-27T15:40:49Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~70h ago",
+      "empty": false,
+      "kicker": "Prior-day market scorecard",
+      "subline": "Thursday, December 24, 2026 close — markets have stayed shut since for the Christmas weekend, so the holiday-shortened session remains the most recent trade heading into Monday's reopen.",
+      "indices": [
+        { "name": "S&P 500", "close": "7,430.93", "change": "+52.49", "changePct": "+0.7%", "sixMo": "+0.99%" },
+        { "name": "Dow", "close": "50,539.15", "change": "+432.69", "changePct": "+0.9%", "sixMo": "-2.5%" },
+        { "name": "Nasdaq", "close": "25,187.15", "change": "+158.19", "changePct": "+0.6%", "sixMo": "-1.1%" }
+      ],
+      "body": "Thursday's holiday-shortened session extended the Santa Claus rally, with the Dow and S&P 500 closing at record highs as gains spanned all 11 sectors on megacap strength and an extended US-China trade truce; markets remain closed through the weekend and reopen Monday, December 28.",
+      "source": "The Associated Press",
+      "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-thursday-12-24-2026/"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The Christmas ceasefire between Russia and Ukraine, Trump's stated review of Cuba military options and the South Korea troop-cost standoff were all already reported in prior briefs with no confirmed new development since; no new US-related international item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Trump's Christmas Eve statement that he intends to sign the unanimously passed Export Controls Modernization Act remains unchanged and already reported, and Taiwan's routine daily PLA sortie counts don't rise to a new security development; no new China-US item surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The most recent confirmed SOUTHCOM Caribbean drug-boat strike (December 22) now falls outside the 72-hour window, and the Guantanamo Marine buildup remains an already-reported story; no new deployment, strike or operational update surfaced from a reputable outlet within the window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "Pentagon taps Navy engineers to run its new containerized laser weapon program",
+      "body": "The Navy's Port Hueneme directed-energy team, drawing on lessons from the ODIN, HELIOS and SSL-TM laser demonstrators, was picked to write the maintenance manuals, technical documents and training materials for the Joint Laser Weapon System, a containerized design meant to scale from 150 kilowatts in early prototypes toward 300-500 kilowatts; Lockheed Martin and nLIGHT are the design agents under a program with an $847 million ceiling.",
+      "source": "The Defense Post",
+      "url": "https://thedefensepost.com/2026/12/25/pentagon-taps-navy-engineers-to-keep-its-new-containerized-lasers-running/"
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Anthropic's Opus 5.6/Sonnet 5.6 launch, the Claude Conjectures biology catalog and its first close above a $2 trillion market cap were all already reported or trace to before the window; no new Anthropic or other AI development from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "This week's pregame injury and inactives reports around the Christmas Day Packers game were already reported in prior briefs, and no new, non-duplicate, non-spoiler Bears item from an allowlisted outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Coverage remains limited to the already-reported 2027 crew-chief change sending Rudy Fugle to the No. 48 team and Adam Wall to the No. 24, plus the season-ending points standing; no new, non-spoiler item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Recent byFaith items are either devotional columns rather than denominational news or trace back to Saint Andrew's Chapel's withdrawal and the church-planting grant, both reported weeks ago; no new, non-duplicate PCA item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    }
+  ]
+}
