@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-28",
+  "dateLabel": "Monday, December 28, 2026",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2026-12-28T19:26:31Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~94h ago",
+      "empty": false,
+      "kicker": "Weekly market scorecard",
+      "subline": "Week of December 21-24, 2026 close - a second straight winning week, capped by a holiday-shortened Christmas Eve rally to fresh record highs for the Dow and S&P 500; markets reopen today after the long Christmas weekend.",
+      "indices": [
+        { "name": "S&P 500", "close": "7,430.93", "change": "+1.8%", "heroLabel": "week", "sixMo": "+0.99%" },
+        { "name": "Dow", "close": "50,539.15", "change": "+1.9%", "heroLabel": "week", "sixMo": "-2.5%" },
+        { "name": "Nasdaq", "close": "25,187.15", "change": "+1.2%", "heroLabel": "week", "sixMo": "-1.1%" }
+      ],
+      "body": "Thursday's abbreviated Christmas Eve session extended the rally, with advancers outpacing decliners roughly 7-to-1 and the Dow and S&P 500 both closing at record highs on megacap strength and an extended US-China trade truce; trading resumes today after markets stayed closed Friday through Sunday for Christmas.",
+      "source": "The Associated Press",
+      "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-thursday-12-24-2026/"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "~70h ago",
+      "empty": false,
+      "headline": "Russia-Ukraine Christmas truce expires; missiles target Kyiv hours later",
+      "body": "The 48-hour Christmas ceasefire expired Friday at 9:01 pm GMT after Moscow rejected Ukrainian and European calls to extend it, and explosions were heard in Kyiv about an hour afterward; Russia said Ukraine committed more than 3,500 violations during the pause while Kyiv blamed Russian strikes for two deaths in Donetsk, with the next of three Trump-brokered 48-hour pauses planned for New Year's.",
+      "source": "CTV News",
+      "url": "https://www.ctvnews.ca/world/russia-ukraine-war/article/russian-missiles-target-kyiv-after-christmas-truce-ends/"
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Trump's intent to sign the unanimously passed Export Controls Modernization Act and Beijing's rare-earth retaliation threat both remain unchanged since before the window, and Taiwan's routine daily PLA sortie counts don't rise to a new security development; no new China-US item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The most recent confirmed SOUTHCOM Caribbean drug-boat strike (December 22) now falls outside the 72-hour window, and the Guantanamo Marine buildup remains an already-reported story; no new deployment, strike or operational update surfaced from a reputable outlet within the window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The Navy's new containerized Joint Laser Weapon System program, reported Friday, was already covered in the prior brief and now falls at the edge of the window; no new platform or capability announcement from a reputable outlet surfaced within 72 hours.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Anthropic's Claude Opus 5.6 and Sonnet 5.6 launch and its holiday usage-limit boost remain the most recent Anthropic news and were already reported; no new Anthropic or other AI development from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Coverage since Thursday's Christmas Day game against the Packers is dominated by the result itself, which the spoiler rule excludes, and no new, non-duplicate, non-spoiler Bears item from an allowlisted outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Coverage remains limited to the already-reported 2027 crew-chief change sending Rudy Fugle to the No. 48 team and Adam Wall to the No. 24, plus the season-ending points standing; no new, non-spoiler item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Recent byFaith items are either devotional columns or trace back to Saint Andrew's Chapel's withdrawal and MNA's leadership transition, both reported previously; no new, non-duplicate PCA item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    }
+  ]
+}
