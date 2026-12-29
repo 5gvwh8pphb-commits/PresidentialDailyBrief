@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-29",
+  "dateLabel": "Tuesday, December 29, 2026",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2026-12-29T16:48:41Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~20h ago",
+      "empty": false,
+      "kicker": "Prior-day market scorecard",
+      "subline": "Monday, December 28, 2026 close — a pullback from last week's record highs as megacap tech slipped and travel shares fell after the Cuba strikes.",
+      "indices": [
+        { "name": "S&P 500", "close": "7,418.97", "change": "-11.96", "changePct": "-0.2%", "sixMo": "-0.29%" },
+        { "name": "Dow", "close": "50,481.92", "change": "-57.23", "changePct": "-0.1%", "sixMo": "-3.3%" },
+        { "name": "Nasdaq", "close": "25,090.63", "change": "-96.52", "changePct": "-0.4%", "sixMo": "-2.8%" }
+      ],
+      "body": "Stocks gave back some of last week's gains as several large technology companies fell and travel-related shares declined following overnight U.S. strikes on Cuba's drone and missile program; Treasury yields were mixed as full trading resumed after the long Christmas weekend.",
+      "source": "The Associated Press",
+      "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-monday-12-28-2026/"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "~22h ago",
+      "empty": false,
+      "headline": "Cuba severs diplomatic relations with US after Trump orders strike on drone program",
+      "body": "President Trump said he ordered a \"precision strike\" against Cuba's drone and missile program early Monday, and Havana's foreign minister responded by announcing Cuba is cutting diplomatic relations with Washington; Trump told reporters he is \"not looking for\" further strikes, though the Pentagon has described the operation's first phase as \"not the end.\"",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "~16h ago",
+      "empty": false,
+      "headline": "US calls China's maritime patrols east of Taiwan \"coercive and destabilizing\"",
+      "body": "Washington criticized Beijing's maritime law-enforcement operations in waters east of Taiwan last week as coercive and destabilizing, while Taiwan's coast guard shadowed the Chinese vessels with five patrol ships that it said never entered Taiwan's restricted waters; China's government said the operation was a routine exercise of its maritime administrative jurisdiction.",
+      "source": "Taipei Times",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/29/2003870260"
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "~34h ago",
+      "empty": false,
+      "headline": "US F-35s strike Cuban drone facilities at Havana naval shipyard",
+      "body": "Four U.S. F-35s dropped stand-off munitions on unmanned-systems facilities at Cuba's La Habana Naval Shipyard around 2 a.m. Eastern Monday, with the Pentagon saying the strike destroyed the \"mother lode\" of targets tied to Cuba's drone program; officials said advance notice to Havana and poor weather kept the operation free of reported casualties on either side.",
+      "source": "USNI News",
+      "url": "https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say"
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The Defense Innovation Unit's new high-speed drone-interceptor prize challenge was posted December 24 and other recent counter-drone and hypersonic-tracking items trace back further still; no new platform or capability announcement from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Anthropic shuts down hidden Claude Desktop device-check after backlash",
+      "body": "Anthropic disabled a previously undisclosed test, nicknamed \"Umber Finch,\" that scanned device data on a slice of Claude Desktop accounts to catch fraud and reseller abuse; the company said it affected fewer than 10% of personal Free, Pro, Max and Ultra accounts between December 15 and 27, acknowledged the code collected more than the test required, and says it is deleting the data gathered.",
+      "source": "The Mac Observer",
+      "url": "https://www.macobserver.com/news/anthropic-confirms-claude-device-check-affected-fewer-than-10-of-personal-desktop-accounts/"
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "Bears lean on D'Andre Swift as Kyle Monangai manages sprained MCL",
+      "body": "Running back Kyle Monangai sprained his left MCL after Packers linebacker Zaire Franklin twisted the knee, but the team believes he avoided ACL and meniscus damage and could return once the playoffs begin; coach Ben Johnson is leaning on D'Andre Swift as the lead back behind a thin depth chart and may turn to designed runs for Caleb Williams.",
+      "source": "Chicago Sun-Times",
+      "url": "https://chicago.suntimes.com/bears/2026/12/27/problem-solving-never-stops-for-bears-coach-ben-johnson-who-now-faces-a-new-puzzle-at-running-back"
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Coverage remains limited to the already-reported 2026 season wrap, his eighth-place points finish and the 2027 crew-chief swap; no new, non-spoiler item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "PCA added 15 new churches in 2026, byFaith reports",
+      "body": "byFaith's year-end count shows the Presbyterian Church in America received 15 new congregations in 2026 — eleven mission churches that organized into particular-church status and three that transferred in from other denominations — continuing the denomination's steady growth in churches, members and presbyteries.",
+      "source": "byFaith",
+      "url": "https://byfaithonline.com/pca-adds-15-new-churches-in-2026/"
+    }
+  ]
+}
