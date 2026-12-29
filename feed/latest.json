@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-29T11:24:50+00:00",
+ "generated": "2026-12-29T18:58:07+00:00",
  "count": 40,
- "withImage": 37,
+ "withImage": 35,
  "bearsDay": true,
  "nascarDay": true,
  "sources": [
@@ -15,7 +15,6 @@
   "Defense News",
   "Fox News",
   "Motorsports Wire",
-  "NWI Times",
   "TechCrunch",
   "The War Zone",
   "USNI News",
@@ -24,91 +23,322 @@
  ],
  "items": [
   {
-   "title": "No tip for a cone: Woman rejects $2 checkout prompt at ice cream shop, gets 'scowl'",
-   "url": "https://www.foxnews.com/food-drink/no-tip-cone-woman-rejects-2-checkout-prompt-ice-cream-shop-gets-scowl",
+   "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+   "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&amp;w=1920&amp;h=1080",
+   "age": "6m ago",
+   "published": "2026-12-29T18:51:49+00:00"
+  },
+  {
+   "title": "DNC picks ex-director of Harris' dark money group for 2028 debates despite new restrictions",
+   "url": "https://www.foxnews.com/politics/dnc-picks-ex-director-harris-dark-money-group-2028-debates-despite-new-restrictions",
    "source": "Fox News",
    "group": "Fox News",
    "topic": "world",
-   "summary": "Sydney Littlefield asked for an empty cone at an ice cream shop, declined the tip screen on her $2 order and got a scowl, leading her to recap the encounter in a viral v…",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/sydney-littlefield-split-making-ice-cream-cone.jpg?ve=1&tl=1",
-   "age": "24m ago",
-   "published": "2026-12-29T11:00:33+00:00"
+   "summary": "DNC debate overseer Minyon Moore previously directed Kamala Harris dark money nonprofit KDH for the People, Sludge reports, citing a new tax filing.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/kamala-harris-october-2026.png?ve=1&tl=1",
+   "age": "12m ago",
+   "published": "2026-12-29T18:45:32+00:00"
   },
   {
-   "title": "Chicago Bears News: The Bears are back at practice following 3-day rest",
-   "url": "https://www.windycitygridiron.com/chicago-bears-news/130923/chicago-bears-news-the-bears-are-back-at-practice-following-3-day-rest",
+   "title": "Washington Supreme Court commissioner denies emergency bid to keep males out of girls' sports",
+   "url": "https://www.foxnews.com/outkick-sports/washington-supreme-court-commissioner-denies-emergency-bid-keep-males-out-girls-sports",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "A Washington Supreme Court commissioner kept Initiative 638 on hold, calling runners race forfeits personal choices as the girls sports fight continues.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/WA-activists-12326-1-1.jpg?ve=1&tl=1",
+   "age": "16m ago",
+   "published": "2026-12-29T18:41:09+00:00"
+  },
+  {
+   "title": "Eli Manning misses cut as Hall of Fame finalist; Ben Roethlisberger, Bill Belichick one step closer",
+   "url": "https://www.cbssports.com/nfl/news/eli-manning-misses-cut-hall-of-fame-finalist-ben-roethlisberger-bill-belichick/",
+   "source": "CBS Sports NFL",
+   "group": "CBS Sports NFL",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/29/c7ac6457-429b-40a6-ad8d-0bd239f88f29/beneli.jpg",
+   "age": "24m ago",
+   "published": "2026-12-29T18:33:48+00:00"
+  },
+  {
+   "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
+   "url": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "Eligible workers can claim a federal match of up to $1,000 when they file their 2027 tax returns in 2028. Here's what to know about the new Saver's Match.",
+   "image": "https://image.cnbcfm.com/api/v1/image/107419254-1716475369742-gettyimages-538829663-000058812866_XXXLarge.jpeg?v=1716475384&amp;w=1920&amp;h=1080",
+   "age": "29m ago",
+   "published": "2026-12-29T18:28:32+00:00"
+  },
+  {
+   "title": "NFL playoff picture: Packers or Rams could steal an NFC wild card spot under one of these two scenarios",
+   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-packers-rams-wildcard-2026/",
+   "source": "CBS Sports NFL",
+   "group": "CBS Sports NFL",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/29/989dfd6a-b2c7-4727-94da-8b95adee5009/stfford.jpg",
+   "age": "41m ago",
+   "published": "2026-12-29T18:16:13+00:00"
+  },
+  {
+   "title": "Valero Alamo Bowl preview shows Houston vs. Oregon could be the best college football game today",
+   "url": "https://www.foxnews.com/outkick-betting/valero-alamo-bowl-preview-houston-vs-oregon-best-college-football-game-today",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "During the Valero Alamo Bowl, the Houston Cougars and Oregon Ducks turn to backup quarterbacks, and the writer backs the over 60.5 in a statement game.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/1200/675/dylan-raiola-oregon-ducks-usc-trojans.jpg?ve=1&tl=1",
+   "age": "45m ago",
+   "published": "2026-12-29T18:12:50+00:00"
+  },
+  {
+   "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+   "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+   "source": "Ars Technica",
+   "group": "Ars Technica",
+   "topic": "ai",
+   "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg",
+   "age": "48m ago",
+   "published": "2026-12-29T18:10:01+00:00"
+  },
+  {
+   "title": "Clemson Tigers favored in Pop-Tarts Bowl as Drew Mestemaker's absence reshapes the matchup",
+   "url": "https://www.foxnews.com/outkick-betting/clemson-tigers-favored-pop-tarts-bowl-drew-mestemaker-absence-reshapes-matchup",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "The Pop-Tarts Bowl betting preview breaks down why Oklahoma State s missing pieces and Bowl Games opt-outs leave the writer leaning Clemson at -2.5.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/dabo-swinney-clemson-georgia-tech_001.jpg?ve=1&tl=1",
+   "age": "57m ago",
+   "published": "2026-12-29T18:00:34+00:00"
+  },
+  {
+   "title": "Trump says Cuban drones ‘had a lot of bite.’ Experts are divided.",
+   "url": "https://www.defensenews.com/industry/techwatch/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided/",
+   "source": "Defense News",
+   "group": "Defense News",
+   "topic": "defense",
+   "summary": "Questions remain regarding the scale and scope of Cuba's drone and missile arsenal.",
+   "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-28T102957Z_1213372789_RC2YGPABV661_RTRMADP_3_CUBA-CRISIS-USA.jpg",
+   "age": "1h ago",
+   "published": "2026-12-29T17:56:28+00:00"
+  },
+  {
+   "title": "10 Thoughts on the NFL: JSN is inevitable, 49ers falter, 4k yards, and more",
+   "url": "https://www.windycitygridiron.com/general/130795/10-thoughts-nfl-jsn-jaxson-smith-njigba-inevitable-49ers-4k-yards-caleb-williams-bears-bills",
    "source": "Windy City Gridiron",
    "group": "Windy City Gridiron",
    "topic": "bears",
    "summary": "",
-   "image": "https://platform.windycitygridiron.com/wp-content/uploads/sites/180/2026/12/gettyimages-2310748204.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "age": "24m ago",
-   "published": "2026-12-29T11:00:00+00:00"
+   "image": "https://platform.windycitygridiron.com/wp-content/uploads/sites/180/2026/12/gettyimages-2310840113.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "age": "1h ago",
+   "published": "2026-12-29T17:30:00+00:00"
   },
   {
-   "title": "Florida HOA dispute ends in holiday homecoming for lawyer jailed 9 months over secret identities",
-   "url": "https://www.foxnews.com/us/florida-hoa-dispute-ends-holiday-homecoming-lawyer-jailed-9-months-secret-identities",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Florida attorney Bruce Burtoff was freed before Christmas after nine months jailed for alleged contempt of court, but his $500 daily fine now tops $150,000.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/FL-HOA-6.jpg?ve=1&tl=1",
-   "age": "24m ago",
-   "published": "2026-12-29T11:00:00+00:00"
+   "title": "European navies expand drone fleets and autonomous units: 2027 preview",
+   "url": "https://breakingdefense.com/2026/12/european-navies-expand-drone-fleets-and-autonomous-units-2027-preview/",
+   "source": "Breaking Defense",
+   "group": "Breaking Defense",
+   "topic": "defense",
+   "summary": "Throughout 2026, many European Navies outlined a hybrid strategy to pair uncrewed assets with traditional manned warships, with naval drones seen as a force multiplier, …",
+   "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/03/260313_kraken_usvs_HANDOUT.png",
+   "age": "1h ago",
+   "published": "2026-12-29T17:00:00+00:00"
   },
   {
-   "title": "Grieving family digs up 3.82-carat diamond on road-trip stop: ‘Something shiny’",
-   "url": "https://www.foxnews.com/travel/grieving-family-digs-up-3-82-carat-diamond-road-trip-stop-something-shiny",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Mike Daurio of Minnesota spotted a shiny stone just seven minutes into digging at Crater of Diamonds State Park, unearthing a 3.82-carat white diamond with his children …",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/AR-CRATER-OF-DIAMONDS-PARK-FAMILY-FINDS-GEM-ARCHAEOLOGY-DISCOVERY-1.jpg?ve=1&tl=1",
-   "age": "38m ago",
-   "published": "2026-12-29T10:46:18+00:00"
-  },
-  {
-   "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-   "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+   "title": "Amazon shares are doing something unusual",
+   "url": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
    "source": "CNBC",
    "group": "CNBC",
    "topic": "markets",
-   "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108577803-1798498280769-108577803-17984779362026-12-28t155437z_2091283468_rc23hpap1qwu_rtrmadp_0_usa-trump.jpg?v=1798498318&amp;w=1920&amp;h=1080",
-   "age": "1h ago",
-   "published": "2026-12-29T09:55:34+00:00"
+   "summary": "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108341734-1785334177351-gettyimages-2287498019-AMAZON_EARNS.jpeg?v=1785334197&amp;w=1920&amp;h=1080",
+   "age": "2h ago",
+   "published": "2026-12-29T16:55:33+00:00"
+  },
+  {
+   "title": "Here are all 28 NFL playoff clinching scenarios for Week 17: Seven teams can punch their postseason ticket",
+   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-clinching-scenarios-week-17/",
+   "source": "CBS Sports NFL",
+   "group": "CBS Sports NFL",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/26/a7a8a065-4ea6-47e6-b2d3-2acd8d9e6647/jsn.jpg",
+   "age": "2h ago",
+   "published": "2026-12-29T16:54:21+00:00"
+  },
+  {
+   "title": "Why nuclear startups are supersizing their small modular reactors",
+   "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+   "source": "TechCrunch",
+   "group": "TechCrunch",
+   "topic": "ai",
+   "summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over …",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/10/GettyImages-531153042-e1729096517914.jpeg?resize=1200,660",
+   "age": "2h ago",
+   "published": "2026-12-29T16:17:00+00:00"
+  },
+  {
+   "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+   "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108383342-1791581771772-Untitled-1.jpg?v=1791581785&amp;w=1920&amp;h=1080",
+   "age": "2h ago",
+   "published": "2026-12-29T16:12:58+00:00"
+  },
+  {
+   "title": "Top 2026 USNI News Stories",
+   "url": "https://news.usni.org/2026/12/29/top-2026-usni-news-stories",
+   "source": "USNI News",
+   "group": "USNI News",
+   "topic": "defense",
+   "summary": "From the South China Sea to the Caribbean, from the U.S. offensive against Iran to North Korea’s naval advancements, from confirmation hearings to command reliefs – USNI…",
+   "image": null,
+   "age": "2h ago",
+   "published": "2026-12-29T16:07:04+00:00"
+  },
+  {
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "source": "TechCrunch",
+   "group": "TechCrunch",
+   "topic": "ai",
+   "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024",
+   "age": "2h ago",
+   "published": "2026-12-29T16:05:00+00:00"
+  },
+  {
+   "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+   "source": "TechCrunch",
+   "group": "TechCrunch",
+   "topic": "ai",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 20…",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+   "age": "2h ago",
+   "published": "2026-12-29T16:00:00+00:00"
+  },
+  {
+   "title": "Bangladesh turns to China for fighter jets to modernize its Air Force",
+   "url": "https://www.defensenews.com/global/asia-pacific/2026/12/29/bangladesh-turns-to-china-for-fighter-jets-to-modernize-its-air-force/",
+   "source": "Defense News",
+   "group": "Defense News",
+   "topic": "defense",
+   "summary": "Bangladesh has signed an agreement with China to buy Chengdu Aircraft Corporation’s J-10 CE fighter jets, expanding Beijing's role as an arms supplier in the region.",
+   "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2308120720.jpg",
+   "age": "3h ago",
+   "published": "2026-12-29T15:30:53+00:00"
+  },
+  {
+   "title": "Report to Congress on U.S.-North Korea Relations",
+   "url": "https://news.usni.org/2026/12/29/report-to-congress-on-u-s-north-korea-relations-3",
+   "source": "USNI News",
+   "group": "USNI News",
+   "topic": "defense",
+   "summary": "The following is the Dec. 9, 2026, Congressional Research Service report, U.S.-North Korea Relations. From the Report Since the breakdown in 2019 of negotiations between…",
+   "image": null,
+   "age": "4h ago",
+   "published": "2026-12-29T14:32:30+00:00"
+  },
+  {
+   "title": "Week 17 NFL Power Rankings: Highlighting Every Team s MVP",
+   "url": "https://www.windycitygridiron.com/chicago-bears-power-rankings/130930/week-17-nfl-power-rankings-highlighting-every-teams-mvp-for-the-season-caleb-williams",
+   "source": "Windy City Gridiron",
+   "group": "Windy City Gridiron",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://platform.windycitygridiron.com/wp-content/uploads/sites/180/2026/12/gettyimages-2312066896.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "age": "4h ago",
+   "published": "2026-12-29T14:30:00+00:00"
+  },
+  {
+   "title": "The South China Sea cauldron threatens to boil over",
+   "url": "https://www.defensenews.com/opinion/2026/12/29/the-south-china-sea-cauldron-threatens-to-boil-over/",
+   "source": "Defense News",
+   "group": "Defense News",
+   "topic": "defense",
+   "summary": "Despite harmonious rhetoric from the various U.S.-China leadership summits, the table is set for conflict, writes analyst Lyle Goldstein.",
+   "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2310555031.jpg",
+   "age": "4h ago",
+   "published": "2026-12-29T14:08:08+00:00"
+  },
+  {
+   "title": "Navy gears up to advance MUSV integration with rest of the fleet: 2027 preview",
+   "url": "https://breakingdefense.com/2026/12/navy-gears-up-to-advance-musv-integration-with-rest-of-the-fleet-2027-preview/",
+   "source": "Breaking Defense",
+   "group": "Breaking Defense",
+   "topic": "defense",
+   "summary": "Navy leaders are predicting that 2027 will prove pivotal in integrating unmanned systems with the rest of the fleet.",
+   "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/06/SeahawkMUSV-scaled-e1780512841630-1024x577.jpg",
+   "age": "4h ago",
+   "published": "2026-12-29T14:00:00+00:00"
+  },
+  {
+   "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+   "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+   "source": "Ars Technica",
+   "group": "Ars Technica",
+   "topic": "ai",
+   "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305778434-1152x648.jpg",
+   "age": "5h ago",
+   "published": "2026-12-29T13:00:18+00:00"
+  },
+  {
+   "title": "Caleb Williams Debuts at Number One",
+   "url": "https://www.windycitygridiron.com/chicago-bears-analysis/130893/caleb-williams-debuts-at-number-one-chicago-bear-snfl-aaron-rodgers",
+   "source": "Windy City Gridiron",
+   "group": "Windy City Gridiron",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://platform.windycitygridiron.com/wp-content/uploads/sites/180/2026/12/gettyimages-2311705381.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "age": "5h ago",
+   "published": "2026-12-29T13:00:00+00:00"
+  },
+  {
+   "title": "Film Technica: Our top picks for the best films of 2026",
+   "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+   "source": "Ars Technica",
+   "group": "Ars Technica",
+   "topic": "ai",
+   "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-movies-2026-1152x648.jpg",
+   "age": "6h ago",
+   "published": "2026-12-29T12:00:15+00:00"
   },
   {
    "title": "Hendrick Motorsports' 2027 NASCAR O'Reilly Series season preview",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeHdsR2xfak8tbHBrQmluWjNoRzdpcjBWMFJSbWlDdVdHMkpvdl9iWmVDXzA3d0RWejRhdUw2VTljZG1XWldvZTVVYTdNbndzdmY0Sm5oQnQtWk54TldjY1BIU1JfZ2IySGVIbUJ6djZHaVNSMDNlNGlXc0dnZ251NVJSeXBPTTd3OWRhdW9RdEdIZDFpSVV3eDVUS3I?oc=5",
-   "source": "Yahoo Sports",
-   "group": "Byron & Hendrick",
-   "topic": "nascar",
-   "summary": "",
-   "image": null,
-   "age": "1h ago",
-   "published": "2026-12-29T09:42:19+00:00"
-  },
-  {
-   "title": "Treasury yields rise as investors await Fed Minutes",
-   "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "",
-   "image": "https://image.cnbcfm.com/api/v1/image/108578084-1798535415527-gettyimages-2311013032-AFP_E3J88EQ.jpeg?v=1798535425&amp;w=1920&amp;h=1080",
-   "age": "2h ago",
-   "published": "2026-12-29T09:23:15+00:00"
-  },
-  {
-   "title": "Hendrick Motorsports' 2027 NASCAR Cup Series season preview",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaE45aERHaFJWV1ZDTlFnNkl0QXI3SjV3Q294c1VjZW1EcllIeHUwNjFnUnVZTTd5ZHNLelhsTklINzZmS1VxZmotRFBzSzR1ejVhejVZcDRjbjVXN2p3d2pXS0pQNW9UMU85R0JGdjJHUnYzOTlMdFowcGVhWV9XUEM4WWJvVU0?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTC1PNWVGQ1lBRENOOVNmMFBELWhrVEJWNXNsMDJMSWh1TmxvTk9WM0JwZUxpMUhRWmc3eWR6RTUwOEZGRV96b3Vzc1BIM1RWX0l3QzVNRjA1c0RqZjN2UjBkdWxWcUF5ZFozMFN6OXJZcVcxbTdRQ0tMQm9Wc245SVVYcjRYakl5MEluYw?oc=5",
    "source": "AOL.com",
    "group": "Byron & Hendrick",
    "topic": "nascar",
    "summary": "",
    "image": null,
-   "age": "4h ago",
+   "age": "9h ago",
+   "published": "2026-12-29T09:42:19+00:00"
+  },
+  {
+   "title": "Hendrick Motorsports' 2027 NASCAR Cup Series season preview",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWVlFbE42aUFiR25mUjVIT1VOSWZnNy0xSDlGaFB6NndoWnNTX3RkcXhXY3NmRHNXVVhleHdVbDhpVEtNLUk5M3UwTHZhTUZtNlgwOTR0ck1HLXVMb3NfS2pTOVFVV0FhRXBYREItbkRZM1BmQzI2TzhSNTI2MXZ6a3c3RE05MUtzLURvRGVybzloMUhyQ3cw?oc=5",
+   "source": "Yahoo Sports",
+   "group": "Byron & Hendrick",
+   "topic": "nascar",
+   "summary": "",
+   "image": null,
+   "age": "11h ago",
    "published": "2026-12-29T07:18:00+00:00"
   },
   {
@@ -119,30 +349,8 @@
    "topic": "nascar",
    "summary": "",
    "image": null,
-   "age": "5h ago",
+   "age": "13h ago",
    "published": "2026-12-29T05:30:00+00:00"
-  },
-  {
-   "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-   "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108577794-1798476917876-gettyimages-2312017018-tkr13826_3eygli62.jpeg?v=1798476971&amp;w=1920&amp;h=1080",
-   "age": "6h ago",
-   "published": "2026-12-29T05:17:31+00:00"
-  },
-  {
-   "title": "NFC Playoff Picture: It’ll be Lions vs. Bears for the NFC North Championship",
-   "url": "https://www.windycitygridiron.com/chicago-bears-nfl-playoffs/130841/nfc-playoff-picture-bears-one-seed-standings-49ers",
-   "source": "Windy City Gridiron",
-   "group": "Windy City Gridiron",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://platform.windycitygridiron.com/wp-content/uploads/sites/180/2026/12/gettyimages-2255941725.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "age": "6h ago",
-   "published": "2026-12-29T04:35:29+00:00"
   },
   {
    "title": "Chicago Bears up-to-date playoff scenarios",
@@ -152,74 +360,8 @@
    "topic": "bears",
    "summary": "",
    "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/gbkd1vtd5c0gb68qyu1q.jpg",
-   "age": "7h ago",
+   "age": "14h ago",
    "published": "2026-12-29T04:23:00+00:00"
-  },
-  {
-   "title": "US prepared for retaliation by Cuba that never came",
-   "url": "https://www.defensenews.com/pentagon/2026/12/28/us-prepared-for-retaliation-by-cuba-that-never-came/",
-   "source": "Defense News",
-   "group": "Defense News",
-   "topic": "defense",
-   "summary": "The Pentagon prepared for possible Cuban retaliation and a risky evacuation of U.S. diplomats from Havana before carrying out a surprise airstrike on Monday.",
-   "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-28T193038Z_1_LYNXMPEMBR1KD_RTROPTP_4_USA-TRUMP.jpg",
-   "age": "10h ago",
-   "published": "2026-12-29T01:11:29+00:00"
-  },
-  {
-   "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Giants vs. Lions, Monday Night Football NFL Week 16",
-   "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-giants-vs-lions-monday-night-football-nfl-week-16/",
-   "source": "CBS Sports NFL",
-   "group": "CBS Sports NFL",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://sportshub.cbsistatic.com/i/2026/09/29/a90f0e22-5b54-4b88-8257-901a4e7cd93f/kalshi-promo-code-cbssports55.jpg",
-   "age": "10h ago",
-   "published": "2026-12-29T00:36:34+00:00"
-  },
-  {
-   "title": "Week 16 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for Lions-Giants, MNF",
-   "url": "https://www.cbssports.com/betting/news/week-16-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-lions-giants-mnf/",
-   "source": "CBS Sports NFL",
-   "group": "CBS Sports NFL",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://sportshub.cbsistatic.com/i/2025/10/20/6364e4d3-baff-42dd-8d28-52f018d9342a/jared-goff-lions-cbs.jpg",
-   "age": "10h ago",
-   "published": "2026-12-29T00:28:49+00:00"
-  },
-  {
-   "title": "Lions vs. Giants prediction: Can New York's banged-up defense slow down high-powered Detroit",
-   "url": "https://www.cbssports.com/nfl/news/lions-vs-giants-prediction-odds-how-to-watch-mnf/",
-   "source": "CBS Sports NFL",
-   "group": "CBS Sports NFL",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/28/2bd4b7aa-700f-48fc-bef7-95b7f0cd4143/lions.jpg",
-   "age": "11h ago",
-   "published": "2026-12-29T00:17:02+00:00"
-  },
-  {
-   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-   "source": "TechCrunch",
-   "group": "TechCrunch",
-   "topic": "ai",
-   "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against…",
-   "image": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801",
-   "age": "12h ago",
-   "published": "2026-12-28T22:30:28+00:00"
-  },
-  {
-   "title": "Bears have a better record than in 2025, and there are 2 games to go!",
-   "url": "https://www.windycitygridiron.com/chicago-bears-discussion/130881/bears-have-a-better-record-than-in-2025-and-there-are-2-games-to-go",
-   "source": "Windy City Gridiron",
-   "group": "Windy City Gridiron",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://platform.windycitygridiron.com/wp-content/uploads/sites/180/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30663492622257582.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "age": "13h ago",
-   "published": "2026-12-28T22:00:00+00:00"
   },
   {
    "title": "Were Cuba’s Drones Really A Threat?",
@@ -229,63 +371,8 @@
    "topic": "defense",
    "summary": "The arsenal we were shown wasn't impressive even compared to some non-state actors, but that doesn't mean it was harmless. The post Were Cuba s Drones Really A Threat? a…",
    "image": "https://www.twz.com/wp-content/uploads/2026/12/cuba-drone-threat-assessment.jpg?quality=85",
-   "age": "13h ago",
+   "age": "20h ago",
    "published": "2026-12-28T21:59:29+00:00"
-  },
-  {
-   "title": "Can a word-guessing game keep AI under control?",
-   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-   "source": "TechCrunch",
-   "group": "TechCrunch",
-   "topic": "ai",
-   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
-   "age": "13h ago",
-   "published": "2026-12-28T21:27:00+00:00"
-  },
-  {
-   "title": "Megaspeed now faces criminal charges in Singapore",
-   "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
-   "source": "TechCrunch",
-   "group": "TechCrunch",
-   "topic": "ai",
-   "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The …",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
-   "age": "14h ago",
-   "published": "2026-12-28T21:24:37+00:00"
-  },
-  {
-   "title": "Polymarket bets placed before US strikes on Cuba, report says",
-   "url": "https://www.defensenews.com/pentagon/2026/12/28/polymarket-bets-placed-before-us-strikes-on-cuba-report-says/",
-   "source": "Defense News",
-   "group": "Defense News",
-   "topic": "defense",
-   "summary": "Scores of newly created accounts on Polymarket's offshore prediction market platform made bets that appeared well-timed and lucrative ahead of U.S. military strikes on C…",
-   "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-28T193501Z_3_LYNXMPEMBR1EG_RTROPTP_4_USA-PREDICTION-MARKETS.jpg",
-   "age": "14h ago",
-   "published": "2026-12-28T21:12:53+00:00"
-  },
-  {
-   "title": "Trump's attempts to prop up coal aren't working",
-   "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
-   "source": "Ars Technica",
-   "group": "Ars Technica",
-   "topic": "ai",
-   "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481-1152x648.jpg",
-   "age": "14h ago",
-   "published": "2026-12-28T21:06:04+00:00"
-  },
-  {
-   "title": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones",
-   "url": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/",
-   "source": "Defense News",
-   "group": "Defense News",
-   "topic": "defense",
-   "summary": "The Pentagon is moving aggressively to develop interceptors that can stop jet-powered drones employed by Russia and Iran.",
-   "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2302684337.jpg",
-   "age": "14h ago",
-   "published": "2026-12-28T21:02:20+00:00"
   },
   {
    "title": "Everything We Know About The U.S. Strikes On Cuba",
@@ -295,7 +382,7 @@
    "topic": "defense",
    "summary": "U.S. officials offered new details and did not rule out additional strikes, while questions grow over the operation's justification. The post Everything We Know About Th…",
    "image": "https://www.twz.com/wp-content/uploads/2026/12/New-Details-On-Cuba-Attack.jpg?quality=85",
-   "age": "15h ago",
+   "age": "22h ago",
    "published": "2026-12-28T20:22:39+00:00"
   },
   {
@@ -306,19 +393,8 @@
    "topic": "defense",
    "summary": "Going into the new year, questions remain on who will lead the Army, how the service will operate its new command, who will win the XM30 competition and more.",
    "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/10/9881860-e1793390509670.jpg",
-   "age": "15h ago",
+   "age": "22h ago",
    "published": "2026-12-28T20:00:00+00:00"
-  },
-  {
-   "title": "Scientists turned fish cells into lasers",
-   "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-   "source": "Ars Technica",
-   "group": "Ars Technica",
-   "topic": "ai",
-   "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg",
-   "age": "15h ago",
-   "published": "2026-12-28T19:35:02+00:00"
   },
   {
    "title": "USNI News Fleet and Marine Tracker: Dec. 28, 2026",
@@ -328,41 +404,8 @@
    "topic": "defense",
    "summary": "These are the approximate positions of the U.S. Navy s deployed carrier strike groups and amphibious ready groups throughout the world as of Dec. 28, 2026, based on Navy…",
    "image": "https://news.usni.org/wp-content/uploads/2026/12/FT_12_28_26-1.jpg",
-   "age": "16h ago",
+   "age": "23h ago",
    "published": "2026-12-28T18:58:42+00:00"
-  },
-  {
-   "title": "F-35 fighters and small diameter bombs: Here’s how the US says it struck a weapons facility in Cuba",
-   "url": "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/",
-   "source": "Breaking Defense",
-   "group": "Breaking Defense",
-   "topic": "defense",
-   "summary": "The administration defended the strike as necessary to counter a weapons threat near US shores, while Havana and lawmakers in both parties questioned its justification a…",
-   "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/cuba-2-scaled-e1798464161411-1024x577.jpg",
-   "age": "17h ago",
-   "published": "2026-12-28T18:01:18+00:00"
-  },
-  {
-   "title": "Why zombie-ant corpses linger longer",
-   "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
-   "source": "Ars Technica",
-   "group": "Ars Technica",
-   "topic": "ai",
-   "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/cordyceps1-1152x648.jpg",
-   "age": "18h ago",
-   "published": "2026-12-28T17:05:07+00:00"
-  },
-  {
-   "title": "Middle East conflicts, potential F-35 deals, and defense expos: 2027 preview",
-   "url": "https://breakingdefense.com/2026/12/middle-east-conflicts-potential-f35-deals-and-defense-expos-2027-preview/",
-   "source": "Breaking Defense",
-   "group": "Breaking Defense",
-   "topic": "defense",
-   "summary": "The region is also expected to test US commitment to deliver the air defense, missiles and drone platforms deals to the Arab Gulf States.",
-   "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/08/260807_turkey_pak_saudi_pact_GettyImages-2288615486-e1786104491503.jpg",
-   "age": "18h ago",
-   "published": "2026-12-28T17:00:00+00:00"
   },
   {
    "title": "Bears launch One-of-a-Kind Scavenger Hunt in app",
@@ -372,7 +415,7 @@
    "topic": "bears",
    "summary": "",
    "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/apoya7w6pblpkgpxfxbd.png",
-   "age": "20h ago",
+   "age": "1d ago",
    "published": "2026-12-28T15:01:00+00:00"
   },
   {
@@ -383,19 +426,8 @@
    "topic": "bears",
    "summary": "",
    "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/onlvjnu0sjcswdwhaxf3.jpg",
-   "age": "20h ago",
+   "age": "1d ago",
    "published": "2026-12-28T15:00:22+00:00"
-  },
-  {
-   "title": "UPDATED: U.S. F-35s Strike Cuban Drone Facilities in Havana",
-   "url": "https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say",
-   "source": "USNI News",
-   "group": "USNI News",
-   "topic": "defense",
-   "summary": "This post has been updated with additional information from the White House and naval drone analysts. Four F-35s dropped stand-off munitions on unmanned system facilitie…",
-   "image": "https://news.usni.org/wp-content/uploads/2026/12/airstrike-damage-naval-shipyard_havana-cuba_20261228_161649_300a_rgb_flat_50cm_1280px_logo_geo.jpg",
-   "age": "21h ago",
-   "published": "2026-12-28T14:19:43+00:00"
   },
   {
    "title": "From INTs to TD-saving tackles, Bears have game-changing ‘rock’ in rookie safety Dillon Thieneman",
@@ -420,28 +452,6 @@
    "published": "2026-12-28T09:30:54+00:00"
   },
   {
-   "title": "Valparaiso confectionery shop closing after sudden death of owner, Richard Cusick",
-   "url": "https://nwitimes.com/opinion/columnists/jerry-davich/article_a8b2b501-0a2d-4a28-a7e3-789b89e4ea9d.html",
-   "source": "NWI Times",
-   "group": "NWI Times",
-   "topic": "local",
-   "summary": "Evolution Artisan Confections is permanently closing following the sudden death of Cusick, 63, in a Dec. 17 crash after a reported heart attack, after 12 years in busine…",
-   "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/9/43/9433622e-087b-46cb-93e3-5aa299e6be12/6b31b164db253.image.jpg?resize=300%2C223",
-   "age": "1d ago",
-   "published": "2026-12-28T01:30:00+00:00"
-  },
-  {
-   "title": "5 tips for weight loss before your New Year's resolution begins",
-   "url": "https://nwitimes.com/opinion/columnists/jerry-davich/article_445048be-0807-4f7d-a073-c4a866a82718.html",
-   "source": "NWI Times",
-   "group": "NWI Times",
-   "topic": "local",
-   "summary": "The holidays don’t have to mean throwing healthy eating habits out the window while waiting for your resolution to begin next week.",
-   "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/3/f0/3f0ae92a-eaab-42cd-952f-14f028ae2414/6b30576e6eb45.image.jpg?resize=300%2C400",
-   "age": "1d ago",
-   "published": "2026-12-27T12:30:00+00:00"
-  },
-  {
    "title": "Bears 21, Packers 19: Bears write different Christmas story with Caleb Williams, clinch postseason berth",
    "url": "https://allchgo.com/bears/bears-21-packers-19-christmas-story-clinch-postseason/",
    "source": "CHGO Bears",
@@ -451,17 +461,6 @@
    "image": "https://cdn.allcitynetwork.com/wp-content/uploads/sites/7/2026/12/25151537/2026-12-25T200041Z_1337648039_MT1USATODAY30661265_RTRMADP_3_NFL-GREEN-BAY-PACKERS-AT-CHICAGO-BEARS-1024x684.jpg",
    "age": "3d ago",
    "published": "2026-12-25T21:16:48+00:00"
-  },
-  {
-   "title": "USNI News 2026 Dateline Tracker",
-   "url": "https://news.usni.org/2026/12/25/usni-news-2026-dateline-tracker",
-   "source": "USNI News",
-   "group": "USNI News",
-   "topic": "defense",
-   "summary": "These are the approximate locations of stories written by USNI News staff writers and contributors throughout the world in 2026. At the Pentagon USNI News sat down with …",
-   "image": "https://news.usni.org/wp-content/uploads/2025/05/230515-D-KY598-1341-1-scaled.jpeg",
-   "age": "3d ago",
-   "published": "2026-12-25T14:54:28+00:00"
   }
  ]
 }
