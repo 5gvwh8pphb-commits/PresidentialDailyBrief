@@ -1,10 +1,11 @@
 {
- "generated": "2026-12-30T00:04:52+00:00",
+ "generated": "2026-12-30T06:56:01+00:00",
  "count": 40,
- "withImage": 38,
+ "withImage": 36,
  "bearsDay": true,
  "nascarDay": true,
  "sources": [
+  "AOL.com",
   "Ars Technica",
   "Breaking Defense",
   "CBS Sports NFL",
@@ -13,12 +14,113 @@
   "ChicagoBears.com",
   "Defense News",
   "Fox News",
+  "NWI Times",
   "TechCrunch",
   "The War Zone",
   "USNI News",
-  "Windy City Gridiron"
+  "Windy City Gridiron",
+  "Yahoo Sports"
  ],
  "items": [
+  {
+   "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
+   "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108373743-1791342277720-gettyimages-2296543585-img_3420.jpeg?v=1793320464&amp;w=1920&amp;h=1080",
+   "age": "11m ago",
+   "published": "2026-12-30T06:44:35+00:00"
+  },
+  {
+   "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+   "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+   "image": "https://image.cnbcfm.com/api/v1/image/101620191-486200643.jpg?v=1532564498&amp;w=1920&amp;h=1080",
+   "age": "11m ago",
+   "published": "2026-12-30T06:44:16+00:00"
+  },
+  {
+   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+   "source": "CNBC",
+   "group": "CNBC",
+   "topic": "markets",
+   "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108203054-17586652402025-09-23t214856z_924257634_rc2vxgap561e_rtrmadp_0_tech-openai-texas.jpeg?v=1766510815&amp;w=1920&amp;h=1080",
+   "age": "32m ago",
+   "published": "2026-12-30T06:23:11+00:00"
+  },
+  {
+   "title": "Judge rules charging $100K a month for early access to Trump's Truth Social posts is likely unconstitutional",
+   "url": "https://www.foxnews.com/politics/judge-rules-charging-100k-month-early-access-trumps-truth-social-posts-likely-unconstitutional",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "Judge J. Paul Oetken ruled Truth API s paid early access to Donald Trump s Truth Social posts likely violates First Amendment rights of two press groups.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/donald-trump-truth-social-api-ruling.jpg?ve=1&tl=1",
+   "age": "1h ago",
+   "published": "2026-12-30T05:42:09+00:00"
+  },
+  {
+   "title": "Lions coach Dan Campbell reveals Isaac TeSlaa was benched for team rules violation ahead of win over Giants",
+   "url": "https://www.foxnews.com/outkick-sports/lions-coach-dan-campbell-reveals-isaac-teslaa-benched-team-rules-violation-ahead-win-giants",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "Dan Campbell says Isaac TeSlaa broke team rules as the Detroit Lions beat the New York Giants, but he will return for an NFC North clash with Chicago.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Isaac-Teslaa-Lions.jpg?ve=1&tl=1",
+   "age": "2h ago",
+   "published": "2026-12-30T04:40:04+00:00"
+  },
+  {
+   "title": "Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max",
+   "url": "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max",
+   "source": "Fox News",
+   "group": "Fox News",
+   "topic": "world",
+   "summary": "Pope Leo XIV s new Chow Chow puppy Max bounds through the Vatican Gardens in photos, but the Holy See insists he s not the pontiff s personal pet.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/vatican-chow-chow-max-gardens-pope-leo-xiv.jpg?ve=1&tl=1",
+   "age": "2h ago",
+   "published": "2026-12-30T04:26:43+00:00"
+  },
+  {
+   "title": "Week 17 NFL odds, picks, predictions: Computer model backs Steelers and Eagles",
+   "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-bets-week-17-2026/",
+   "source": "CBS Sports NFL",
+   "group": "CBS Sports NFL",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://sportshub.cbsistatic.com/i/2026/11/03/c1a7c12a-db40-4dd7-8422-f9c06a742717/imagn-tj-watt-steelers.jpg",
+   "age": "6h ago",
+   "published": "2026-12-30T00:43:48+00:00"
+  },
+  {
+   "title": "Chicago Bears week 17 power rankings roundup",
+   "url": "https://www.windycitygridiron.com/chicago-bears-power-rankings/131022/chicago-bears-week-17-power-rankings-roundup",
+   "source": "Windy City Gridiron",
+   "group": "Windy City Gridiron",
+   "topic": "bears",
+   "summary": "",
+   "image": "https://platform.windycitygridiron.com/wp-content/uploads/sites/180/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30663486232492348.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "age": "6h ago",
+   "published": "2026-12-30T00:39:15+00:00"
+  },
+  {
+   "title": "This Is The New M1E3 Abrams Next-Gen Tank Prototype Just Delivered To The Army",
+   "url": "https://www.twz.com/land/this-is-the-new-m1e3-abrams-next-gen-tank-prototype-just-delivered-to-the-army",
+   "source": "The War Zone",
+   "group": "The War Zone",
+   "topic": "defense",
+   "summary": "The M1E3's design has more substantially evolved with the first test tank to come straight from General Dynamics Land Systems. The post This Is The New M1E3 Abrams Next-…",
+   "image": "https://www.twz.com/wp-content/uploads/2026/12/new-army-m1e3-tank-prototype.jpg?quality=85",
+   "age": "6h ago",
+   "published": "2026-12-30T00:35:11+00:00"
+  },
   {
    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
@@ -27,41 +129,8 @@
    "topic": "ai",
    "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024",
-   "age": "2m ago",
+   "age": "6h ago",
    "published": "2026-12-30T00:02:26+00:00"
-  },
-  {
-   "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-   "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
-   "image": "https://image.cnbcfm.com/api/v1/image/107382956-1709690614417-gettyimages-1825446408-cfoto-chinasto231205_npoPQ.jpeg?v=1710317374&amp;w=1920&amp;h=1080",
-   "age": "5m ago",
-   "published": "2026-12-29T23:59:49+00:00"
-  },
-  {
-   "title": "Fanatics Sportsbook promo code FOXNEWS unlocks $1000 FanCash bonus for Lakers vs Rockets",
-   "url": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-unlocks-1000-fancash-bonus-lakers-vs-rockets",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Fanatics Sportsbook promo code FOXNEWS unlocks up to $1,000 in FanCash, a 100% bet match up to $100 a day for 10 days, for Lakers vs Rockets on Tuesday night.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/524/Kevin-Durant-Rockets-112526.jpg?ve=1&tl=1",
-   "age": "34m ago",
-   "published": "2026-12-29T23:30:23+00:00"
-  },
-  {
-   "title": "BetMGM bonus code FOXNEWS: Cover your first bet on Lakers vs Rockets up to $1500",
-   "url": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-cover-your-first-bet-lakers-vs-rockets-up-1500",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "BetMGM bonus code FOXNEWS covers new users first Lakers vs Rockets bet up to $1,500 on Tuesday night at Crypto.com Arena on NBC.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/11/931/524/luka-doncic-shoots-over-thunder-defender.jpg?ve=1&tl=1",
-   "age": "40m ago",
-   "published": "2026-12-29T23:24:14+00:00"
   },
   {
    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
@@ -71,30 +140,8 @@
    "topic": "ai",
    "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg?resize=1200,933",
-   "age": "40m ago",
+   "age": "7h ago",
    "published": "2026-12-29T23:23:56+00:00"
-  },
-  {
-   "title": "Jerry Jones guarantees changes are coming to the Cowboys amid disappointing season",
-   "url": "https://www.foxnews.com/outkick-sports/jerry-jones-guarantees-changes-coming-cowboys-disappointing-season",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Jerry Jones said changes are coming for the Dallas Cowboys after the loss to the Jacksonville Jaguars, with Brian Schottenheimer s future in question",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/jerry-jones-dallas-cowboys-warmups-fox-news_.jpg?ve=1&tl=1",
-   "age": "42m ago",
-   "published": "2026-12-29T23:22:50+00:00"
-  },
-  {
-   "title": "Montana hunter mauled by grizzly bear made it home for Christmas and isn't giving up hunting",
-   "url": "https://www.foxnews.com/outkick-sports/montana-hunter-mauled-grizzly-bear-made-home-christmas-isnt-giving-up-hunting",
-   "source": "Fox News",
-   "group": "Fox News",
-   "topic": "world",
-   "summary": "Dawson Hoaglin, the Montana State University student mauled by a grizzly while elk hunting near Gardiner, asked for bear spray for Christmas.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/dawson-hoaglin.jpg?ve=1&tl=1",
-   "age": "52m ago",
-   "published": "2026-12-29T23:12:20+00:00"
   },
   {
    "title": "Bears’ Kyle Monangai will miss some time; Ben Johnson ‘not happy’",
@@ -104,7 +151,7 @@
    "topic": "bears",
    "summary": "",
    "image": "https://platform.windycitygridiron.com/wp-content/uploads/sites/180/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY306616651674417731.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "age": "1h ago",
+   "age": "7h ago",
    "published": "2026-12-29T23:00:00+00:00"
   },
   {
@@ -115,7 +162,7 @@
    "topic": "defense",
    "summary": "Satellite images show what the F-35s attacked during their raid on a Cuban shipyard that the White House claimed to house \"advanced\" drone capabilities. The post Cuban S…",
    "image": "https://www.twz.com/wp-content/uploads/2026/12/Strike-Havana-Cuba.jpg?quality=85",
-   "age": "1h ago",
+   "age": "8h ago",
    "published": "2026-12-29T22:36:41+00:00"
   },
   {
@@ -126,19 +173,8 @@
    "topic": "bears",
    "summary": "",
    "image": "https://sportshub.cbsistatic.com/i/2026/09/21/25ab34a8-ffe4-4713-a527-b1eb6bca5855/jaxson-dart-giants.jpg",
-   "age": "1h ago",
+   "age": "8h ago",
    "published": "2026-12-29T22:18:05+00:00"
-  },
-  {
-   "title": "Use DraftKings promo code to get $150 in bonus bets for Houston-Oregon, Heat-Mavericks, college football",
-   "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-houston-oregon-heat-mavericks-college-football/",
-   "source": "CBS Sports NFL",
-   "group": "CBS Sports NFL",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://sportshub.cbsistatic.com/i/2026/09/21/58c9328c-818f-4a6b-9b3d-2f7d7296573e/draftkings-150-promo.png",
-   "age": "1h ago",
-   "published": "2026-12-29T22:15:21+00:00"
   },
   {
    "title": "Anduril’s Fury Fighter Drone Spotted Flying With Unidentified Weapon Under Its Wing",
@@ -148,7 +184,7 @@
    "topic": "defense",
    "summary": "Fury drones have only previously been seen airborne with AIM-120 air-to-air missiles, and the new store could point to evolving mission sets. The post Anduril’s Fury Fig…",
    "image": "https://www.twz.com/wp-content/uploads/2026/12/fury-drone-flying-with-mystery-store.jpg?quality=85",
-   "age": "1h ago",
+   "age": "8h ago",
    "published": "2026-12-29T22:10:29+00:00"
   },
   {
@@ -159,30 +195,8 @@
    "topic": "bears",
    "summary": "",
    "image": "https://cdn.allcitynetwork.com/wp-content/uploads/sites/7/2026/12/29155543/2026-12-26T035429Z_1044594074_MT1USATODAY30662389_RTRMADP_3_CHICAGO-BEARS-RUNNING-BACK-KYLE-MONANGAI-25-IS-TACKLED-BY-1-1024x576.jpg",
-   "age": "2h ago",
+   "age": "8h ago",
    "published": "2026-12-29T21:58:32+00:00"
-  },
-  {
-   "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-   "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108383342-1791581771772-Untitled-1.jpg?v=1791581785&amp;w=1920&amp;h=1080",
-   "age": "2h ago",
-   "published": "2026-12-29T21:53:43+00:00"
-  },
-  {
-   "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Houston-Oregon, Heat-Mavericks, college football",
-   "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-houston-oregon-heat-mavericks-college-football/",
-   "source": "CBS Sports NFL",
-   "group": "CBS Sports NFL",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://sportshub.cbsistatic.com/i/2026/09/08/8c9b2f2a-2dd9-45bb-932a-45e8faf837ef/betmgm-promo-code-september-2026.jpg",
-   "age": "2h ago",
-   "published": "2026-12-29T21:50:14+00:00"
   },
   {
    "title": "Chicago Bears Sign Matt Milano to Practice Squad",
@@ -192,41 +206,19 @@
    "topic": "bears",
    "summary": "",
    "image": "https://platform.windycitygridiron.com/wp-content/uploads/sites/180/2026/12/gettyimages-2257055779.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "age": "2h ago",
+   "age": "9h ago",
    "published": "2026-12-29T21:44:27+00:00"
   },
   {
-   "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-   "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108578786-1798564279610-108578786-1798564227454-gettyimages-2309367371-US-MIAMI-CHINA-XI_JINPING-G20_SUMMIT.jpg?v=1798564291&amp;w=1920&amp;h=1080",
-   "age": "2h ago",
-   "published": "2026-12-29T21:31:47+00:00"
-  },
-  {
-   "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-   "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-   "source": "CNBC",
-   "group": "CNBC",
-   "topic": "markets",
-   "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
-   "image": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&amp;w=1920&amp;h=1080",
-   "age": "2h ago",
-   "published": "2026-12-29T21:08:46+00:00"
-  },
-  {
-   "title": "NFL Playoff Clinching Scenarios for Week 17",
-   "url": "https://www.windycitygridiron.com/chicago-bears-nfl-playoffs/130982/nfl-playoff-clinching-scenarios-for-week-17-bears-lions-packers-vikings-49ers-panthers-giants-seahawks",
-   "source": "Windy City Gridiron",
-   "group": "Windy City Gridiron",
+   "title": "Should Giants explore QB market? Aaron Rodgers, Tua Tagovailoa among possibilities after J.J. McCarthy injury",
+   "url": "https://www.cbssports.com/nfl/news/giants-explore-qb-market-aaron-rodgers-tua-tagovailoa-j-j-mccarthy-injury/",
+   "source": "CBS Sports NFL",
+   "group": "CBS Sports NFL",
    "topic": "bears",
    "summary": "",
-   "image": "https://platform.windycitygridiron.com/wp-content/uploads/sites/180/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY279326181479933985.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "age": "3h ago",
-   "published": "2026-12-29T20:45:00+00:00"
+   "image": "https://sportshub.cbsistatic.com/i/2026/09/27/7bcc4049-932b-4878-ba63-6645cf2ca59a/getty-aaron-rodgers-steelers-pregame.jpg",
+   "age": "9h ago",
+   "published": "2026-12-29T21:11:28+00:00"
   },
   {
    "title": "Politics overrules personal experience: partisanship and antidepressants",
@@ -236,7 +228,7 @@
    "topic": "ai",
    "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2301676134-1024x648.jpg",
-   "age": "3h ago",
+   "age": "10h ago",
    "published": "2026-12-29T20:41:40+00:00"
   },
   {
@@ -247,7 +239,7 @@
    "topic": "defense",
    "summary": "The U.S. military is looking to acquire drones equipped with X-ray scanners to detect nuclear bombs and other weapons of mass destruction.",
    "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/260520-X-VF463-1002.jpg",
-   "age": "3h ago",
+   "age": "10h ago",
    "published": "2026-12-29T20:32:48+00:00"
   },
   {
@@ -258,7 +250,7 @@
    "topic": "ai",
    "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within th…",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800",
-   "age": "3h ago",
+   "age": "10h ago",
    "published": "2026-12-29T20:15:00+00:00"
   },
   {
@@ -269,19 +261,8 @@
    "topic": "defense",
    "summary": "The Army will be looking to baseline more units as it begins to scale NGC2 across I Corps.",
    "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/09/9902227-scaled-e1788895571601-1024x577.jpg",
-   "age": "4h ago",
+   "age": "10h ago",
    "published": "2026-12-29T20:00:00+00:00"
-  },
-  {
-   "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
-   "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
-   "source": "TechCrunch",
-   "group": "TechCrunch",
-   "topic": "ai",
-   "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the …",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Future-Ventures-team-e1798573854875.jpg?w=826",
-   "age": "4h ago",
-   "published": "2026-12-29T19:44:30+00:00"
   },
   {
    "title": "Monsters Across the Pond: How the Bears are using girls flag football to change lives in the UK",
@@ -291,7 +272,7 @@
    "topic": "bears",
    "summary": "",
    "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/z52ym5g8n1t0hx9g416v.jpg",
-   "age": "4h ago",
+   "age": "11h ago",
    "published": "2026-12-29T19:37:00+00:00"
   },
   {
@@ -302,7 +283,7 @@
    "topic": "defense",
    "summary": "Japan’s Cabinet approved a record 13.39 trillion yen ($82.2 billion) defense budget proposal for Fiscal Year 2027, which in Japan runs from Apr. 1 to Mar. 31, on Friday.…",
    "image": "https://news.usni.org/wp-content/uploads/2026/12/Screenshot-2026-12-29-at-2.26.32-PM.png",
-   "age": "4h ago",
+   "age": "11h ago",
    "published": "2026-12-29T19:34:35+00:00"
   },
   {
@@ -313,7 +294,7 @@
    "topic": "ai",
    "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg",
-   "age": "5h ago",
+   "age": "12h ago",
    "published": "2026-12-29T18:10:01+00:00"
   },
   {
@@ -324,19 +305,8 @@
    "topic": "defense",
    "summary": "Questions remain regarding the scale and scope of Cuba's drone and missile arsenal.",
    "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-28T102957Z_1213372789_RC2YGPABV661_RTRMADP_3_CUBA-CRISIS-USA.jpg",
-   "age": "6h ago",
+   "age": "12h ago",
    "published": "2026-12-29T17:56:28+00:00"
-  },
-  {
-   "title": "10 Thoughts on the NFL: JSN is inevitable, 49ers falter, 4k yards, and more",
-   "url": "https://www.windycitygridiron.com/general/130795/10-thoughts-nfl-jsn-jaxson-smith-njigba-inevitable-49ers-4k-yards-caleb-williams-bears-bills",
-   "source": "Windy City Gridiron",
-   "group": "Windy City Gridiron",
-   "topic": "bears",
-   "summary": "",
-   "image": "https://platform.windycitygridiron.com/wp-content/uploads/sites/180/2026/12/gettyimages-2310840113.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "age": "6h ago",
-   "published": "2026-12-29T17:30:00+00:00"
   },
   {
    "title": "European navies expand drone fleets and autonomous units: 2027 preview",
@@ -346,7 +316,7 @@
    "topic": "defense",
    "summary": "Throughout 2026, many European Navies outlined a hybrid strategy to pair uncrewed assets with traditional manned warships, with naval drones seen as a force multiplier, …",
    "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/03/260313_kraken_usvs_HANDOUT.png",
-   "age": "7h ago",
+   "age": "13h ago",
    "published": "2026-12-29T17:00:00+00:00"
   },
   {
@@ -357,7 +327,7 @@
    "topic": "defense",
    "summary": "From the South China Sea to the Caribbean, from the U.S. offensive against Iran to North Korea’s naval advancements, from confirmation hearings to command reliefs – USNI…",
    "image": null,
-   "age": "7h ago",
+   "age": "14h ago",
    "published": "2026-12-29T16:07:04+00:00"
   },
   {
@@ -368,7 +338,7 @@
    "topic": "defense",
    "summary": "Bangladesh has signed an agreement with China to buy Chengdu Aircraft Corporation’s J-10 CE fighter jets, expanding Beijing's role as an arms supplier in the region.",
    "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2308120720.jpg",
-   "age": "8h ago",
+   "age": "15h ago",
    "published": "2026-12-29T15:30:53+00:00"
   },
   {
@@ -379,8 +349,19 @@
    "topic": "defense",
    "summary": "The following is the Dec. 9, 2026, Congressional Research Service report, U.S.-North Korea Relations. From the Report Since the breakdown in 2019 of negotiations between…",
    "image": null,
-   "age": "9h ago",
+   "age": "16h ago",
    "published": "2026-12-29T14:32:30+00:00"
+  },
+  {
+   "title": "From Gary's streets to Lake County police chief: What you should know about Anthony Titus",
+   "url": "https://nwitimes.com/opinion/columnists/jerry-davich/article_70f40bb4-3172-4bde-9bcf-5d965274f023.html",
+   "source": "NWI Times",
+   "group": "NWI Times",
+   "topic": "local",
+   "summary": "There’s more to Anthony Titus than his law enforcement résumé. Here are a few things readers should know about the man taking on the new position in the Lake County poli…",
+   "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/7/0c/70c4d228-f5d7-4981-bca8-e2a07d79653d/6b32ba9152da1.image.jpg?resize=300%2C227",
+   "age": "16h ago",
+   "published": "2026-12-29T14:00:00+00:00"
   },
   {
    "title": "Navy gears up to advance MUSV integration with rest of the fleet: 2027 preview",
@@ -390,8 +371,19 @@
    "topic": "defense",
    "summary": "Navy leaders are predicting that 2027 will prove pivotal in integrating unmanned systems with the rest of the fleet.",
    "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/06/SeahawkMUSV-scaled-e1780512841630-1024x577.jpg",
-   "age": "10h ago",
+   "age": "16h ago",
    "published": "2026-12-29T14:00:00+00:00"
+  },
+  {
+   "title": "'We work in the trenches': This hero helps Region veterans when they need it most",
+   "url": "https://nwitimes.com/opinion/columnists/jerry-davich/article_5ba1f294-7628-491e-8bd3-b0964fecf862.html",
+   "source": "NWI Times",
+   "group": "NWI Times",
+   "topic": "local",
+   "summary": "Throughout the year, Vietnam veteran Jim Chancellor is making a difference for struggling Northwest Indiana veterans through his nonprofit, The American Veterans’ Collec…",
+   "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/e/57/e57f3a4f-5a2e-4fb6-a563-e99997ff418e/6b32b3f78e3a0.image.jpg?resize=300%2C225",
+   "age": "17h ago",
+   "published": "2026-12-29T13:15:00+00:00"
   },
   {
    "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
@@ -401,8 +393,41 @@
    "topic": "ai",
    "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305778434-1152x648.jpg",
-   "age": "11h ago",
+   "age": "17h ago",
    "published": "2026-12-29T13:00:18+00:00"
+  },
+  {
+   "title": "5 post-holiday tips for regifting and returning unwanted gifts",
+   "url": "https://nwitimes.com/opinion/columnists/jerry-davich/article_f9f755ef-8ae4-4a88-8860-de87412e1e7a.html",
+   "source": "NWI Times",
+   "group": "NWI Times",
+   "topic": "local",
+   "summary": "Before heading to the return counter or passing an unwanted gift along to someone else, consider these five tips from the Better Business Bureau and Emily Post Institute.",
+   "image": "https://bloximages.chicago2.vip.townnews.com/nwitimes.com/content/tncms/assets/v3/editorial/4/58/4588657d-8424-5ea6-8ed4-e5611bfbfdac/61959f7b375c2.preview.jpg",
+   "age": "18h ago",
+   "published": "2026-12-29T12:30:00+00:00"
+  },
+  {
+   "title": "Hendrick Motorsports' 2027 NASCAR O'Reilly Series season preview",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTC1PNWVGQ1lBRENOOVNmMFBELWhrVEJWNXNsMDJMSWh1TmxvTk9WM0JwZUxpMUhRWmc3eWR6RTUwOEZGRV96b3Vzc1BIM1RWX0l3QzVNRjA1c0RqZjN2UjBkdWxWcUF5ZFozMFN6OXJZcVcxbTdRQ0tMQm9Wc245SVVYcjRYakl5MEluYw?oc=5",
+   "source": "AOL.com",
+   "group": "Byron & Hendrick",
+   "topic": "nascar",
+   "summary": "",
+   "image": null,
+   "age": "21h ago",
+   "published": "2026-12-29T09:42:19+00:00"
+  },
+  {
+   "title": "Hendrick Motorsports' 2027 NASCAR Cup Series season preview",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWVlFbE42aUFiR25mUjVIT1VOSWZnNy0xSDlGaFB6NndoWnNTX3RkcXhXY3NmRHNXVVhleHdVbDhpVEtNLUk5M3UwTHZhTUZtNlgwOTR0ck1HLXVMb3NfS2pTOVFVV0FhRXBYREItbkRZM1BmQzI2TzhSNTI2MXZ6a3c3RE05MUtzLURvRGVybzloMUhyQ3cw?oc=5",
+   "source": "Yahoo Sports",
+   "group": "Byron & Hendrick",
+   "topic": "nascar",
+   "summary": "",
+   "image": null,
+   "age": "23h ago",
+   "published": "2026-12-29T07:18:00+00:00"
   },
   {
    "title": "Chicago Bears up-to-date playoff scenarios",
@@ -412,30 +437,8 @@
    "topic": "bears",
    "summary": "",
    "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/gbkd1vtd5c0gb68qyu1q.jpg",
-   "age": "19h ago",
+   "age": "1d ago",
    "published": "2026-12-29T04:23:00+00:00"
-  },
-  {
-   "title": "Were Cuba’s Drones Really A Threat?",
-   "url": "https://www.twz.com/news-features/were-cubas-drones-really-a-threat",
-   "source": "The War Zone",
-   "group": "The War Zone",
-   "topic": "defense",
-   "summary": "The arsenal we were shown wasn't impressive even compared to some non-state actors, but that doesn't mean it was harmless. The post Were Cuba s Drones Really A Threat? a…",
-   "image": "https://www.twz.com/wp-content/uploads/2026/12/cuba-drone-threat-assessment.jpg?quality=85",
-   "age": "1d ago",
-   "published": "2026-12-28T21:59:29+00:00"
-  },
-  {
-   "title": "Everything We Know About The U.S. Strikes On Cuba",
-   "url": "https://www.twz.com/news-features/everything-we-know-about-the-u-s-strikes-on-cuba",
-   "source": "The War Zone",
-   "group": "The War Zone",
-   "topic": "defense",
-   "summary": "U.S. officials offered new details and did not rule out additional strikes, while questions grow over the operation's justification. The post Everything We Know About Th…",
-   "image": "https://www.twz.com/wp-content/uploads/2026/12/New-Details-On-Cuba-Attack.jpg?quality=85",
-   "age": "1d ago",
-   "published": "2026-12-28T20:22:39+00:00"
   },
   {
    "title": "Bears launch One-of-a-Kind Scavenger Hunt in app",
