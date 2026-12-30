@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-30",
+  "dateLabel": "Wednesday, December 30, 2026",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2026-12-30T16:34:38Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~20h ago",
+      "empty": false,
+      "kicker": "Prior-day market scorecard",
+      "subline": "Tuesday, December 29, 2026 close — a third straight losing session as Big Tech slipped further and Treasury yields rose ahead of Fed minutes.",
+      "indices": [
+        { "name": "S&P 500", "close": "7,393.40", "change": "-25.57", "changePct": "-0.3%", "sixMo": "-0.63%" },
+        { "name": "Dow", "close": "50,455.94", "change": "-25.98", "changePct": "-0.1%", "sixMo": "-3.3%" },
+        { "name": "Nasdaq", "close": "24,936.33", "change": "-154.30", "changePct": "-0.6%", "sixMo": "-3.4%" }
+      ],
+      "body": "Richly valued technology shares led the pullback for a third straight session, with Micron falling on memory-pricing concerns even as Cisco hit an all-time high on AI-networking demand; the 10-year Treasury yield climbed to about 5.06% as investors awaited Wednesday's Federal Reserve meeting minutes.",
+      "source": "The Associated Press",
+      "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-29-2026/"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Trump says Rubio delivering US 'terms' to Cuba, calls talks productive",
+      "body": "President Trump said Tuesday that Secretary of State Marco Rubio has been dispatched to deliver US terms to Cuba's government and is in near-constant contact with Cuban officials, calling the discussions \"extremely good\" even as Havana disputes that characterization; Rubio said further military action could follow if Cuba doesn't join diplomatic talks, two days after US strikes on Cuban drone facilities.",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Coverage remains limited to the chip-export-control law set to take effect January 1 without Trump's signature and this week's criticism of Chinese maritime patrols near Taiwan, both already reported; no new US-China or Taiwan Strait development from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "The Cuba strike and its aftermath remain the dominant story but were already reported, SOUTHCOM's most recent confirmed Caribbean drug-boat strike (December 23) now falls outside the window, and no new troop, ship or aircraft deployment surfaced from a reputable outlet within 72 hours.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Recent items — the Space Force's acknowledgment of on-orbit weapons and its 2027 interceptor-test timeline, and B-21/F-47 schedule updates — all trace back more than 72 hours; no new platform or capability announcement from a reputable outlet surfaced within the window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Anthropic's Dario Amodei to testify before Congress on AI rules in February",
+      "body": "The House Energy and Commerce Committee announced Tuesday that it will hold a Feb. 9 hearing on regulating artificial intelligence, with Anthropic's Dario Amodei joining the CEOs of Google, Meta, OpenAI and SpaceX; incoming committee chair Frank Pallone said Congress needs to set \"rules of the road for AI\" amid growing calls for guardrails.",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/ai-ceos-to-testify-before-congress-in-february/"
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Coverage remains centered on Kyle Monangai's sprained MCL, already reported, and his practice status for the Lions game wasn't out as of Wednesday; no new, non-duplicate item from an allowlisted outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Coverage remains limited to the already-reported 2027 crew-chief change sending Rudy Fugle to the No. 48 team and Adam Wall to the No. 24, plus his eighth-place points finish; no new, non-spoiler item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "~few hours ago",
+      "empty": false,
+      "headline": "PCA presbyteries begin voting on seven new BCO amendments",
+      "body": "byFaith reports that 26 of the PCA's 87 presbyteries have voted on seven Book of Church Order amendments approved by the 53rd General Assembly, with none yet reaching the two-thirds margin needed to pass or fail; amendments that clear 58 yes votes head to the 54th General Assembly for final ratification.",
+      "source": "byFaith",
+      "url": "https://byfaithonline.com/an-update-on-presbytery-voting-on-bco-amendments/"
+    }
+  ]
+}
