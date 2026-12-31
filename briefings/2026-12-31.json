@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-31",
+  "dateLabel": "Thursday, December 31, 2026",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2026-12-31T16:43:29Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~20h ago",
+      "empty": false,
+      "kicker": "Prior-day market scorecard",
+      "subline": "Wednesday, December 30, 2026 close — a third straight losing session as hawkish Fed minutes raised bets on another rate hike.",
+      "indices": [
+        { "name": "S&P 500", "close": "7,331.44", "change": "-61.96", "changePct": "-0.84%", "sixMo": "-2.2%" },
+        { "name": "Dow", "close": "49,962.51", "change": "-493.43", "changePct": "-0.98%", "sixMo": "-4.5%" },
+        { "name": "Nasdaq", "close": "24,729.82", "change": "-206.51", "changePct": "-0.83%", "sixMo": "-5.7%" }
+      ],
+      "body": "Wall Street fell for a third straight session after minutes from the Fed's December meeting showed officials leaning toward further rate hikes on persistent inflation worries; the 10-year Treasury yield held near 5.07%, chipmakers slid ahead of a new export-control law taking effect, and about 86% of S&P 500 stocks closed lower on thin year-end volume.",
+      "source": "Eurasia Business News",
+      "url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "UN chief condemns US strikes on Cuba as Trump warns patience 'is not unlimited'",
+      "body": "Speaking at the Shield of the Americas summit, Trump said Washington's patience with the \"Cuban dictatorship is not unlimited\" and that Secretary of State Rubio is holding \"very good talks\" with Havana, even as Cuba's UN ambassador denied any contact; UN Secretary-General António Guterres called the US strikes a \"violation of international law,\" and Russia, China, Mexico and France joined the condemnation while a 14-nation coalition signed a declaration backing US security concerns.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html"
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Pentagon's annual China report says Beijing still refining three options to take Taiwan by force",
+      "body": "The Defense Department's 2026 China Military Power Report says Beijing continued developing and rehearsing a joint firepower strike, blockade and island-landing campaign against Taiwan through 2025, with about 3,800 PLA aircraft entering Taiwan's air defense identification zone — up roughly 22% from 2024; it also notes a sweeping 2025-26 purge of top PLA commanders and credits Taiwan with a 22.9% increase in its proposed 2026 defense budget.",
+      "source": "The Defense Post",
+      "url": "https://thedefensepost.com/2026/12/31/pentagon-china-taiwan-force/"
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Pentagon orders SOUTHCOM to update retaliation plans as Cuba standoff continues",
+      "body": "The Pentagon has directed US Southern Command to update contingency plans for possible Cuban retaliation against Guantanamo Bay or other US assets, and to prepare for a longer-term scenario involving the Cuban government's collapse; Gen. Dan Caine said Defense Secretary Hegseth ordered additional defensive forces to Guantanamo following last week's US strikes on Cuban drone and missile facilities.",
+      "source": "Anadolu Agency",
+      "url": "https://aa.com.tr/en/americas/pentagon-updates-contingency-plans-for-possible-cuban-retaliation-report/4176395"
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "SOCOM and Marines field Neros' 'Bandit' drone-killing interceptor",
+      "body": "Neros, maker of the Archer FPV drone, has begun shipping its Bandit counter-drone interceptor to US Special Operations Command and the Marine Corps as well as Ukrainian forces; the roughly $2,000 drone flies about 186 mph with a nine-mile engagement range — fast enough to run down Iranian-designed Shahed-style attack drones — and can be base-mounted or carried and launched by troops in the field.",
+      "source": "Army Times",
+      "url": "https://www.armytimes.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/"
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Anthropic patches Claude Desktop to remove hidden device-check code",
+      "body": "Anthropic has shipped a Claude Desktop update for Mac and Windows that strips out the \"Umber Finch\" device-inspection module which quietly collected system data from under 10% of personal accounts between December 15-27; a security researcher additionally found the code could log keyboard and mouse activity for five seconds at a time, and Anthropic says the same scanner is being removed from its iOS and Android apps in upcoming releases.",
+      "source": "Bleeping Computer",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash"
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Bears sign former All-Pro linebacker Matt Milano to practice squad, per Schefter",
+      "body": "ESPN's Adam Schefter reports the Bears added free-agent linebacker Matt Milano, a 2022 first-team All-Pro who sat out all of 2026, to their practice squad ahead of Sunday's game against Detroit, waiving defensive lineman Earnest Brown IV to make room; Milano is expected to need time to get into football shape and learn coordinator Dennis Allen's defense before he can contribute.",
+      "source": "Yahoo Sports (Adam Schefter)",
+      "url": "https://sports.yahoo.com/nfl/articles/bears-sign-former-pro-defender-191847060.html"
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Coverage remains limited to the already-reported 2027 crew-chief swap sending Rudy Fugle to the No. 48 team and his eighth-place points finish; no new, non-spoiler item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "~2 days ago",
+      "empty": false,
+      "headline": "byFaith highlights a banner year of growth for the PCA's colleges, seminary and church plants",
+      "body": "In a year-end roundup, byFaith editor Andy Jones points to record enrollment at Reformed University Fellowship and Covenant College and one of Covenant Theological Seminary's largest incoming classes in nearly two decades, alongside new congregations such as a refugee church plant hosted by Friendly Hills Presbyterian Church, as signs of growth across the denomination.",
+      "source": "byFaith",
+      "url": "https://byfaithonline.com/byfaith-and-the-good-news-around-the-pca/"
+    }
+  ]
+}
