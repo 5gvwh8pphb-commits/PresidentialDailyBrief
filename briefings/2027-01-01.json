@@ -1,0 +1,114 @@
+{
+  "date": "2027-01-01",
+  "dateLabel": "Friday, January 1, 2027",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2027-01-01T17:00:51Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~20h ago",
+      "empty": false,
+      "kicker": "Prior-day market scorecard",
+      "subline": "Thursday, December 31, 2026 close — a fourth straight losing session as fears of renewed US strikes on Iran pushed oil and yields higher, closing out Wall Street's weakest year since 2022.",
+      "indices": [
+        { "name": "S&P 500", "close": "7,265.61", "change": "-65.83", "changePct": "-0.90%", "sixMo": "-3.1%" },
+        { "name": "Dow", "close": "49,520.78", "change": "-441.73", "changePct": "-0.88%", "sixMo": "-5.3%" },
+        { "name": "Nasdaq", "close": "24,493.17", "change": "-236.65", "changePct": "-0.96%", "sixMo": "-6.6%" }
+      ],
+      "body": "Oil prices and the 10-year Treasury yield jumped on reports the White House was weighing new major strikes on Iran, while a 15% tariff on refined copper imports taking effect January 1 lifted mining stocks; despite the late slide, the S&P 500 still finished 2026 up about 6.1%, its smallest annual gain since 2022.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Reuters: Trump was briefed on Israeli intelligence warning Iran gave Cuba drones that could target Mar-a-Lago",
+      "body": "Citing three people with direct knowledge, Reuters reported the assessment reached Trump in summer 2025 and that two sources named Mar-a-Lago as a possible target, but US intelligence agencies have not corroborated the claim and have focused instead on Cuba's military ties to Russia and China; the report surfaced days after US airstrikes on a Havana naval shipyard, and Reuters said it could not establish whether the intelligence influenced Trump's strike decision.",
+      "source": "CBS12 (Reuters)",
+      "url": "https://cbs12.com/news/nation-world/trump-saw-israeli-intelligence-that-iran-gave-drones-to-cuba-to-attack-mar-a-lago-report-reuters-china-russia-israel-rrt"
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "~13h ago",
+      "empty": false,
+      "headline": "Trump signs law fast-tracking Taiwan arms sales as Lai warns of expanding Chinese gray-zone pressure",
+      "body": "Trump signed the PORCUPINE Act into law December 31, cutting the congressional notification period for qualifying Taiwan arms sales from 30 to 15 days and extending NATO-Plus-style treatment to the island; hours later in his New Year's address, President Lai Ching-te said China's coast guard and maritime patrols around Taiwan have expanded into more distant and underwater areas, citing a suspected Chinese-made underwater drone found on a Penghu County beach December 27.",
+      "source": "Focus Taiwan",
+      "url": "https://focustaiwan.tw/politics/202701010008"
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Trump says 'nothing imminent' after Mar-a-Lago meeting on possible new strikes against Iran",
+      "body": "Trump convened Vice President Vance, Secretary of State Rubio, Defense Secretary Hegseth and Joint Chiefs Chairman Gen. Dan Caine at Mar-a-Lago to weigh a new round of major combat operations against Iran amid rising Strait of Hormuz attacks, telling Axios he 'hasn't made a decision yet'; Iranian officials warned that any resumption of the war would draw broader retaliation than before.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Coverage remains limited to already-reported items — SOCOM and the Marines fielding Neros' Bandit drone interceptor and B-21/F-47 schedule updates — both more than 72 hours old; no new platform or capability announcement from a reputable outlet surfaced within the window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Anthropic's newsroom has posted nothing since December 21 (the Claude Opus 5.6 and Sonnet 5.6 launch, already reported) and no other AI development from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "~1 day ago",
+      "empty": false,
+      "headline": "Bears' Wednesday report: Monangai out, Coby Bryant full-go ahead of NFC North-clinching Lions game",
+      "body": "Running back Kyle Monangai (sprained knee) and cornerback Kyler Gordon (hamstring) did not practice Wednesday and remain in doubt for Sunday's game against Detroit, while safety Coby Bryant, working back from offseason knee surgery, was a full participant and appears on track to finally make his Week 17 debut; a Bears win over the Lions would clinch the NFC North.",
+      "source": "NBC Chicago",
+      "url": "https://www.nbcchicago.com/news/local/chicago-bears-injury-report-kyle-monangai-out-coby-bryant-full-go-at-practice/4034359/"
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Coverage remains limited to the already-reported 2027 crew-chief changes (Rudy Fugle moving to the No. 48 team, Adam Wall taking over the No. 24) and his eighth-place points finish; no new, non-spoiler item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "byFaith's newest posts are a 2027 reading list and a 2026 year-in-review roundup rather than denominational news, and the substantive items this week — 15 new churches added in 2026 and ongoing BCO amendment voting — were already reported; nothing new surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    }
+  ]
+}
