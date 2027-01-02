@@ -1,6 +1,7 @@
 {
-  "latest": "2027-01-01",
+  "latest": "2027-01-02",
   "archive": [
+    { "date": "2027-01-02", "label": "Sat, Jan 2, 2027" },
     { "date": "2027-01-01", "label": "Fri, Jan 1, 2027" },
     { "date": "2026-12-31", "label": "Thu, Dec 31, 2026" },
     { "date": "2026-12-30", "label": "Wed, Dec 30, 2026" },
@@ -59,7 +60,6 @@
     { "date": "2026-11-05", "label": "Thu, Nov 5, 2026" },
     { "date": "2026-11-04", "label": "Wed, Nov 4, 2026" },
     { "date": "2026-11-03", "label": "Tue, Nov 3, 2026" },
-    { "date": "2026-11-02", "label": "Mon, Nov 2, 2026" },
-    { "date": "2026-11-01", "label": "Sun, Nov 1, 2026" }
+    { "date": "2026-11-02", "label": "Mon, Nov 2, 2026" }
   ]
 }

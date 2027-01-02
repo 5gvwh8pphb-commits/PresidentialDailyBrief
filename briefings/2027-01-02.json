@@ -1,0 +1,114 @@
+{
+  "date": "2027-01-02",
+  "dateLabel": "Saturday, January 2, 2027",
+  "slot": "by 6 AM CT",
+  "window": "past 24h",
+  "generated": "2027-01-02T15:48:53Z",
+  "beats": [
+    {
+      "n": 1,
+      "beat": "Market recap",
+      "group": "markets",
+      "age": "~39h ago",
+      "empty": false,
+      "kicker": "Prior-day market scorecard",
+      "subline": "Thursday, December 31, 2026 close — a fourth straight losing session as Iran-strike fears pushed oil and yields higher; markets were closed Friday for New Year's Day, so this remains the most recent session.",
+      "indices": [
+        { "name": "S&P 500", "close": "7,265.61", "change": "-65.83", "changePct": "-0.90%", "sixMo": "-3.1%" },
+        { "name": "Dow", "close": "49,520.78", "change": "-441.73", "changePct": "-0.88%", "sixMo": "-5.3%" },
+        { "name": "Nasdaq", "close": "24,493.17", "change": "-236.65", "changePct": "-0.96%", "sixMo": "-6.6%" }
+      ],
+      "body": "Oil prices and the 10-year Treasury yield jumped on reports the White House was weighing new major strikes on Iran, while a new tariff on refined copper imports lifted mining stocks; despite the late slide, the S&P 500 still finished 2026 up about 6.1%, its smallest annual gain since 2022. No new session has opened since, so this scorecard is unchanged from Friday's brief.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html"
+    },
+    {
+      "n": 2,
+      "beat": "US-related international",
+      "group": "security",
+      "age": "~9h ago",
+      "empty": false,
+      "headline": "Congressional Democrats move to counter Trump on new Iran strikes as 120th Congress prepares to convene",
+      "body": "Hours after the US and Israel launched fresh joint strikes on Iran, Speaker-designate Hakeem Jeffries said House Democrats 'can and will take action to stop the reckless and costly military adventurism,' Senate Majority Leader-designate Chuck Schumer vowed to use 'every constitutional tool' to check the president, and Reps. Ro Khanna and Delia Ramirez said they plan to file impeachment articles when the new Congress convenes January 3; reaction did not split cleanly along party lines, with Sen. John Fetterman backing the strikes and former Rep. Marjorie Taylor Greene criticizing them.",
+      "source": "Rio Times (USA & Canada Intelligence Brief)",
+      "url": "https://www.riotimesonline.com/usa-canada-intelligence-brief-saturday-january-2-2027/"
+    },
+    {
+      "n": 3,
+      "beat": "China watch",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Coverage of Taiwan Strait and South China Sea activity found in searches today was either more than a year old or undated background material; no new, dated China-Taiwan development from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 4,
+      "beat": "Military news",
+      "group": "security",
+      "age": "~9h ago",
+      "empty": false,
+      "headline": "US and Israel launch major new joint strikes on Iran; CENTCOM says operation dropped a 'Mother of All Bombs'",
+      "body": "The US and Israel opened a new round of strikes on Iran early Saturday that Trump called far larger than last February's campaign, with US Central Command saying a GBU-43 'Mother of All Bombs' hit an IRGC-linked target on an Iranian island and Israel striking commanders, missile sites and air defenses; Iran retaliated with missiles and drones against Israel and US-linked sites in Iraq and the Gulf, closed the Strait of Hormuz, and Iranian officials reported more than 160 killed, while a US official said the operation is expected to last at least two to three days.",
+      "source": "NBC News",
+      "url": "https://nbcnews.com/world/iran/live-blog/live-updates-iran-retaliatory-strikes-attack-us-israel-middle-east-rcna617424"
+    },
+    {
+      "n": 5,
+      "beat": "Military technology",
+      "group": "security",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "No new platform or capability announcement from a reputable outlet surfaced within the window; the most recent item, SOCOM and the Marines fielding Neros' Bandit drone interceptor, was already reported and is now more than 72 hours old.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 6,
+      "beat": "AI news",
+      "group": "ai",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Anthropic's newsroom still lists the December 21 Claude Opus 5.6/Sonnet 5.6 launch as its newest substantive post, already reported, and no other AI development from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 7,
+      "beat": "Chicago Bears",
+      "group": "sports",
+      "age": "~39h ago",
+      "empty": false,
+      "headline": "Bears' offensive line banged up ahead of Lions game, with Wright and Jackson both out Thursday",
+      "body": "Right tackle Darnell Wright and right guard Jonah Jackson both sat out Thursday's practice with back injuries, and center Garrett Bradbury added an elbow injury during the session, raising fresh concern about the line; safety Coby Bryant (knee) and cornerback Jaylon Johnson, back from illness, both trended toward playing Sunday against Detroit.",
+      "source": "Chicago Sun-Times",
+      "url": "https://chicago.suntimes.com/bears/2026/12/31/bears-practice-report-time-to-worry-about-offensive-line-injuries"
+    },
+    {
+      "n": 8,
+      "beat": "William Byron",
+      "group": "sports",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "Coverage remains limited to the already-reported 2027 crew-chief changes (Rudy Fugle moving to the No. 48 team, Adam Wall taking over the No. 24) and his eighth-place points finish; no new, non-spoiler item from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    },
+    {
+      "n": 9,
+      "beat": "PCA",
+      "group": "community",
+      "age": "n/a",
+      "empty": true,
+      "headline": "No fresh news on this beat right now",
+      "body": "byFaith's newest posts are December Advent features and an AI study committee announcement already outside or already covered in prior briefs; no new denominational news from a reputable outlet surfaced within the 72-hour window.",
+      "source": null,
+      "url": null
+    }
+  ]
+}
